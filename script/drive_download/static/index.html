@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/style.css">
+  <title>Descarga local de video</title>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Descarga local de video</h1>
+      <p>Las peticiones remotas salen desde esta pestaña del navegador.</p>
+    </header>
+    <section>
+      <label for="url">URL firmada</label>
+      <textarea id="url" spellcheck="false">$initial_url</textarea>
+      <div class="grid">
+        <div>
+          <label for="filename">Archivo final</label>
+          <input id="filename" value="$filename">
+        </div>
+        <div>
+          <label for="chunkSize">Bytes por parte</label>
+          <input id="chunkSize" type="number" min="1" step="1" value="$chunk_size">
+        </div>
+        <div>
+          <label for="jobs">Paralelas</label>
+          <input id="jobs" type="number" min="1" max="8" step="1" value="$jobs">
+        </div>
+        <div>
+          <label for="mode">Modo</label>
+          <input id="mode" value="browser" disabled>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="diagnose">Diagnosticar</button>
+        <button id="directDownload">Descargar completo</button>
+        <button id="testFetch" class="secondary">Probar CORS</button>
+        <button id="chunkDownload" class="secondary">Intentar partes</button>
+        <button id="stop" class="secondary" disabled>Detener</button>
+      </div>
+      <progress id="progress" max="1" value="0"></progress>
+      <div class="status">
+        <div class="metric"><b>IP firmada</b><span id="signedIp">-</span></div>
+        <div class="metric"><b>Tamano</b><span id="size">-</span></div>
+        <div class="metric"><b>Rango URL</b><span id="range">-</span></div>
+        <div class="metric"><b>Expira</b><span id="expire">-</span></div>
+        <div class="metric"><b>Progreso</b><span id="progressText">-</span></div>
+      </div>
+      <pre id="log"></pre>
+    </section>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>

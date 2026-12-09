@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>video-kit</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">▶</span>
+      <div>
+        <h1>video-kit</h1>
+        <p>Descarga videos de YouTube, otros sitios y Drive, en tu máquina.</p>
+      </div>
+    </div>
+    <ul id="health" class="health" aria-label="Estado del motor"></ul>
+  </header>
+
+  <main>
+    <section class="card">
+      <form id="analyze-form" class="search">
+        <label for="url" class="sr-only">Link</label>
+        <input id="url" type="url" autocomplete="off" spellcheck="false"
+               placeholder="Pega un link: YouTube, Vimeo, X, una URL videoplayback de Drive…" required>
+        <button type="submit">Analizar</button>
+      </form>
+      <p class="muted small">Se analiza solo al pegar. Nada sale de tu máquina salvo las peticiones al sitio del video.</p>
+    </section>
+
+    <section id="result" class="card" hidden aria-live="polite"></section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Descargas</h2>
+      </div>
+      <ul id="jobs" class="list"></ul>
+      <p id="jobs-empty" class="empty">Todavía no hay descargas en esta sesión.</p>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Biblioteca</h2>
+        <span id="downloads-dir" class="muted small"></span>
+      </div>
+      <ul id="files" class="list"></ul>
+      <p id="files-empty" class="empty">La carpeta de descargas está vacía.</p>
+    </section>
+
+    <details id="drive-help" class="card help">
+      <summary>Cómo bajar un video de Drive de solo visualización</summary>
+      <ol>
+        <li>Abre el video en Drive y abre DevTools (<kbd>F12</kbd>) → pestaña <b>Network</b>.</li>
+        <li>Filtra por <code>videoplayback</code> y reproduce unos segundos.</li>
+        <li>Copia una petición con <code>mime=video/mp4</code> y otra con <code>mime=audio/mp4</code> (clic derecho → <i>Copy URL</i>).</li>
+        <li>Pega la primera arriba; video-kit te pedirá la segunda.</li>
+        <li>Si la descarga falla con <b>403</b> (la URL quedó firmada para la IP del navegador): usa los botones
+          “Bajar desde el navegador” y arrastra los dos archivos descargados a video-kit.</li>
+      </ol>
+      <p class="muted small">Las URLs expiran en unas horas. Úsalo solo con material al que tengas acceso.</p>
+    </details>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

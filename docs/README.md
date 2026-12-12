@@ -1,45 +1,66 @@
-# Salud entre pandemias
+# Material de consulta: veterinaria y Una Salud
 
-Archivo editorial de seminarios y materiales educativos sobre salud humana, salud animal, alimentación sostenible y bienestar.
+Archivo de apuntes elaborados a partir de materiales audiovisuales: diplomados, seminarios y cursos sobre bienestar animal, producción pecuaria, salud pública y alimentación sostenible.
 
-Este repositorio reúne transcripciones automáticas, documentos temáticos y versiones resumidas elaboradas a partir de materiales audiovisuales. Su propósito es facilitar la consulta y navegación de contenidos originalmente presentados en formato de video.
+De cada material se conserva **lo que se dijo** y se produce una versión **consultable**: documento ordenado y referenciado, resumen breve y, cuando existe, la transcripción cruda del audio.
 
-## Materiales
+> **Qué es y qué no es.** Estos documentos sintetizan y ordenan lo expuesto por los ponentes; no son transcripciones literales ni guías clínicas, normativas o veterinarias. Las cifras y recomendaciones se consignan como parte de la exposición. Para decisiones clínicas, sanitarias o productivas hay que consultar las fuentes y los lineamientos vigentes.
 
-### Módulo 8: Bienestar animal en la docencia e investigación
+---
 
-Módulo completo del diplomado *Un Bienestar, Bienestar Animal Aplicado y Sostenibilidad* (UNAM), en once documentos: historia y regulación de la experimentación animal, el principio de las tres R, alternativas al uso de animales en docencia e industria, órganos en un chip, meta-análisis y la huella de carbono de los bioterios.
+## Colecciones
 
-- Índice del módulo: [modulo-8/README.md](modulo-8/README.md)
-- Documentos: [modulo-8/](modulo-8/)
-- Resúmenes: [resumenes/modulo-8/](resumenes/modulo-8/)
-- Transcripciones base: [transcripciones/Modulo 8 - Bienestar animal en docencia e investigacion/](transcripciones/Modulo%208%20-%20Bienestar%20animal%20en%20docencia%20e%20investigacion/)
+### [Diplomado *Un Bienestar, Bienestar Animal Aplicado y Sostenibilidad*](diplomado-un-bienestar/)
 
-### Bienestar en cerdos: semental, destete, crecimiento y transporte
+Diplomado de la Facultad de Medicina Veterinaria y Zootecnia de la UNAM.
 
-Material educativo sobre bienestar porcino desde el manejo del semental hasta el traslado al rastro. Aborda instalaciones, procedimientos realizados en lechones, destete, estrés térmico, transporte y calidad de la carne.
+| Módulo | Tema | Materiales |
+|---|---|---|
+| [Módulo 4](diplomado-un-bienestar/modulo-4-bienestar-porcino/) | Bienestar en cerdos: semental, destete, crecimiento y transporte | documento · resumen · transcripción |
+| [Módulo 8](diplomado-un-bienestar/modulo-8-docencia-investigacion/) | Bienestar animal en la docencia e investigación — **11 documentos** | documentos · resúmenes · 13 transcripciones |
 
-- Documento: [Semental-destete-transporte.md](Semental-destete-transporte.md)
-- Resumen: [Semental-destete-transporte-resumen.md](Semental-destete-transporte-resumen.md)
-- Transcripción base: [4.1.2 Parte 3 Semental, destete, transporte.txt](transcripciones/4.1.2%20Parte%203%20Semental,%20destete,%20transporte.txt)
+### [Seminarios sobre pandemias y alimentación sostenible](seminarios-pandemias/)
 
-### Enfermedad desatendida: hepatitis E
+Seminario permanente del Programa Universitario de Alimentación Sostenible (PUAS), UNAM.
 
-Seminario sobre hepatitis E desde una perspectiva de Una Salud. Revisa transmisión zoonótica, daño hepático, salud pública y vínculos con la pandemia de COVID-19.
+| Seminario | Tema | Materiales |
+|---|---|---|
+| [Influenza](seminarios-pandemias/influenza/) | Influenza porcina, humana y aviar desde Una Salud | documento · resumen |
+| [Obesidad](seminarios-pandemias/obesidad/) | La obesidad como enfermedad compleja y su entorno alimentario | documento · resumen |
+| [Hepatitis E](seminarios-pandemias/hepatitis-e/) | Enfermedad desatendida, transmisión zoonótica y salud pública | documento · resumen |
 
-- Documento: [Enfermedad-desatendida-Hepatitis-E.md](Enfermedad-desatendida-Hepatitis-E.md)
-- Resumen: [Enfermedad-desatendida-Hepatitis-E-resumen.md](resumenes/Enfermedad-desatendida-Hepatitis-E-resumen.md)
+---
 
-### La obesidad entre las pandemias
+## Cómo está organizado
 
-Documento sobre la obesidad como enfermedad compleja, su relación con la alimentación sostenible y su vínculo con la pandemia de COVID-19.
+Cada material vive en su propia carpeta, con todo junto:
 
-- Documento: [La-obesidad-entre-las-pandemias.md](La-obesidad-entre-las-pandemias.md)
-- Resumen: [La-obesidad-entre-las-pandemias-resumen.md](resumenes/La-obesidad-entre-las-pandemias-resumen.md)
+```
+docs/
+├─ diplomado-un-bienestar/
+│  ├─ modulo-4-bienestar-porcino/      documento.md · resumen.md · transcripcion.txt
+│  └─ modulo-8-docencia-investigacion/ 11 documentos · resumenes/ · transcripciones/
+└─ seminarios-pandemias/
+   ├─ influenza/                        documento.md · resumen.md
+   ├─ obesidad/
+   └─ hepatitis-e/
+```
 
-### Seminario de influenza
+Los módulos con varias sesiones tienen su propio índice (`README.md`) dentro de la carpeta.
 
-Análisis de influenza porcina, humana y aviar desde el enfoque de Una Salud, con énfasis en vigilancia, bioseguridad y prevención.
+---
 
-- Documento: [Seminario-de-Influenza.md](Seminario-de-Influenza.md)
-- Resumen: [Seminario-de-Influenza-resumen.md](resumenes/Seminario-de-Influenza-resumen.md)
+## Cómo se elabora cada documento
+
+Cuatro etapas, en este orden:
+
+1. **Crudo.** Transcripción automática del audio, sin corregir.
+2. **Ordenado.** Reorganización temática, con índice y secciones.
+3. **Referenciado y validado.** Corrección de nombres, fechas, cifras y atribuciones contra fuentes primarias. Los errores del material original **no se borran en silencio**: se corrigen y se señalan en una nota, para que quien consulte el video reconozca la diferencia.
+4. **Resumen.** Síntesis con negritas e itálicas, para repaso.
+
+Cada documento cierra con una sección *Fuente y criterio de edición* que indica el archivo base, cómo se identificó el contenido y los límites de la transcripción, por ejemplo el material visual que el audio no recoge.
+
+---
+
+Las herramientas con las que se descargan y transcriben los videos están en la raíz del repositorio; ver el [README principal](../README.md).

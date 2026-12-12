@@ -102,8 +102,15 @@ script/video_kit/
   drive.py                  Drive (usa script/drive_download)
   static/                   interfaz: index.html, app.js, style.css
 script/drive_download/      librería de Drive (clases reutilizables)
-docs/                       seminarios: transcripciones y resúmenes
+docs/                       apuntes de consulta (ver docs/README.md)
 downloads/                  descargas (ignorada por Git)
 ```
+
+## Apuntes de consulta
+
+Lo que se produce con estas herramientas está en [`docs/`](docs/README.md):
+**Material de consulta: veterinaria y Una Salud**, con los apuntes de un
+diplomado de bienestar animal y de los seminarios de pandemias y alimentación
+sostenible, en documento, resumen y transcripción.
 
 Úsalo solo con material que tengas derecho a descargar.

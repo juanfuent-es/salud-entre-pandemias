@@ -6,6 +6,15 @@ Este repositorio reúne transcripciones automáticas, documentos temáticos y ve
 
 ## Materiales
 
+### Módulo 8: Bienestar animal en la docencia e investigación
+
+Módulo completo del diplomado *Un Bienestar, Bienestar Animal Aplicado y Sostenibilidad* (UNAM), en once documentos: historia y regulación de la experimentación animal, el principio de las tres R, alternativas al uso de animales en docencia e industria, órganos en un chip, meta-análisis y la huella de carbono de los bioterios.
+
+- Índice del módulo: [modulo-8/README.md](modulo-8/README.md)
+- Documentos: [modulo-8/](modulo-8/)
+- Resúmenes: [resumenes/modulo-8/](resumenes/modulo-8/)
+- Transcripciones base: [transcripciones/Modulo 8 - Bienestar animal en docencia e investigacion/](transcripciones/Modulo%208%20-%20Bienestar%20animal%20en%20docencia%20e%20investigacion/)
+
 ### Bienestar en cerdos: semental, destete, crecimiento y transporte
 
 Material educativo sobre bienestar porcino desde el manejo del semental hasta el traslado al rastro. Aborda instalaciones, procedimientos realizados en lechones, destete, estrés térmico, transporte y calidad de la carne.

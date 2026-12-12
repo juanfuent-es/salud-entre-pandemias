@@ -6,13 +6,16 @@ Sostenibilidad*. Cada audio está en su idioma original. Los nombres propios y
 términos técnicos pueden tener errores, por ejemplo "Rosalie Bort" en lugar de
 Russell y Burch.
 
+> **Versiones editadas:** estos archivos son el texto crudo. Los documentos
+> corregidos y referenciados están en [`docs/modulo-8/`](../../modulo-8/README.md)
+> y los resúmenes en [`docs/resumenes/modulo-8/`](../../resumenes/modulo-8/).
+
 | Tema | Transcripción | Archivo descargado | Duración |
 |---|---|---|---|
 | 8.1 Origins of animal experimentation, 1ra parte | `8.1-1 …(EN).txt` | `Bryan Howard History of animal experimentation A.mp4` | 29:33 |
 | 8.1 Technology, quality and integrity, 2da parte | `8.1-2 …(EN).txt` | `Bryan Howard Confounding aspects (2).mp4` (= `faltantes/8.1.2.mp4`) | 29:21 |
-| 8.1 Choice of Model, Husbandry and Protocol, 3ra parte | ver 8.2-1: el link 3 de la plataforma lleva a la charla de Ekaterina A. B. Rivera sobre regulación | `faltantes/8.1.3.mp4` (= `video.8.1.3` + `audio.8.1.3`) | 26:54 |
-| 8.2 Regulación uso de animales, 1ra parte | `8.2-1 …txt` | `audio.8.1.3` (nombrado como 8.1.3 por error) | 26:54 |
-| 8.2 Regulación uso de animales, 2da parte | `8.2-2 …txt` | `audio.8.2.2` + `video.8.2.2.mp4` | 17:39 |
+| 8.1, 3ra parte (link titulado "Choice of Model, Husbandry and Protocol"; el video es la charla de regulación de Ekaterina A. B. Rivera) | `8.1-3 …txt` | `audio.8.1.3` + `video.8.1.3` (= `faltantes/8.1.3.mp4`) | 26:54 |
+| 8.2 Regulación uso de animales | `8.2 …txt` | `audio.8.2.2` + `video.8.2.2.mp4` | 17:39 |
 | 8.3 Aplicación del principio de las 3R | `8.3 …txt` | `audio.8.3` | 1:02:46 |
 | 8.4 Aplicación de principios de BA en investigación | `8.4 …txt` | `audio.8.4` | 1:07:28 |
 | 8.5 Alternativas al uso de animales en prácticas de fisiología | `8.5 …txt` | `audio.8.5` | 37:31 |
@@ -35,6 +38,8 @@ Notas sobre `drive_downloads/`:
   (`faltantes/8.1.2.mp4`, segundo link de la lista).
 - `extraidos/faltantes/8.1.1.mp4`, `8.1.2.mp4` y `extraidos/8.2.2.mp4` son copias
   exactas de los dos MP4 de Bryan Howard.
-- Los títulos de la plataforma no coinciden con los videos. El link 3, titulado
+- Los títulos de la plataforma no describen bien los videos, pero el **orden de
+  los links sí es correcto** y es el que se siguió. El link 3, titulado
   "8.1 Choice of Model… 3ra parte", reproduce la charla de regulación de
-  Ekaterina A. B. Rivera (verificado al abrirlo). Su transcripción es `8.2-1 …txt`.
+  Ekaterina A. B. Rivera (verificado al abrirlo): ese es el 8.1.3, y su
+  transcripción es `8.1-3 …txt`.

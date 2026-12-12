@@ -1,0 +1,902 @@
+Bienvenidos a una sesión más del Diplomado en Bienestar, Bienestar Animal Aplicado y Sostenibilidad.
+Vamos a continuar con el módulo 8, Bienestar Animal en la Docencia e Investigación.
+En esta sesión vamos a tocar dos temas del módulo 8,
+Métodos Alternativos al Uso de Animales en la Investigación
+y Métodos Alternativos al Uso de Animales en la Industria Farmacobiológica.
+Esta presentación contiene información de otros documentos que hemos utilizado para otros proyectos.
+Tal es el caso del principio de las tres R's y su relación con los métodos complementarios
+y las alternativas a la investigación con animales del Dr. Danny Liggett de la Universidad de Washington.
+Y también vamos a tomar material del curso latinoamericano de Métodos Alternos al Uso de Animales de Experimentación en Docencia, Investigación e Industria,
+que formó parte del cuarto COLAMA, que se realizó en noviembre de este año pasado.
+Y básicamente tomaremos información de la presentada por la doctora Carolina Bárbara Nogueira del Instituto Fiocruz de Brasil.
+Para iniciar, nos referiremos nuevamente al principio de las tres R's descritos por Russell y Borch en 1957.
+Como hemos mencionado ya anteriormente, las décadas de 1950 y 1960 fueron el periodo de más rápido crecimiento en el uso de animales de laboratorio,
+tanto en las ciencias biomédicas como en otros campos.
+Durante este periodo y a través de las siguientes décadas,
+también creció la preocupación de la sociedad por el uso de animales de experimentación.
+Sus comentarios e interés por el trato hacia los mismos
+motivó a la comunidad científica a discutir sobre los problemas éticos
+y responsabilidades que conlleven el uso de los animales de laboratorio.
+Como ustedes saben, el principio de las tres R's habla de reemplazo, reducción y refinamiento.
+El reemplazo se refiere en su forma más simple y más sencilla a que puede haber reemplazo absoluto o relativo del uso de los animales.
+Reducción en el número de animales usados en experimentos y el refinamiento a las técnicas para disminuir molestias y dolor en los animales.
+Revisemos con mayor detalle cuáles son las alternativas.
+Tipos de alternativas
+El reemplazo, como ya mencionamos, el reemplazo puede ser absoluto
+En estos casos nos referimos al uso de modelos inanimados o de estudios in vitro
+Que no requieren para nada la presencia de tejidos o otros elementos que provengan de los animales
+En cambio, el reemplazo relativo se refiere al uso de los animales, pero uso de animales no sintientes o que los animales estén inconscientes.
+Vamos a hablar con más detalle más adelante sobre este punto.
+También se refiere a que utilicemos cultivos de células, tejidos y órganos, por eso es relativo.
+No estaríamos utilizando al animal vivo, pero sí utilizamos células, tejidos u órganos de un animal en algún momento.
+Órganos en un chip es una tecnología muy moderna que ya está en práctica y que nos permite utilizar, al igual que en el anterior, células y órganos de animales o incluso de seres humanos.
+Y esto entonces daría una pauta para cuando se usen animales, utilizaríamos realmente uno que ya daría sus órganos para que consecutivamente se estuvieran utilizando o sustituiríamos completamente el uso de animales utilizando tejidos humanos y entonces se convertiría en un tipo de reemplazo absoluto.
+Y finalmente hablaremos de un sistema de utilizar animales en vivo, pero modificados o modelos avanzados en los cuales se les hacen modificaciones a estos animales para que den mayor información de la que nos podían dar de forma tradicional.
+Estos son un panorama de las alternativas.
+Siguiendo con los tipos de alternativas
+también hablaremos de reducción
+que básicamente se refiere a una mejor
+planeación estadística de los experimentos
+a una mejor búsqueda bibliográfica
+y de asesoría para diseño de los experimentos
+y a utilizar animales estandarizados
+es decir, podemos reducir el número de animales
+de laboratorio en investigación
+utilizando estos elementos
+¿Cuáles son las alternativas? ¿Cuáles son los antecedentes que podríamos referirnos a que hayan surgido esas alternativas?
+Por ejemplo, tenemos que hace un tiempo se utilizaba un gran número de conejos para realizar la prueba de pirógenos y la prueba de diagnóstico de gestación.
+Veamos cómo ocurría esto.
+De 1920 a los años 60 del siglo pasado, se utilizaban conejos para la prueba de diagnóstico de gestación.
+Sabemos que en la orina de una mujer embarazada se va a presentar una proteína, básicamente una hormona que llamamos gonadotropina coriónica.
+Esta hormona gonadotropina coriónica está presente en la orina exclusivamente de mujeres embarazadas.
+Por ninguna razón se va a encontrar en la orina de una mujer que no esté embarazada. Y esto se debe a que esta hormona es producida por la placenta. Es decir, si hay una placenta, hay un producto y si hay un producto, pues entonces estará sintetizando su placenta esta hormona.
+No habrá otras circunstancias en las que ocurra. No podría ocurrir en una mujer que no estuviera embarazada, puesto que es un producto que solamente surge en animales, perdón, en mujeres que están embarazadas.
+Bien, en estas épocas, pues básicamente si una mujer tenía la sospecha de estar embarazada, pedía al médico. El médico, pues, le pedía una muestra de orina y esa muestra de orina la enviaba a un laboratorio.
+En ese laboratorio se procesaba la muestra y ese producto del procesamiento de la muestra era inyectado a una coneja. Después de 24 horas de haber sido inyectado el producto, la coneja era sacrificada.
+Es decir, se le mataba, se le daba eutanasia para poder abrirla y ver si había presentes cuerpos lúteos en sus ovarios. ¿Por qué? Porque el efecto que tiene la hormona con la endotropina coriónica es favorecer el crecimiento de los cuerpos lúteos o la aparición del cuerpo lúteo después de una ovulación.
+el efecto de la hormona gonadotropina coriónica es
+folículo estimulante y a la vez
+promotora del cuerpo luteo deslucido es luteinizante
+entonces si esto estaba presente
+si había folículos que habían crecido y que se habían luteinizado
+eso indicaba que sí, en la inyección
+que se le dio estaba presente la hormona gonadotropina coriónica
+solamente puede haber sido el efecto de la inyección
+porque sabemos que las conejas no bulan espontáneamente, requieren de la inducción de la monta,
+que a su vez desencadena la liberación por el hipotálamo y la hipófisis de esta hormona,
+que estaría la folícula estimulante y el utilizante.
+Como no hay presencia del macho, más que solo la inyección, pues era una prueba muy concluyente
+de que sí había estado presente en la orina este hormona.
+Sin embargo, la tecnología ha avanzado muchísimo y esas pruebas ya no existen más
+porque desde esos años, de los años 70 y 80, está comercialmente disponible en las farmacias
+una tira reactiva que permite detectar la presencia de gonadotropina coriónica directamente en la orina
+Es decir, actualmente lo que se hace es que una mujer que sospeche de este embarazo
+pues lo que va a hacer es ir a la farmacia y comprar esta tira reactiva o esta prueba de embarazo.
+Esta prueba de embarazo que les mencionaba tiene una tira reactiva en la cual lo que se encuentran son anticuerpos específicos contra gonadotropina coriónica.
+de tal manera que al sumergir la tira reactiva en la orina
+si estuviera presente en la orina la hormona granotropina coriónica
+se produce una reacción antígeno anticuerpo
+que es marcada por un colorante
+ese colorante entonces nos indica
+que está presente la hormona
+y una vez que sabemos este resultado
+pues ya se toma la decisión por parte de la mujer
+que es lo que querrá hacer
+pero entonces se ha simplificado a tal grado la prueba
+que ya no se utilizan seres vivos, ya no se utilizan conejos
+sino básicamente es una reacción antígeno-anticuerpo
+los anticuerpos son producidos en fermentadores artificiales
+por lo tanto tampoco se requieren animales para producir estos anticuerpos
+sino que son producidos sintéticamente
+y esto ha abaratado la prueba
+no requiere de que haya un médico intermediario
+no requiere un laboratorio intermediario, sino simplemente comprar la tira reactiva
+y realizar la prueba, lo que la hace es sumamente sencilla en su manejo
+y personalizada, y tienes exactamente o más confiabilidad todavía
+que la prueba en conejos, puesto que aquí estamos detectando directamente
+a la hormona de monotropina coriónica a través de un anticuerpo específico.
+Esto pues terminó por acabar el proceso de utilizar el monsanto,
+y seguirán utilizando conejos.
+Otra prueba que también ya está en desuso en muchos países, aunque en México todavía se exige por la cofepris, pero ya no es tan contundente la prueba o se exige con tanta exigencia, ¿verdad?
+puedo así decirlo como anteriormente. Es la prueba de pirógenos. Una prueba en la que se aplica toda sustancia que vaya a ser inyectada o que sea un diluyente que va a ser inyectado en seres humanos debe de pasar por una prueba que garantice que carece de las endotoxinas presentes en las paredes bacterianas.
+Ustedes dirán, pues si ese producto fue esterilizado, no debería de tenerlas.
+Pues sí, un producto que ha sido esterilizado ya no tiene bacterias o microorganismos vivos,
+pero al morir esos microorganismos pueden dejar residuos bacterianos,
+sobre todo las bacterias gran negativas que tienen la pared de lipopolisacáridos,
+y la simple presencia de esos residuos de la pared celular presentes en una sustancia,
+si bien no provocarían enfermedad
+ni infección, sí podrían
+provocar fiebre
+y por eso todo producto inyectable
+debe de garantizar que es incapaz
+de producir fiebre
+y esto se realiza con la prueba de pirógenos
+la norma oficial USP
+requería un gran número de conejos
+que significaba
+que como pueden ver aquí en la prueba
+en esta fotografía de la prueba
+se movilizan a los conejos por varias
+horas
+y se les coloca una sonda rectal para ver su temperatura basal
+y posteriormente se les inocula en la vena marginal de la oreja
+una cierta cantidad de la sustancia inyectable que va a ser liberada al mercado.
+Como se tiene la temperatura basal del conejo, una vez que se inyecta esta sustancia,
+prueba se espera para ver
+si aumenta la temperatura
+del conejo en un grado centígrado
+si aumentara en un grado centígrado
+o más
+la temperatura del conejo
+se consideraría que esa
+sustancia que se le inyectó
+es portadora de pirógenos
+es decir, de restos de
+endotoxinas bacterianas
+y por lo tanto deberá
+de descartarse ese lote
+del producto inyectable
+o deberá reprocesarse
+hasta que se alcance que carece completamente de pruebas o de pirógenos
+que pudieran desencadenar fiebre.
+Como ven, es una prueba que es sumamente costosa
+porque hay que tener bioterios con un gran número de conejos
+para realizar la prueba y requiere bastante tiempo
+puesto que requiere que todo un día los conejos al menos 12 horas
+estén inmovilizados para estar esperando si reaccionan a esta sustancia.
+Actualmente se ha sustituido la prueba de pirógenos en la mayor parte del mundo por una prueba diferente,
+que es la prueba de lisis de amebocitos de límulos.
+Esta prueba de lisis de amebocitos de límulos en realidad se basa en obtener sangre,
+como puede ver en la diapositiva, la sangre de este cangrejo primitivo.
+Es un cangrejo bisagra, también le llaman, o cacerolita de mar,
+que es un cangrejo que
+tiene un sistema
+inmunológico muy sencillo
+sus células sanguíneas
+no están diferenciadas como pueden ver
+es un líquido
+transparente que en combinación
+con el recipiente donde
+la están colocando toma una tonalidad azul
+y eso es por el conservador
+que se le va a dar a las células
+para ofrecer la prueba
+y entonces se obtiene directamente
+del corazón de estos animalitos
+sus células sanguíneas, esa linfa que
+contiene a los amebocitos. Sabemos que
+los amebocitos de este cangrejo de mar,
+si son enfrentados in vitro con
+endotoxinas, los amebocitos coagulan y
+se precipitan en una placa de vidrio,
+es decir, en un portaobjetos podríamos
+ver este proceso de precipitación y lo
+podemos ver directamente ya sea en
+microscopio o al ojo desnudo. ¿Qué es lo que nos indica esto? Pues nos indica entonces que de esta
+manera se sustituye el enfrentarlos al suelo de los conejos o a la sangre del conejo directamente
+la sustancia, sino que la sustancia muestra, se coloca en una placa de vidrio, se mezcla con la
+sangre de los límulos, que son estos amebocitos, y los amebocitos reaccionarían directamente con
+endotoxina y se precipitaría.
+Esto nos hace una prueba in vitro
+entonces, pero que requiere
+todavía de células
+de un ser vivo.
+Si bien el cangrejo
+no se mata, los cangrejos
+no mueren por la obtención de
+su
+linfa, e
+incluso después de que son
+sometidos a este proceso, son liberados
+nuevamente al mar, si hay
+una alta mortalidad de estos animales
+y si se consume un gran número de
+animales. Las cifras que establecen es
+que se, estos artículos que ustedes ven
+aquí abajo, ¿no? Que nos dice que, por
+ejemplo, en 2018 nos dice, salven al
+cangrejo de mar, ¿no?
+Dado de que hay alternativas ya para
+poderlo correr sus pruebas. Bueno, pues
+utiliza alrededor de 500 mil cangrejos
+al año, la industria farmacéutica, para
+poder obtener la sangre suficiente para
+realizar todas las pruebas que se exigen
+en el mundo para estos productos inyectables.
+Y se afirma que aproximadamente un 30% de estos cangrejos mueren
+ya sea por el traslado desde que son retirados del mar
+hasta el laboratorio, por el propio proceso de obtención
+de la sangre en el laboratorio o por su muerte en el traslado
+del laboratorio a liberarlos nuevamente al mar para que se recupere.
+Y entonces esta alta mortalidad de estos seres vivos
+ha dado la pauta para que se esté buscando una alternativa más
+que ya no utilice estos animalitos tampoco.
+Así como no se utilizan ya conejos, que no se utilicen más tampoco estos animalitos.
+Esa prueba que se ha desarrollado ya existe y se está tratando de introducir.
+La Unión Europea sobre todo ya está tratando de introducirla
+y sustituirla completamente de sus laboratorios.
+Sin embargo, en los Estados Unidos aún no se acepta esta prueba, básicamente porque las compañías que tienen patentada la prueba de límulus, pues ejercen una alta presión para no sustituirla y seguir utilizando su prueba.
+La prueba actualmente trabaja directamente con un factor recombinante que es sintetizado, es sintético y que proviene o copia, es una clona, una clonación de la proteína que reacciona de los amebocitos directamente con las endotoxinas.
+Es decir, partiendo de la prueba anterior, lo que se obtiene básicamente es un clonado, una proteína clonada que mimetiza exactamente la acción del factor recombinante de límulos, que es el que se une a las endotoxinas y provoca esta reacción de coagulación que mencionábamos.
+Entonces, la prueba se puede realizar en laboratorio en la ausencia completa de límbulos ya porque se ha sintetizado artificialmente esta proteína
+y es una proteína con una alta especificidad para las bacterias gregg negativas.
+Entonces, esto se puede ver directamente a través de una prueba de ELISA y se puede ver directamente.
+Puede hacerse directamente sangre humana, todos los hospitales tienen sangre humana que se utiliza para transfusiones, pero ni siquiera se utilizaría sangre para transfusiones, sino que la sangre humana tiene un periodo de vida dentro de estas instituciones.
+¿Por qué? Porque los eritrocitos llegan a un momento en que no pueden estar almacenados mucho más tiempo.
+Entonces, esta sangre que ya va a ser desechada, que ya no va a poder ser utilizada para una transfusión,
+puede ser utilizada para estas pruebas in vitro y se realiza entonces esta prueba en sangre de humano.
+Se incuban unas gotas de sangre humana con la muestra problema y la presencia de este factor recombinante sintetizado en el laboratorio
+Y básicamente las células de defensa van a empezar a liberar citocinas, las cuales van a reaccionar con este factor recombinante y se puede pedir por ELISA la reacción.
+De esta manera podemos realizar la prueba in vitro completamente sin la necesidad ya de animales.
+Esta prueba es sumamente efectiva, se ha probado en muchas universidades e instituciones,
+aquí está la lista de autores que han realizado pruebas,
+desde el 2011 existen 10, perdón, desde agosto del 2010, noviembre del 2009,
+existen ya esta prueba y se ha realizado por diferentes laboratorios
+y ha mostrado que es altamente específica y que sí funciona.
+Sin embargo, todavía se está trabajando para que se implemente y se difunda más uso.
+Les digo, básicamente en Europa ya se utiliza, en los Estados Unidos se utiliza, pero todavía existe reticencia a utilizarla porque está la otra prueba del límibus que tiene mayor reconocimiento por algunos laboratorios y autoridades federales de Estados Unidos.
+En México todavía no está esta prueba, pero es aceptable ya si estuviera presente.
+Entonces, como podemos ver a través de estos dos ejemplos que he mostrado, vemos que hay factores que determinan el uso de alternativas y métodos complementarios.
+Es decir, las alternativas van surgiendo tanto por eventos económicos, obviamente del ejemplo que les di de la prueba de pirógenos y de la prueba diagnóstico de gestación, es mucho más barato utilizar otras pruebas que utilizar conejos, por ejemplo.
+Por el costo que implica manejar un bioterio, manejar todas las instalaciones, los costos. Obviamente los avances científicos también nos dan la pauta para este cambio. El hecho de que descubriamos los anticuerpos monoclonales y que se pudieran fabricar sintéticamente de manera específica contra la gonadotropina crónica humana, pues nos dio el avance para poderlos incluso fijar a una tira reactiva y poder restablecer una pauta.
+pruebas de laboratorio sumamente sencilla y que puede manejar cualquier persona sin un alto
+conocimiento científico. También surgen reglamentos que nos dicen que debemos de buscar alternativas
+al uso de los animales de laboratorio y obviamente la conciencia bioética nos dice que si es
+posible actualizar nuestros procedimientos y mejorarlos, pues debemos de hacerlo. Y como
+pueden ver en estos dos ejemplos que les
+he dado, está presente estos cuatro
+elementos que he mencionado que motivan
+la búsqueda de alternativas y métodos
+complementarios.
+Hay muchas fuentes de información donde
+podemos encontrar esto, incluso la ley
+para el bienestar de los animales de los
+Estados Unidos tiene algunos datos. La
+norma 062 establece que debe de
+revisarse los protocolos por el SICUAL
+y es responsabilidad entonces del SICUAL dar alternativas al investigador para que considere si es conveniente utilizarlas
+y puede mejorar su investigación a través de utilizar esas alternativas.
+Pero por otra parte, siempre se le va a pedir al investigador que demuestre que no hay otra alternativa al uso de los animales.
+Es decir, su proyecto de investigación deberá indicar por qué está utilizando animales, por qué ese animal en particular
+y justificar por qué es necesario que utilice animales
+si ya revisó, si existen otras alternativas.
+El reglamento de la Ley General de Salud Humana
+establece cómo deben trabajar los bioterios
+y el reglamento de la Ley Federal de Sanidad Animal
+también establece que debe de existir este CICUAR.
+Uso de sistemas inanimados como alternativas.
+Mencioné que existían modelos inanimados
+que podemos llegar a utilizar las alternativas.
+¿Cómo son estos? ¿Qué son estos modelos inanimados?
+Pues nos referimos a maniquís, simuladores o figuras que nos pueden sustituir el uso de los animales en algún momento,
+como sobre todo en aspectos de docencia o de demostración.
+También existen modelos basados en programas de computadora, videos, simuladores electrónicos,
+que nos pueden también ayudar a poder comprender ciertos procesos.
+Hay pruebas químicas e incluso físicas y electroquímicas que nos pueden ayudar también a procesamiento de muestras, análisis que nos podrían llevar también a sustituir el uso de los animales y también existen estudios epidemiológicos que nos podrían indicar de qué manera se está comportando un fenómeno y sería sin necesidad de utilizar animales que podemos llegar a conclusiones.
+o por haber conocido previamente el desarrollo de la enfermedad anterior, entonces podríamos también hacer este tipo de análisis.
+Estos son algunos ejemplos. Por ejemplo, aquí tenemos este tutorial de fisiología virtual que ustedes van a poder manipular.
+Está presente en su presentación y ustedes van a poderlo observar y pueden ver cómo funciona este tutorial que permite preparación de soluciones fisiológicas.
+El programa tiene la explicación intrínseca y se puede ir viendo cómo va funcionando el proceso para enseñarnos a preparar soluciones fisiológicas y conocer sus efectos también.
+Vemos cómo podemos probar el efecto de estas sustancias en este simulador que nos muestra cómo podemos tomar muestras de tejido muscular en el músculo liso y ver el efecto.
+Vemos ahora en el área de registro cómo se observan ya datos del efecto de esta sustancia en el músculo liso y de esta manera podemos aprender a valorar la concentración de una sustancia dada con respecto a ese efecto fisiológico.
+Otros modelos, ¿verdad? Como este, nos pueden permitir también estudios de preparados de músculo de rana. Aquí tienen la dirección electrónica donde lo podrían estudiar, revisar.
+Y este es otro modelo computarizado que nos permite conocer cómo funcionan las drogas en estos ratones animados.
+Entonces, sin utilizar animales, podríamos estudiar a través de estos videos los efectos.
+Podemos correr el video para que ustedes lo puedan ver.
+en el cerebro, específicamente 7 diferentes drogas recreativas que podrías tener en tu cerebro.
+Así que voy a seleccionar este mouse aquí y consume un poco de heroin y vamos a
+mirar lo que está sucediendo en su cerebro ahora mismo. Así que estamos zoomando en el cerebro,
+vamos a ver si podemos ver algunas actividades sinápticas, así que los neurotransmitidores
+están siendo lanzados y se están conectando a los receptores aquí. Antes de que el heroin
+entre en el sistema, los neurotransmitidores inhibitorios son activos en el sináptico.
+otros modelos inanimados que podemos utilizar son estos
+que también son estudios de computadora o trabajos en computadora que nos permiten de manera tridimensional
+estudiar la anatomía de animales, como por ejemplo este ratón que incluso está en 4D
+y que nos llamamos el boby o ratón fantasma, dado de que podemos visualizar todos sus órganos
+e incluso podemos ver cortes transversales hechos por tomografía axial computarizada
+que nos permiten ver como rebanados de sus órganos
+y analizar sus características funcionales.
+Modelos ya que podemos manipular
+son estos modelos plásticos o maniquís
+en los cuales se puede llegar a practicar procedimientos.
+Podemos, por ejemplo, hacer en esta rata
+que se llama la coca en rat,
+que es una rata comercialmente disponible,
+podemos hacer sondeos,
+aprender a hacer sondeos por la boca
+y podemos ver por esta ventana que tiene en el tórax
+si estamos llegando directamente al esófago y al estómago
+y de esta manera aprender, practicar antes de hacerlo en un animal vivo.
+Otro modelo es este, es un modelo que nos permite también hacer este sondeo
+pero también nos permite realizar inyecciones, incluso inyecciones intracardíacas.
+también tienen una cola que tiene vasos sanguíneos plásticos rellenos de colorante
+en los cuales podemos aprender a tomar muestras de sangre
+aquí también en la diapositiva vemos un pequeño ratoncito
+que nos enseña cómo sujetar a los ratones
+vamos a ver cómo han evolucionado ya las técnicas de sujeción y movilización de estos animales
+y a veces no es necesario tomarlo de la cola como vimos en los videos
+o presionarlo de esta manera como se ve en este modelo inanimado,
+sino que hay modelos más sencillos todavía que nos permiten manejarlos.
+Algunos modelos de estos modelos inanimados de ratas han evolucionado
+tanto que llegan a la sofisticación de tener, como lo vemos en la diapositiva,
+pequeños organitos en su interior.
+de tal manera que podemos ver las diferentes estructuras anatómicas
+y nos pueden servir para hacer una gran cantidad de procedimientos para entrenamiento quirúrgico.
+Vemos aquí en la diapositiva cómo se observa el riñón,
+cómo se observan los principales vasos sanguíneos, arteria, aorta y vena cava,
+las ramificaciones de la vena y la arteria renal, cómo se unen a los vasos troncales
+Y de esta manera podemos practicar hacer cirugías en estos pequeños animales.
+Por ejemplo, en estos animalitos de simulador podemos realizar anastomosis, como la anastomosis terminoterminal, es decir, estamos uniendo intestinos, terminolateral, lateral, lateral.
+Es decir, podemos hacer uniones de sus tejidos intestinales para poder practicar.
+Como son estructuras muy pequeñas, esto es lo que permite que los microcirujanos
+realicen prácticas antes de poder ya realizar trabajos directamente en animales
+y después pasar a tejidos con los pacientes.
+Se pueden hacer canulaciones como en la vena yugular, en la vena porta, en la vena renal,
+en la arteria iliolumbar, incluso localizar el conducto torácico y hacer canalizaciones.
+Y algunas cirugías de trasplantes que se pueden hacer son las de corazón, las de riñón, obviamente de vasos sanguíneos y algunas prótesis que se pueden intercalar, pues simulamos huesos y entonces se podrían incluso cambiar secciones de fémur o de otras estructuras.
+Entonces, estos animales plásticos permiten que los cirujanos practiquen antes en estos animales y después ya pasen a animales vivos y a ratas vivas, en las cuales ya practicarían también el procedimiento.
+Sin embargo, el verlo hecho primero en estos modelos inanimados nos reduce una gran cantidad de animales que podrían perder la vida durante el proceso y que finalmente no garantizarían que se aprende el proceso realmente, sino que primero garantizamos que pueden hacer procedimientos en los animales modelos, en estos maniquís,
+Y una vez que lo dominan, pasamos al estudio en animales.
+Otro modelo que se utiliza en medicina veterinaria es este perro, este perro sintético,
+que también se conoce como un modelo de alta fidelidad,
+en la cual el perro simula todos estos elementos que hemos mencionado ya en la pequeña rat,
+pero este lo reúne en un animal más grande, tiene los órganos completos de todo un animal vivo,
+pero es completamente sintético, vean la textura de los músculos, vean la apariencia, incluso estos animales tienen una circulación sanguínea artificial dada por una bomba que circula líquido de color rojizo caliente y entonces al tocar los órganos notimos el calor como si estuvieran vivos, la textura es muy similar a la textura de animales vivos
+Y esto va a permitir que los estudiantes de veterinaria puedan practicar procesos experimentales o procesos quirúrgicos en estos animales sin necesidad de trabajar primero con seres vivos.
+Repito, no es que se sustituya ya la enseñanza con animales vivos, sino que se reduce drásticamente y se facilita la comprensión de los procesos utilizando estos modelos.
+Estos modelos permitirán que el alumno conozca todos los principios básicos de la cirugía, aprenda estas técnicas, todo el procedimiento previo al proceso quirúrgico y durante el proceso quirúrgico y una vez que lo domine en estos maniquís ya podrá pasar a hacerlo directamente en animales vivos.
+pero ya ha aprendido antes en este lugar y por lo tanto se reduce muchísimo la cantidad de animales que necesitarían originalmente para hacer este proceso de aprendizaje.
+Todo esto no lo puede dar este perro sintético para capacitación quirúrgica.
+Bien, mencionábamos que otras alternativas pueden ser la reducción a través de una mejor planeación estadística de los experimentos
+y también una mejor búsqueda bibliográfica y de asesoría para diseñar el experimento.
+Es decir, siempre que se vaya a hacer una investigación, debe de hacerse una consulta con una persona que maneje estadística
+para saber cómo van a ser manejadas esas variables, cómo van a ser analizadas.
+Y antes de realizar el experimento, antes de realizar los procedimientos en el protocolo, se habrá de especificar cuáles son las estrategias y planeación estadística que se van a manejar y además obviamente que búsqueda bibliográfica se realizó para evitar la repetición del experimento o que en el diseño del experimento se caigan errores en los cuales ya habían caído algunos otros autores y por lo tanto fracase el proyecto experimentado.
+Entonces, esto también nos reduce el número de animales al estar haciendo estos análisis estadísticos previos, así como esta búsqueda bibliográfica.
+La búsqueda bibliográfica junto con la consulta estadística, pues son cambios significativos inmediatos en el uso rutinario de la investigación que nos reduce una gran cantidad de animales para la investigación.
+Entonces, siempre deberá estarse revisando las fuentes bibliográficas y siempre deberá haber una consulta estadística accesible que nos permita garantizar que estaremos utilizando el menor número de animales posible.
+Existen lugares donde uno puede buscar información específica sobre procesos experimentales que nosotros vayamos a realizar.
+Por ejemplo, está el Centro de Información para el Buen Uso de los Animales, AWIC, que se ha establecido para ser observado en caso de duda.
+Este centro AWIC pertenece a la Biblioteca del Congreso de los Estados Unidos y se puede acceder directamente a través de esta dirección electrónica que les pongo aquí.
+ustedes pueden de esta manera ingresar a bases de datos de la biblioteca del Congreso de los Estados Unidos
+donde se tienen libros y artículos publicados sobre bienestar animal o sobre el uso de animales en investigación
+y de esta manera saber si su experimento ya ha sido realizado antes
+o qué problemáticas se han presentado en el tipo de experimentos que ustedes van a realizar.
+Con esto entonces se puede tener mucho mejor información para planear el protocolo de investigación.
+Otras fuentes de obtención de estos datos son las bases de Medline, de Agrícola, de CRIS, de Biosis, PubMed, que son lugares donde uno puede encontrar información de investigaciones que ya se han realizado y que posiblemente son muy similares a lo que nosotros intentamos realizar con nuestro proyecto de investigación.
+Existen libros al respecto, aquí está una serie de publicaciones que pueden encontrarse, tanto como revistas como libros que nos pueden dar acceso a la información de alternativas al uso de los animales de laboratorio o incluso de animales domésticos.
+Como les decía, es conveniente hacer una consulta estadística, sobre todo para determinar el tamaño de muestra. Un protocolo de investigación no está completo si no indica cómo obtuvo el tamaño de muestra que está solicitando para su proyecto de investigación. Y esto debe ser bajo la asesoría de una estadística.
+No es válido decir, yo uso pocos animales, mi experimento solo utiliza 5 o 6 animales, ¿cuál es la base para utilizar 5 o 6? ¿Por qué no 3? ¿Por qué no 7? ¿Por qué no 8? ¿Cómo determinan ese número?
+No es porque otros autores ya lo han publicado de esa manera, no es porque ya con eso me han salido los experimentos, sino debe de haber una base científica para determinar eso.
+Y eso no nos puede dar la consulta para determinar el tamaño de muestra.
+Obviamente existen fórmulas de estadística que nos permiten hacer esto y aquí les muestro una referencia geográfica que nos puede ayudar a determinar nuestro tamaño de muestra.
+Acerca de cómo planear esta consulta estadística, de cómo hacer esta buena búsqueda geográfica,
+existen lugares incluso que apoyan a personas que tengan problemáticas para esto,
+para que puedan encontrar las mejores alternativas a su proyecto de investigación.
+Es así que el doctor Michael Festin dirige el Centro Nacional para el Reemplazo,
+el Refinamiento y la Reducción de Animales en Investigación, que se encuentra en el Reino Unido.
+Ahí él preside el Comité de Diseño Experimental y Análisis Estadístico. En este Comité de Diseño Experimental y Análisis Estadístico se puede consultar al equipo del doctor Michael Festin su protocolo de investigación y él les puede dar análisis y consejos acerca de cómo mejorar su proyecto de investigación.
+Este centro, ya existen centros similares en los Estados Unidos y también proporcionan información, si bien no directa como en el caso de Inglaterra,
+sí puede uno consultar sus bases de datos acerca de los proyectos de investigación similares al suyo que se le han dado
+y puede encontrar también alternativas que están disponibles o que apoyan incluso estos organismos para mejorar la investigación que se realiza con animales.
+Ya en el campo de aplicar pruebas o procedimientos, pues existen pruebas físico-químicas que permiten realizar la investigación sin el uso de animales y que nos pueden dar información para nuestros proyectos de investigación biomédica.
+Hay técnicas relativamente recientes en las que se basan estas pruebas psicoquímicas y son una forma diferente de abordar la problemática de la investigación. Vamos a ir viendo en cada una de las siguientes láminas algunos de estos ejemplos.
+Por ejemplo, una prueba clínica que se utiliza para el reemplazo de la prueba de irritación ocular o prueba de traits
+Es el utilizar una matriz proteica que se opacifica cuando se expone a sustancias irritantes
+Por ejemplo, se basa en la capacidad para reaccionar ante sustancias que modifican el pH, por ejemplo
+Y entonces, al cambiar el pH de la solución por la presencia de esta sustancia, pues eso se convierte en un agente irritante que puede pacificar la matriz poroteica y eso nos daría la pauta para sustituir esta sustancia y no dejarla utilizar en tejidos vivos.
+Existen otros tipos de pruebas como los biosensores que son utilizados para muestreo secuencial
+También detectan cambios de pH en cultivos celulares
+Y permiten rápidamente con una alta sensibilidad y reproducibilidad realizar pruebas in vitro
+Que nos pueden dar información para descartar alguna sustancia antes de utilizarla en seres vivos
+Se ha demostrado que correlacionan muy bien con los seres vivos y por lo tanto son pruebas que son aceptables para sustitución de pruebas con animales.
+Aquí tenemos un ejemplo de una publicación en la cual se utiliza cromatografía líquida como una alternativa a los ensayos para ver la potencia de la hormona tirotropina.
+y sin necesidad de utilizar seres vivos, se puede entonces por colmatografía líquida realizar estas pruebas.
+Esto lo tomamos de esta reciente presentación que se nos hizo durante el curso de métodos alternos al uso de los animales en investigación.
+En Brasil hay un centro, que las siglas aparecen aquí arriba, BRACMA, que se refiere al Centro Brasileño de Validación de Métodos Alternativos.
+Y ellos han probado diferentes técnicas que permiten sustituir animales en diversas pruebas biológicas.
+Tenemos aquí, por ejemplo, un ejemplo de la electroforesis bidimensional que se utiliza para análisis de proteómica.
+Aquí tenemos un mapa proteómico por eletroforesis bidimensional que nos puede permitir conocer cuáles son las proteínas de membrana de Neisseria meningotiris del serogrupo B y podemos entonces a partir de estas proteínas identificadas conocer cuál sería su efecto biológico en los animales.
+También existe otra forma de abordaje que sería la espectrometría de masas a proteínas y péptidos, estas técnicas recientes que les decía que se han desarrollado, que nos permiten analizar las proteínas y saber a partir de la estructura de estas proteínas cuáles son los efectos que pueden tener en los seres vivos.
+El desafío es caracterización de todas las estructuras complejas, como la insulina, y entonces una vez que se puede estudiar la molécula, que se puede analizar la molécula, se podría intuir cuáles son los efectos que puede tener.
+Algunos conceptos que es necesario manejar cuando está uno tratando de utilizar estos nuevos métodos de análisis
+pues son palabras que ya conocemos o que tenemos que conocer su interpretación en el contexto de la investigación
+Por ejemplo, todos hemos oído hablar de la palabra genoma
+y todos sabemos que es la información hereditaria de un organismo que está codificada en su DNA
+Esto va a incluir tanto los genes como las secuencias que no estén codificadas.
+Se refiere a toda la información genética de ese individuo, de ese ser vivo.
+¿Pero qué es el transcriptoma?
+Bueno, el transcriptoma es la colección de todas las lecturas de genes presentes en un organismo.
+Es decir, esos RNA mensajeros, esos RNA ribosomales, esos RNA transportadores
+y también los RNAs presentes en las mitocondrias.
+Por lo tanto, el transcriptoma es el reflejo directo de la expresión de esos genes.
+Es decir, los genes expresados, los genes que están activos, es ese transcriptoma.
+Por otra parte, también existe el proteoma,
+que es el grupo completo de proteínas elaboradas por un organelo,
+fluido biológico, tejido o un organismo en un momento dado.
+El metaboloma, ¿verdad?, sería otro concepto más.
+Se refiere al constructo de todos los metabolitos de una célula,
+de un fluido biológico, de un tejido, un organismo.
+Es decir, tenemos que si bien sabemos cuáles son los genes,
+a partir de que se hizo el mapa genético de humanos y de varios animales,
+encontramos que en realidad son pocos genes para la cantidad de funciones y de proteínas que hay.
+Quiere decir que una proteína sintetizada por un gen puede hacer diferentes funciones.
+De hecho, lo vimos en el esquema, en el video donde nos presentaron los ratones que asecían ciertas drogas o que habían ingerido ciertas drogas.
+Vimos cómo una misma proteína puede tener diferente función dependiendo del sitio donde se ubique.
+Ya vimos que había algunas proteínas como la serotonina que dependiendo del sitio donde están presentes pueden tener diferente función. Bueno, eso nos da la explicación entonces por qué no solamente es necesario conocer el genoma, sino también cómo se transcribe en esa información genética y el proteoma verdad, este complejo de proteínas, cómo están constituidas, pero cómo producen metabolitos los organelos a partir de esas proteínas.
+y como son metabolitos, tienen diferentes funciones.
+Otro concepto que ha evolucionado más todavía ahorita es el de interactoma.
+¿Qué es esto del interactoma?
+Bueno, para poder ejemplificar lo que es el interactoma,
+hablaremos de un refrán popular que dice,
+dime con quién andas y te diré quién eres.
+Es decir, podríamos saber cómo funciona o qué funciones tiene una proteína
+dependiendo de las interacciones que está teniendo con otras proteínas.
+Por ejemplo, tenemos entonces que hay ciertas proteínas
+que tienen asociaciones e interacciones con otras proteínas.
+Esto es lo que llamaremos el interactón.
+Eso nos va a determinar entonces cuál es la función de esas proteínas
+y también nos va a permitir conocer cuáles son las redes internas de interacción
+proteína-proteína.
+Entonces, a partir de análisis físico-químicos como los que estamos describiendo hasta ahorita, podemos entonces ya conocer las funciones de una proteína sin tener que recurrir directamente al uso de animales vivos.
+Por ejemplo, esta publicación reciente nos habla de que el interactivo humano contiene más de 100.000 interacciones de proteínas,
+pero solo se conoce una pequeña parte actualmente.
+El desarrollo de esta técnica ayuda a los científicos a construir las redes de interacción proteica
+que sustentan todas las funciones celulares.
+Y para ello se están basando en la espectrometría de masas,
+es decir, a través de esta técnica fisicoquímica de la espectrometría de masas,
+van a establecerse todas las relaciones que tienen las proteínas,
+es decir, cada proteína, cuántas y qué relaciones tiene.
+Y a partir de esas relaciones podemos conocer su funcionamiento.
+Y esto antes de poder hacer un estudio en animales vivos.
+Como ven, entonces, ya hay bases fisicoquímicas para hacer este tipo de alternativas
+al uso de los animales de laboratorio.
+Aquí les presento las fotografías del grupo de PRAGMA, ¿verdad?, del Centro de Validación a Métodos Alternativos en Brasil, que realiza este tipo de estudios sin utilizar animales.
+Entonces, hay instituciones enfocadas incluso en Latinoamérica para esto.
+Y estoy presentando esta porque es la única institución en Latinoamérica que conocemos que está realizando esto actualmente.
+Pero en Europa, en Canadá, en los Estados Unidos, hay centros ya de validación de pruebas alternativas que están muy desarrollados.
+Otros sistemas inanimados son los modelos basados en programas de computador.
+Ya vimos esto de la relación de estructuras químicas y de actividad con la toxicidad, ¿verdad?
+Pero algunos requieren datos de un modelo en vivo para poder predecir puntos críticos, para eliminar compuestos tóxicos y para promover el diseño de experimentos en vivo de mayor calidad.
+Entonces, todas estas pruebas que hemos visto nos van a permitir realizar pruebas in vivo de mucha menor calidad y nos van a reducir o nos están reduciendo la cantidad de animales que utilizamos, puesto que tenemos mucha información antes de poder llegar a realizar pruebas en un ser vivo.
+Otro tipo de métodos son estos métodos in vitro que se están utilizando como alternativas, por ejemplo, métodos que utilizan para estudios de radiación, de inflamación, de toxicidad aguda y crónica, de inmunidad, de mutagenesis o de desórdenes del crecimiento.
+Un ejemplo de estudios in vitro, por ejemplo, en el cual se utilizan bacterias que las categorizamos como en el grupo de los animales, perdón, no son animales ni son plantas, son bacterias, pertenecen a ese reino, entonces no tienen un sistema nervioso en el cual pudiéramos hablar de dolor.
+Y las pruebas de otras bacterias nos pueden ayudar muchísimo también a detectar estas sustancias tóxicas, por ejemplo.
+Aquí está la prueba de Ames. La prueba de Ames se basa en el uso de bacterias, ¿verdad?, para detectar sustancias teratogénicas.
+traicionante, una prueba de una sustancia teratogénica
+utilizaba ratones, de los cuales se le inyectaba
+al ratón esa sustancia teratogénica
+y se esperaba por ver su progenie y ver si había
+daños en las crías, tanto a nivel
+embrionario como ya en el desarrollo posterior
+son cientos de animales que se socializaban
+y se les mataba antes de que llegaran
+a parir las crías durante la gestación para ver si había habido
+cambios en esos embriones
+Pero la prueba de IMSS viene a sustituir eso. Básicamente se trata de una chigela en la cual nosotros como conocedores de la vida de esta bacteria sabemos exactamente cuáles son los nutrientes que requiere en su medio de enriquecimiento para sobrevivir.
+Entonces, se cultivan estas chigelas en su medio enriquecido, en el medio en el cual puede sobrevivir, ¿verdad? Y se sabe cuáles son los azúcares y proteínas que se le deben de agregar a ese medio para que sobreviva.
+Pero se pueden tener también esas chigelas trasladadas a un medio en donde se enriquece el medio con una sustancia que tradicionalmente la chigela es incapaz de poder utilizar.
+Es decir, carece de las enzimas genéticas que le permitan utilizar un nutriente en particular.
+Y entonces se pasan estas chigelas a este medio negativo.
+Y al mismo tiempo se le agrega esa sustancia que desconocemos,
+que no sabemos si tiene capacidad teratogénica, es decir, capacidad de alterar las secuencias
+de DNA de la célula de esta bacteria y se le agrega. Bueno, si se le agregan a ese medio
+estas sustancias y se viera que la bacteria ahora es capaz de utilizar una sustancia que
+tradicionalmente no la venía utilizando, pues nos habla de una mutación. Nos habla
+de que esta sustancia tiene un poder mutagénico
+porque fue capaz de alterar las secuencias genéticas de la bacteria
+y hacerla capaz de poder utilizar una sustancia
+que tradicionalmente no utiliza en sus medios de cultivo.
+Si hay crecimiento de la bacteria, pues nos daría entonces
+que es positiva, como se ve en el esquema inferior.
+¿No? ¿Sí? Y si no hay crecimiento bacteriano, pues nos daría resultados negativos y podríamos entonces hacer un filtro de esta sustancia y decir, bueno, resultó teratogénica a nivel de mutagénica, perdón, a nivel de bacterias, no tiene caso pasarla a seres vivos más complejos, puesto que es mutagénica desde este nivel y descartarla completamente.
+Esto nos va también a salvar muchos seres vivos, puesto que no serían utilizados.
+Otros métodos in vitro son el cultivo de órganos, la forma tradicional en la cual se pueden obtener cultivos de órganos y células de animales y de seres humanos.
+Pero vamos a explorar también otros métodos como el cultivo de órganos en un chip y también la bioimpresión.
+El cultivo de órganos tradicionales es similar o próximo al utilizar animales vivos, puesto que estamos obteniendo tejidos de un animal, solo que en lugar de utilizar varios animales, solo tendremos un animal del cual obtenemos los órganos o un órgano y lo cultivamos.
+Eso nos reduce la gran cantidad de animales que utilizaremos en la prueba, puesto que ahora solamente trabajaremos con algunas células o algunos órganos de ese animal y no tuvimos que utilizar un gran número de animales.
+Por lo tanto, nos va a dar la simulación de esa estructura compleja con la que queremos conocer o podemos estudiar.
+No estaríamos utilizando seres vivos, conscientes, y por lo tanto no estaríamos haciendo sufrir o produciéndole dolor a un animal.
+Tiene la ventaja en el cultivo de órganos que presenta mayor diversidad biológica que un simplemente cultivo celular.
+Un cultivo celular solo nos da una dimensión de una capa de células, en cambio un órgano nos da toda la complejidad de la estructura del órgano.
+Un proceso tradicional de utilizar los cestos es, por ejemplo, obtener un animal al cual se le dé eutanasia, se perfunden esos órganos que uno necesita estudiar para tenerlos libres de sangre y evitar que pudieran dañarse.
+una vez que obtenemos esa muestra
+la cultivamos
+aquí vemos una rebanada de pulmón cultivada
+en un medio sintético
+e incluso podemos ver a nivel de microscopio
+las estructuras y vemos que no hay prácticamente diferencia
+entre el corte histológico de un ratón normal
+o un corte de una rebanada de pulmón
+que ha sido cultivado y que se mantiene viva
+sus células en este medio de cultivo
+¿Para qué se utilizan estos rebanados de pulmón en un medio de cultivo?
+Bueno, se pueden utilizar para evaluar la producción de toxinas en pulmón
+para conocer la biología de las células pulmonares
+o para evaluar el efecto de sustancias solubles
+que se agregarían al medio donde está cultivada la rebanada de pulmón
+¿Qué es lo que se evalúa?
+bueno, se evalúa la producción de tejido fibroso
+cómo se incorporan metabolitos o marcadores genéticos a las células
+cómo las células liberan mediadores celulares
+que pueden ser de señalización o efectos
+de los metabolitos o sustancias que estamos integrando
+y también se pueden ver directamente los cambios morfológicos
+qué alteraciones estructurales están teniendo estos órganos
+por lo tanto el órgano nos permite
+en cultivo nos permite conocer
+muchos de los cambios
+de los
+grandes cambios que se podían presentar
+en un animal sin tener que
+utilizar los animales en sí o el animal
+vivo en sí y hacerlo
+pasar por este proceso de intoxicación
+que requeriríamos puesto
+que lo hacemos todo en un
+medio de cultivo
+en medio in vitro
+no solamente se trabaja con pulmón
+hay muchos órganos que se pueden ya
+cultivar, como hígado, riñón, intestino, cerebro, páncreas,
+tinfonodos, vaso, corazón, entre otros, ¿no? Entonces, son
+muchos órganos que ya se pueden cultivar de esta manera,
+digamos, tradicional, en estas cajas de Petri, donde están
+siendo cultivados los órganos, o en otras estructuras más
+complejas, y se pueden analizar. Pero más recientemente, se ha
+avanzado la tecnología tan que podemos ya cultivar estos órganos y mantenerlos vivos en un chip.
+¿Qué es este cultivo de órganos en un chip? Bueno, se define como un dispositivo con cultivo
+celular en tercera dimensión que contiene microfluidos que simulan la respuesta fisiológica
+de un órgano completo. Son dispositivos transparentes, flexibles y del tamaño de un
+chip de memoria de computadora, por eso
+es que le llaman así, así como hagan de
+cuenta que tienen su memoria, su unidad
+de memoria de computadora que traen en
+el llavero, pues de ese tamaño pueden
+llegar a ser estas placas de cristal que
+contienen estas células u órganos
+cultivados. También se les llama
+microsistemas biomimétricos y es otra
+plataforma como la vamos a encontrar que
+está descrito en la literatura, como
+sistemas o microsistemas biomimétricos.
+¿Qué son? Pues son micro dispositivos creados para contener células y tejidos humanos o de otras especies para modelar o mimetizar estructuras, funciones y reacciones de una determinada condición o sustancia.
+Aquí tenemos una fotografía que nos muestra este dispositivo. Como ven, es pequeño, no tan pequeño como en este caso, como el de una memoria USB, pero de suficientemente tamaño pequeño como para manejarlo en la palma de la mano.
+Y como podemos ver, hay diferentes canales y pequeños fosos que contienen a los tejidos y los órganos que pueden manipular. Y ahí les puedo dar una referencia bibliográfica que nos habla de cómo pueden existir estos microchips.
+Debemos de manejar algunos conceptos importantes para comprender estos procesos.
+¿Qué es un órgano neurochip? Ya dijimos que son dispositivos para microfluidos.
+Están compuestos de un polímero flexible y resistente, este cristal o plástico que vimos.
+La mayoría de las veces es transparente.
+El tamaño es variable dependiendo del número de cámaras y canales que estén interconectados,
+en los cuales se perfunde un medio específico por microfluídica
+entre células específicas de órganos seleccionados que van a simular el funcionamiento.
+El dispositivo de cultivo celular reproduce las estructuras y relaciones complejas de los órganos vivos.
+Es decir, en este dispositivo vamos a tener diferentes órganos conectados por pequeños canalitos
+y estos canalitos van a correr con microfluidos que van a estar simulando la circulación sanguínea y la alimentación
+y obviamente de salida tendrán los metabolitos que ese órgano procesó y van a circular por esos microfluidos.
+Cuando hablamos de por humano en un chip, ya estamos hablando de diferentes órganos que van a estar interconectados
+para entender las respuestas del cuerpo humano como un todo, para probar cualquier efecto, ya sea metabólico, bioquímico, genético,
+por ejemplo, cualquier efecto que los fármacos pudieran causar cuando entran en contacto con nuestro organismo,
+para contar con resultados más confiables sobre los diferentes modos de acción.
+Entonces, podemos hablar de un órgano o podemos hablar de varios órganos o podemos hablar de conjuntos de órganos que nos van a simular algo que ya ocurre en los seres humanos o en el animal completo y entonces estos tienen esas diferentes denominaciones.
+Este análisis del 2020 nos muestra cómo estas diferentes estructuras pueden darnos información para la investigación científica y para las pruebas de laboratorio.
+Por ejemplo, si podemos graficar teniendo en el eje de las X la relevancia y complejidad del modelo que vamos a analizar, y por otro lado teniendo en el eje de las Y la capacidad de control y responsabilidad de un experimento,
+tendríamos que, por ejemplo, un cultivo celular tridimensional nos daría la más baja respuesta
+de contrabilidad y reproducibilidad y también de relevancia y complejidad.
+Cultivos que ya estén en cultivos de dos células o que estén dando nuestras imágenes de computadora
+que podemos analizar, pues ya nos dan una mayor control y reproducción de los experimentos
+pero nos siguen dando una baja relevancia o representación de la complejidad.
+Seguramente el modelo más complejo y que nos daría una alta reproducibilidad sería el utilizar animales,
+como lo estamos viendo aquí, pero estamos encontrando que el que nos puede dar la mayor complejidad
+y también la mayor reproducibilidad
+vienen a ser
+estos microfluidos
+de órganos en un chip
+¿por qué son mejores que los
+animales? ¿por qué trabajar
+con un órgano es mejor que con
+los animales? porque tenemos
+un mayor control de todas las variables
+que están afectando la
+investigación, porque tenemos
+y estamos eliminando la variable
+de diversidad
+o variación
+en el propio individuo y eso nos va a
+permitir entonces hacer la reproducción
+exacta del proceso y conocer con mayor
+detalle la situación. Recuerden que uno
+de los grandes problemas que tenemos en
+la investigación con animales es que se
+plantea que en muchas ocasiones los
+resultados con animales no son
+reproducibles en los seres humanos.
+Incluso a veces cuesta trabajo
+reproducirlos, aunque hayan sido en
+animales en otros mismos animales o
+similares. Entonces, por eso se habla de
+que cuando se trabaja con estos órganos
+en un chip, al estar trabajando con las
+células humanas directamente, estamos
+obviando este paso con animales y por lo
+tanto será mucho más práctico y más
+directo los resultados que utilizando a
+los animales. De ahí la importancia que
+están cobrando esta tecnología que nos permite tener las células humanas directamente para estudio.
+Entonces, ¿cuáles son las ventajas de tener órganos en un chip?
+Bueno, pues ya mencionaba esto, que nos encontramos en esta situación.
+Apenas el 10% de los estudios clínicos de medicamentos que fueron probados en animales tienen éxito.
+Es decir, un 90% de los estudios que fueron exitosos en animales
+no lo son cuando son en humanos los tratamientos.
+Ya mencionamos que se utilizan muchos animales
+para buscar estas respuestas de interacción entre diferentes órganos.
+Y ya vimos que la reproducibilidad también puede ser un factor importante.
+Aquí abajo tenemos los datos originales del estudio.
+Un 90% de los estudios preclínicos, es decir, estudios con animales, fallan cuando se realizan en experimentos con humanos.
+Un 95% de las drogas probadas por la industria farmacéutica como efectivas en animales fallan cuando ya son realizadas en pruebas con seres humanos.
+Y un 89% de los estudios animales no pueden ser reproducibles en esos aspectos cruciales de la investigación, es decir, experimentos que ya fueron hechos con animales, muchos de ellos no los pueden reproducir y esto nos provoca serios problemas de confiabilidad y validad de los resultados.
+De ahí que esta nueva tecnología está tocando cada vez mayor aula.
+Aquí tenemos en esta imagen, pues, la comparación de un método tradicional contra un órgano en un chivo.
+vemos en la parte superior
+el cultivo de células in vitro
+el uso de las pruebas en animales
+el uso de
+el uso de los resultados
+sin utilizar pacientes
+y ya vimos que esto puede tener un resultado impredecible
+que son costosos
+que se tardan mucho en desarrollar estas pruebas
+que tienen una baja precisión y que pueden ser altamente tóxicas
+y que requieren de la aprobación de la FDA de los Estados Unidos
+para aprobar un medicamento.
+En cambio, la ruta de órganos en un chip, pues uno utiliza animales.
+Se pueden dar datos que son relevantes para los pacientes
+porque estarían utilizados incluso sobre las mismas células del paciente
+en algunos casos, lo cual nos da que tienen
+una mayor predictibilidad, son mucho más rápidos
+y por lo tanto serían menos costosos a la larga
+y tendrán una alta precisión y una baja toxicidad
+y permitirían, junto con otros estudios,
+que sean aprobados por la FDA.
+La FDA ya empieza, de hecho este año ya autorizó
+que se pueden empezar a utilizar este tipo de estudios
+en reemplazo de animales.
+Entonces, repasando, tenemos aquí un modelo conceptual en el cual en los dibujitos estamos viendo que se podía tener un pulmón, se podía tener riñones, se podía tener intestinos, se podía tener el hígado, incluso el corazón y cultivos de corazón, y a través de los canalículos podríamos simular las rutas de llegada de estos metabolitos o las sustancias que estén en la prueba.
+Podemos ver aquí, por ejemplo, aquí si se da la sustancia sería como la imagen oral de que llega al intestino, del intestino es metabolizado en el hígado, los metabolitos del hígado pasan al riñón, pasan al corazón y después a la circulación general para llegar al pulmón y aquí habría el análisis de cuánta droga se pudo recuperar o fue metabolizada desde que fue absorbida por el intestino.
+Y eso ya nos puede dar más información. Aquí tenemos, por ejemplo, este equipo, lo vamos a ver ahorita más adelante. Esto nos muestra cómo este chip puede analizar los fenómenos que pueden darse en la respiración.
+Aquí lo que tenemos son dos cámaras de aire
+Y aquí tenemos, por ejemplo, lo que simularía la cámara de aire del pulmón
+Y en la parte de abajo lo que estarían los capilares
+Y podemos circular sangre, ver cómo difunden las células a través de la respiración
+Cómo llegan y cómo interactúan con las células respiratorias
+¿Cuáles son las ventajas de este órgano en un mechín?
+Pues varios modelos animales y de cultivo celular
+Nos sirven para identificar la eficacia de sustancias
+que no predicen adecuadamente la respuesta de las sustancias en los humanos.
+Es decir, esta problemática que tenemos a veces en estudios de animales
+que no correlacionan bien con resultados en humanos,
+pues nos puede dar esta gran ventaja al utilizar directamente células humanas.
+Algunos países o regiones prohíben experimentos con animales
+y en otros casos los costos impiden hacer los estudios,
+por lo que ha sido necesario y urgente desarrollar nuevos métodos predictivos
+de la eficacia de sustancias, así como de herramientas para su evaluación.
+Esa es una de las ventajas que también nos da el órgano en un chip.
+Es una aplicación basada en la tecnología de microfluidos,
+con base en el uso de micromáquinas,
+y los científicos han creado un sistema biónico sobre un chip con microfluidos
+que simula las principales funciones de los órganos humanos.
+Aunando en las ventajas,
+Es importante recordar que no solamente es una miniaturización, integración y bajo consumo de la tecnología de microfluidos, sino también la exactitud en el control de los diferentes parámetros como gradientes de concentración química y fuerza de corte.
+Además, puede construir cultivos celulares y realizar tejido a tejido y órgono a órgono interacciones de interfaz.
+De esta forma, se puede simular estructuras complejas, microambientes y funciones fisiológicas de órganos humanos.
+Se puede simular estas estructuras.
+Actualmente se han desarrollado muchos órganos en un chip de microfluidos
+Incluyendo chip de hígado, chip de pulmón, chip de intestino, chip de vasos sanguíneos
+Chip de corazón y chip multiórganos
+Varios se utilizan en forma práctica
+Por ejemplo, el chip de riñón se ha usado para tamizado de sustancias
+Y el chip de hígado para pruebas de sustancias tóxicas
+Entonces, como podemos ver, cada vez van creciendo más
+las aplicaciones que pueden tener estos chips.
+Vamos a ser un poco más prácticos en este concepto de los microchips.
+Por ejemplo, pulmón en un chip.
+En el 2010, el doctor Donald Ingber y su equipo del Instituto Weiss de Ingeniería Biológica de la Universidad de Harvard
+desarrollaron el primer modelo humano, órgano en un chip,
+de pulmón que produce la fisiología y la fisiopatología del órgano humano
+con una alta fibromialgia.
+Este es un sistema, como el que describí anteriormente,
+es una pequeña estructura en donde podemos encontrar canales de aire,
+un canal sanguíneo y un canal que en ese canal con aire tiene células de pulmón.
+Entonces han creado este pequeño microaparato,
+aparato, lo podemos ver ahí en el dibujito en la parte superior, que simula las funciones del
+pulmón para probar el efecto de los medicamentos. Vemos aquí la membrana, una membrana porosa que
+divide al canal principal, con células de pulmón humano que revisten las superficies de la membrana,
+aquí están las células de pulmón humano recibiendo, cubriendo esta membrana perforada,
+y por aquí, debajo de la membrana, vemos capilares o vasos, células de capilares sanguíneos.
+Entonces, esta membrana está revestida por una parte, por una cara, por células de vasos capilares
+y por otra de células de pulmón, tal como sucedería a nivel de una pared alveolar.
+Los canales que se encuentran al lado son canales de aire al vacío que aplican succión
+lo que ocasiona entonces que se comprima y expanda este canal simulando el proceso de respiración.
+¿Y cómo funciona? Pues al fluir el aire por la superficie de las células,
+el pulmón y su fluido semejante a la sangre que contiene las células inmunitarias fluyen en el fondo.
+Este sería el corte transversal donde veríamos aquí el aire y en ese canal de aire
+podríamos incluso ver bacterias o colocar bacterias que se impularan.
+Y abajo, en el fluido del canal sanguíneo, la sangre circulando con células de defensa.
+Cuando los investigadores introducen bacterias en el canal de aire,
+las células inmunitarias se mueven a través de la membrana hacia los canales de aire para combatirlas.
+Y eso es lo que vamos a ver ahora en nuestra imagen.
+Esta es la imagen de un pulmón en un chip y vemos cómo funciona en este video.
+The Lung on a Chip is a microdevice that has the potential to replace animals with the testing of drugs and toxins.
+The device, which is lined by human cells, mimics the mechanical and chemical functions of a living, breathing lung.
+With every breath, air enters the lungs, filling and expanding microscopic air sacs.
+Oxygen is transferred across lung and papillary cells and into the bloodstream.
+Esto es también donde se absorben los medicamentos aerosolicos y donde se forman las infecciones y los tumores en la luna.
+La luna en un chip es cristalina, flexible y de la tamaño de un pequeño estripe de memoria de computador.
+Pero contiene pequeños canales de polvo creados usando técnicas de fabricación de microchips.
+Un membrano flexible porcino separa los dos canales en el centro del dispositivo.
+Los lados opuestos del membrano son alineados por células de sangre y cápula humana y cápula.
+This mimics the arrangement of lung and blood vessel cells in the air sac of the lung.
+Application of cyclic suction in side channels makes the entire flexible sheet and cells stretch and relax rhythmically,
+just like our lung cells do when we breathe.
+In the lung-on-a-chip device, air flows over the top of the human lung cells
+and the liquid medium containing human white blood cells flows below the capillary cell layer.
+Para probar cómo bien el dispositivo de lungo y chip replicaba las respuestas naturales de los pulmones vivientes,
+introdujimos bacterias en el canal de aire para imitar una infección.
+Y introdujimos células blanqueras a través del canal de sangre.
+Luego vimos que las células blanqueras migraron a través del layer de células capilares
+a través de los poros del membrano central y a través del espacio de aire donde se engolpían bacterias.
+Aquí hay un video que muestra esta respuesta en tiempo real mediante el dispositivo.
+The tissue cells are not visible here, but we can see white blood cells flowing freely in the capillary channel of the device, just as they do in blood vessels of a healthy person.
+But when we infect the air channel by adding bacteria, the immune cells abruptly stick to the surfaces of the capillary cells on the opposite side of the membrane, located directly below the infection site.
+Aquí hay una vista magnífica que muestra una célula blanca que está migrando,
+haciendo su camino a través de la primera capilar de la célula capilar,
+girando a través del hueso contáctil y la membrana flexible,
+y luego se mueve fuera de foco hacia el otro lado.
+Cuando se ve desde el canal del aire, con todas las células visibles,
+se puede ver una célula blanca ronda que está subiendo desde abajo.
+Al igual que en una infección de sangre real, las células blancas, que ahora son de color rojo,
+color rojo, y se deshidrató y mató a los invadidores bacterianos.
+La lengua en un chip también puede mimicar los efectos tóxicos de los nanopartículos
+aeródromos en la lengua.
+De hecho, los experimentos con el dispositivo llevaron a la predicción de que la respiración
+aumenta su absorción en el blanco, y esto ha sido confirmado en los estados animales.
+Microdescriptos bioinspirados que pueden mimicar la función de un organismo humano
+como la lengua en un chip, podrían potencialmente reemplazar el testeo animal y traer nuevas
+terapias de pacientes más que en el futuro.
+Bien, como podemos ver, esta es una tecnología real que se
+utiliza y que sustituye el uso de los animales.
+Veamos otro ejemplo.
+En esta grabación podemos ver cómo las células cardíacas se contraen.
+Y están mostrándonos entonces que se puede cultivar este órgano y analizar
+los resultados de tratamientos en estos tejidos.
+También hay cultivos de neuronas
+y este sistema de nervioso nos muestra cómo se crecen
+o se prolongan las terminaciones nerviosas en vivo.
+Esta técnica nos permite incluso analizar
+diferentes quimioterapéuticos y perfil invasivo de microtumores
+como gliobastoma, carcinoma de células renales,
+pulmón y páncreas, cáncer colorectal,
+cáncer de ovario cervical y de próstata.
+Es decir, cada vez son más las aplicaciones que se tienen para estos tipos de estudios.
+El microchip o el órgano en una chip nos da una complicidad biológica
+que nos permite mejorar incluso las condiciones en las que ocurren estos procesos en animales.
+Partimos en un principio de líneas celulares y cultivos celulares,
+después pudimos hacer cultivos de células primarias, después pudimos hacer cultivos de células en dos dimensiones.
+Llegamos a crear organoides, realizamos pruebas en animales y podemos realizar las pruebas ahora a partir de las células humanas.
+Hay una gran diversidad de órganos en un chip que se han desarrollado ya.
+Hay diferentes organizaciones a nivel internacional haciendo estas estructuras.
+Y muchos de ellos, como se puede ver, se pueden conectar directamente a una computadora de tal manera que pudieran analizarse los datos de manera sistémica.
+Podemos ver que pueden ser de varias capas, lo que nos daría esa complejidad tridimensional y esos análisis que se podrían realizar.
+Por ejemplo, análisis de contractibilidad y conducción a nivel cardíaco, análisis de respuesta de la médula ósea, análisis de transporte y limpieza a nivel renal, análisis de metabolismo a nivel hepático, análisis de absorción a nivel intestinal, análisis también de absorción a nivel pulmonar y de su metabolismo y excreción.
+Entonces, se pueden estudiar todos estos fenómenos, pero in vitro.
+Tal vez el alcance más impactante y directo que se está dando ahora con estos órganos en un chip es que ya se está pasando a la tecnología de paciente en el chip,
+en el cual se haría el chip específico para el problema que está presentando ese paciente.
+se probarían los tratamientos
+por ejemplo en el caso de
+tumores directamente en ese chip
+y una vez que
+han sido probados en ese chip se
+elegiría la droga de elección o la
+mejor droga o tratamiento para
+ese paciente sin tener
+que pasar por el mismo paciente
+en diferentes tratamientos o
+llegar a utilizar animales
+para poder encontrar el tratamiento
+idóneo. Sin embargo
+no todo es perfecto y esto
+todavía está en un proceso de mejora
+Y existen algunas desventajas. Por ejemplo, el efecto de superficie. Debido a la pequeña cantidad de los fluidos, se puede afectar el análisis de algunos de los productos que se absorben. Al inyectar varios fluidos, los fluidos relevantes pudieran no mezclarse adecuadamente y, por lo tanto, darnos información tergiversada.
+y es necesario contar con un equipo específico para obtener resultados confiables.
+Esta es una publicación del 2022 que nos da ya información al respecto.
+También para poder llegar a utilizar estos órganos en un chip,
+pues es necesario pasar por etapas de validación y estandarización,
+que es lo que están haciendo estos centros de métodos alternos
+o de validación de los métodos alternos que vimos en diferentes partes del mundo.
+Es necesario establecer estándares de desempeño para la validación analítica y cualificación biológica de estos órganos en un chip.
+Bien, pasemos a otro método alternativo in vitro, el método de la bioimpresión.
+La bioimpresión, denominada en inglés bioprinting, se refiere a una técnica inspirada en la impresión de tercera dimensión que utiliza impresoras que depositan una biotinta, es decir, una sustancia compuesta por células en un hidrogel a base de agua, pero biocompatible, bajo una secuencia programada por computadora para formar el tejido u órgano deseado.
+Vos demos un ejemplo al respecto.
+para ayudar a las células o enseñarles cómo interaccionar con las otras y cómo proporcionar estímulos eléctricos
+para tener una buena contracción o empapamiento del corazón.
+En el año que viene, esperamos llevar estos corazones y trasplantarlos en ratas o en ratas.
+Es decir, el avance de la bioimpresión nos permitirá en el futuro tener órganos
+desarrollados artificialmente para sustitución.
+Este es un primer intento y se está trabajando para poderlo trasplantar gradualmente en una rata
+y ver si realmente funciona este mecanismo.
+Esta es la forma como se pueden hacer otro tipo de biopresiones.
+Aquí pueden haber seminarios donde se puede aprender a cómo crear estos dispositivos
+que son estas placas que hemos visto para órganos en un chip a través de impresión de tercera dimensión.
+Por ejemplo, animales no sintientes o con una capacidad diferente de su dolor serían, por ejemplo, moluscos, planarias, demátodos, insectos, protozoarios, peces u otros animales que podríamos considerar.
+¿Qué nos dan estos animales?
+Pues pueden ser utilizados para proporcionar modelos simplificados de un problema de animales mucho más complejos.
+su percepción del dolor es diferente al de los mamíferos
+y desde el punto de vista económico su costo es menor de obtención y de mantenimiento
+y también tiene un ciclo de vida corto.
+¿Por qué utilizar peces como animales de laboratorio?
+Bueno, tienen la característica de que son animales complejos,
+están adaptados al medio ambiente,
+hay una gran diversidad de tamaño, son fáciles de producir
+Y frecuentemente les pueden hacer estudios de embriología, neurobiología, endocrinología, biología ambiental, toxicología y carcinogenesis.
+Ya existen mucha información al respecto e existe tecnología específica para su manejo y crianza, así como su uso en laboratorio.
+Por ejemplo, entre las ventajas es que se tienen que responder a muchas toxinas de forma similar a las ratas y los ratones
+y son particularmente útiles para probar sustancias químicas directamente en el agua,
+sustancias carcinogenéticas como el cáncer de hepático que es muy similar al que sufren los mamíferos
+o efectos de la mutagénesis, de la teratogénesis y también de la reproducción.
+Otros modelos que podemos utilizar es el uso de sistemas in vivos modificados como alternativa,
+es decir, utilizar a los animales que tradicionalmente se utilizan como animales de laboratorio
+pero modificarlos de tal manera que puedan presentarnos procesos más complejos
+y sustituir a animales como primates no humanos, animales domésticos y animales de compañía.
+¿Qué son los sistemas in vivo modificados?
+Por ejemplo, son los animales transgénicos o animales reconstituidos que les denominamos humanizados.
+¿Animales transgénicos?
+Pues los animales transgénicos generalmente son roedores de laboratorio a los cuales se les integra DNA exógeno en sus células sexuales como resultado de un proceso experimental controlado.
+Básicamente lo que hacemos es tener una secuencia específica de DNA que multiplicamos en el laboratorio hasta tener millones de copias iguales.
+Y una vez que obtenemos ovocitos recién fecundados de no más de 24 horas de fecundación, fecundados de una ratona, pues inoculamos en esos ovocitos fecundados este material genético producido sintéticamente.
+Como es un ovocito recién fecundado, aún no se ha realizado la primera división mitótica
+y por lo tanto no se ha fusionado el material del esperma con el del óvulo.
+Y se deposita en el citoplasma este material genético para que cuando ocurra la división genética,
+la primera división celular, cuando ocurra este proceso en que se formen los cromosomas
+y se unan a los microtúbulos del acrosoma,
+entonces puedan unirse este material genético y sintético
+y de esta manera formarse o integrarse a los cromosomas del animal.
+Una vez que sucede esto, se recuperan estas células
+y se introducen en una hembra pseudopreñada,
+una ratona pseudogestante para que pueda concluir su proceso de desarrollo de este embrión
+y de esta manera ver si nacen estos embriones con este nuevo DNA que se les ha integrado.
+Ya existen muchos animales transgénicos.
+Esta es una técnica que le permitió a un investigador en 1988 ganar el premio Nobel
+y desde entonces se han desarrollado una gran cantidad de modelos de animales transgénicos.
+Estos animales pueden entonces utilizarse para muchos estudios de investigación científica
+e incluso podemos darles el gen de un humano y por lo tanto estudiar este gen de un humano en ese ratón
+lo que nos permitiría utilizar con mucho mayor precisión estos datos
+Los animales reconstituidos o también denominados humanizados
+también son roedores de laboratorio a los que se les han incorporado líneas celulares u órganos de otra especie
+Cuando usamos el término humanizado, se refiere a que han recibido células humanas que viven ahora en el animal. ¿Cómo es posible entonces que ocurra esto? Si tenemos tantos problemas para hacer trasplantes en seres humanos y rechazos, ¿cómo es posible que podemos trasplantar en un ratón células humanas?
+Bien, esto se debe a que tenemos animales, concretamente ratones, que son inmunodeficientes por una herencia congénica.
+Es decir, son ratones que carecen de un sistema inmunológico de defensa.
+Al carecer de un sistema inmunológico de defensa, entonces estos animales pueden recibir células extrañas y no las van a atacar,
+y estas células pueden sobrevivir en ellos.
+Claro, es necesario contenerlos en animales, estos animales en condiciones de esterilidad absoluta que nos permitan evitar que sufran alguna infección, puesto que sería devastadora para ellos.
+Un modelo humanizado que se utilizó grandemente a partir de los años 90 ha sido el ratón inmunodeficiente, al cual es reconstituido con linfocitos humanos de pacientes con VIH.
+Como es un animal que carece de defensa inmunológica, se le pueden introducir a los linfonodos de este ratón células de un paciente con VIH
+o se les puede trasplantar directamente un linfonodo de un paciente que tiene VIH.
+¿Qué es lo que sucede aquí?
+Como el VIH es un virus que afecta selectivamente los linfocitos CD4, que son los linfocitos encargados de la defensa,
+y esos linfocitos los encontramos en los linfonodos, ahí es donde se están produciendo,
+pues se traslada este linfonodo al ratón y al ser un ratón inmunodeficiente, el linfonodo va a sobrevivir.
+No significa que al ratón le vaya a dar esta enfermedad, sabemos que eso es imposible
+porque solamente afecta a las células de un humano, pero el hecho de que el linfonodo humano
+pueda vivir en el ratón nos permite estudiar ahora el mecanismo de acción del virus
+Y no solamente eso, nos permite dar tratamientos al ratón para ver si las células infectadas desaparecen.
+Este tratamiento en los ratones ha sido tan exitoso que la expectativa de la vida de los pacientes con VIH se ha incrementado grandemente.
+Todos los tratamientos han sido probados en estos animalitos y prácticamente la expectativa de vida se ha cambiado a más de 20 años de vida
+para una persona que padece la enfermedad gracias a los tratamientos que se han encontrado en estos animales.
+Baste con pensar que cuando se inició la epidemia de VIH a finales de los años 80,
+la expectativa de vida una vez que era identificado el problema en una persona no era más allá de 6 meses.
+Y ahora se puede prolongar a más de 20 a 25 años con los tratamientos descritos en estos animales.
+Esa es una de las grandes ventajas que nos ha dado el estudiar este tipo de animales.
+En resumen, existe una gran cantidad de alternativas que nos permiten sustituir gradualmente el uso de los animales, y el uso de las alternativas está en concordancia con este principio de las tres R's que hemos hablado de reemplazo, reducción y refinamiento, siendo las alternativas al uso de los animales la más amplia de las que se tiene hasta ahorita información.
+Cuando se utilizan los métodos in vitro, solo si se produce reducción en el uso de los animales, será válido utilizarlos, dado que es necesario encontrar nuevas técnicas para ello.
+Cierto que algunas alternativas son costosas y todavía requieren tiempo para desarrollarlas y validarlas, pero trabajando en esta línea se podrán encontrar muchas más formas para sustituir el uso de los animales.
+Y recordemos, como lo mencionamos ya anteriormente, existe un gran número de instituciones en el mundo que trabajan para ello. Por lo tanto, las alternativas son un recurso biológico, valioso, que ya está disponible y que debemos de utilizar. Muchas gracias por su atención.

@@ -2,10 +2,13 @@
 *.mp3
 */*.mp4
 */*.MP4
+*/*/.mp4
+*/*.mov
+*/*.MOV
 /audio-subtitles-generator
 /videos-360/
 /MP4/
 /MOV/
-/drive-downloads/
+/drive_downloads/
 __pycache__/
 /downloads/

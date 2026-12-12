@@ -1,0 +1,620 @@
+Bienestar, Bienestar Animal Aplicado y Sostenibilidad.
+En esta ocasión vamos a hablar del módulo 8, Bienestar Animal en la Docencia e Investigación,
+que se refiere a la aplicación del principio de las tres R's.
+Vamos a revisar por qué las tres R's de Rosalie Bort,
+reemplazo, reducción y refinamiento
+son aplicables
+a los asuntos
+de bienestar en animales de laboratorio
+y particularmente
+de qué manera
+pueden mejorar
+las condiciones de estos animales
+para ello nos vamos a basar
+en esta presentación elaborada
+por Nore Copa
+vamos a escribir más adelante que es Nore Copa
+y que fue elaborada
+por Adrian Smith
+Entonces, se tomaron algunos materiales de esta publicación que aparece aquí a la izquierda, y si ustedes están interesados en tener las láminas, también las pueden obtener directamente de la dirección que se marca aquí, norecopa.no, que corresponde a Noruega, diagonal 13R.
+La versión español ha sido hecha exclusivamente para este diplomado. ¿Cómo empezó todo esto de principios de las 13 años?
+Bueno, en julio de 1954, la Federación de Universidades por el Bienestar Animal del Reino Unido, que este también se conoce como Universities Federation for Animal Welfare, designó a William B. Russell para realizar una investigación sobre la historia y los avances de los métodos humanitarios en las ciencias biológicas, con la visión de promover su desarrollo.
+Aquí tenemos la fotografía de William Russell, fundador de este proyecto.
+También se asignó al microbiólogo Rex Borch para que apoyara el trabajo de Russell,
+realizando entrevistas y trabajo de investigación sobre las actitudes de los investigadores,
+las técnicas que han adoptado para mejorar las condiciones humanitarias de sus investigaciones
+y la viabilidad de reemplazar el uso de animales.
+Su primera tarea fue encontrar la forma de reducir el trato inhumano en los experimentos con animales, tanto físico como mental.
+La palabra alternativas deliberadamente no se utilizó en las invitaciones a los entrevistados para evitar la posibilidad de que los investigadores declinaran participar.
+En cambio, se escribió una revisión sobre los progresos en el desarrollo de las técnicas humanitarias.
+La palabra alternativas fue usada por Bosch, pero Russell consideró que sonaba a reemplazo y no fue utilizada en su publicación.
+El término fue utilizado en una publicación de Terence Hegarty, que era miembro del consejo de FRAME.
+FRAME son las siglas en inglés para la Fundación para la Investigación de Mietos Alternos a la Experimentación.
+Esto fue en 1971 y como parte de las tres R's por T.H. Smith en su libro Alternativas a los Experimentos Animales de 1978. Se hablaba en estos libros de reemplazo de alternativas, reducción de alternativas, refinamiento de alternativas.
+Considerando una línea del tiempo de cómo han evolucionado el principio de las tres R's,
+pensemos que en 1955 Russell presentó una publicación con la esencia del concepto de las tres R's,
+pero el término explícito de las tres R's evolucionó en algún momento entre 1955 y 1957,
+como se lo refiere Russell en su publicación del 2005.
+Las tres R's se presentaron formalmente por UFA en su simposia de mayo de 1957 sobre técnicas humanitarias en el laboratorio.
+En 1959, Russell y Borch publicaron Los principios de las técnicas experimentales humanitarias.
+Este libro es la base para considerar el surgimiento de este principio de las tres R's, que es la base para todos los movimientos y procesos relacionados con el bienestar animal en animales de laboratorio.
+La definición original de Rosalie Borch de las tres seres era reemplazo, refiriéndose a cualquier método que utilice material no sintiente que pueda, en la historia de la experimentación, reemplazar los métodos que utilizan vertebrados vivos conscientes.
+Reducción significa la disminución del número de animales utilizados a una muestra determinada y precisa para obtener información.
+refinamiento
+las medidas encaminadas
+a disminuir la presencia o severidad
+del procedimiento inhumano
+en animales de laboratorio
+¿Qué métodos nos sirven para hacer reemplazo en el uso de los animales sintientes?
+Podemos hablar de dos tipos de reemplazo. Reemplazo total, también se le llama reemplazo absoluto, o reemplazo parcial, también denominado reemplazo relativo. Tenemos aquí ejemplos de estos tipos de reemplazo.
+Por ejemplo, actualmente, para la enseñanza en fisiología, tenemos simuladores, ¿no?, que son equipos electrónicos que nos permiten simular un experimento que ocurriría tradicionalmente en el músculo de la rata, de la rana, perdón.
+Ya no es necesario tener estos animales. Podemos a través de estos simuladores representar esta situación. Y en el reemplazo parcial podemos hablar de que se realicen experimentos en animales que estén completamente anestesiados y que no recuperen la conciencia después del procedimiento.
+Es decir, seguimos utilizando animales, pero los animales no están sintiendo. Estamos hablando de una forma diferente de animales sintientes, en los cuales al estar completamente anestesiados no sentirán ningún proceso de dolor o sufrimiento experimental.
+Hablando más del reemplazo, podemos tener una gran cantidad de ejemplos de reemplazo, tanto relativo como absoluto.
+Por ejemplo, en el reemplazo relativo podemos hablar de animales no sintientes, como lo hemos mencionado, y es importante destacar que hay algunos casos todavía y legislaciones en muchos países que no todos los animales que son considerados sintientes están considerados en sus legislaciones.
+Por ejemplo, los pulpos o cefalópodos y los decápodos, que son los crustáceos que tienen 10 patas.
+Estos animales se ha demostrado que tienen capacidad de sentir, sin embargo, todavía muchas legislaciones no los incorporan.
+Otros ejemplos son las moscas de la fruta, las lombrices, e incluso etapas tempranas del desarrollo de animales sintientes,
+que por estar en unas primeras etapas de desarrollo, su sistema nervioso aún no está completo
+y por lo tanto no son capaces de sentir.
+Otros procedimientos relativos son aquellos que se realizan en animales completamente anestesiados,
+como lo habíamos referido anteriormente, y que durante el proceso experimental,
+aún en anestesia, se les da una sobredosis para que mueran.
+De esta manera los animales nunca repongan la conciencia
+y es un proceso que también se llama experimental terminal agudo, perdón, terminal o experimentación aguda.
+También podemos hablar de reemplazo cuando hablamos de células y tejidos animales.
+Y es reemplazo relativo porque estamos obteniendo de algún animal estas células.
+Sin embargo, generalmente ya es solo un animal que se utiliza, puesto que todas las células se obtuvieron de este animal y son mantenidas en cultivo.
+Podríamos hablar también de animales que han sido modificados por ingeniería genética
+que disminuyen o sustituyen a otras especies sintientes
+o animales que han sido modificados para sustituir a otras especies sintientes
+También el uso de animales de laboratorio excedentes
+o que provienen de casos clínicos, veterinarios o incluso material de rastro
+es otra forma de considerar el reemplazo relativo
+Finalmente, la observación de animales cautivos por un periodo corto o en su estado natural
+es también una forma de considerar el reemplazo relativo
+En lo referente al reemplazo absoluto
+estamos hablando de lo que ya hemos mencionado
+simulación por computadora
+o el uso de películas, videos o de realidad virtual
+También podemos considerar el uso de modelos inanimados
+como moniquís o simuladores
+También denominados otros equipos como QSAR
+Que son las siglas en inglés para análisis cuantitativo de estructuras en relación con su actividad
+Recientemente se han desarrollado órganos en un chip y organoides de origen humano
+Lo que permite mantener células humanas, ya no solo cultivos de células, sino incluso órganos
+En una pequeña placa de cristal conectada por canalículos
+y que vamos a ver más adelante cómo nos puede representar situaciones para investigación y para docencia también.
+Existen ahora también mecanismos de alto rendimiento que nos permiten hacer por pruebas de RIA y ELISA
+escrutinios muy rigurosos y por lo tanto poder utilizar una menor cantidad de muestras
+para poder determinar la toxicidad de algunas sustancias.
+Métodos bioquímicos inmunológicos que han sido desarrollados,
+técnicas de hibridación de DNA que también nos permiten ya sustituir el uso de animales,
+obtenciones de DNA ambiental de animales, por ejemplo, de pelo, de heces, de orina,
+y ya no tenemos que sacrificar a los animales y no se tiene que siquiera anestesiarlos
+porque son detritos celulares que se pueden recuperar fácilmente
+sin ninguna manipulación de los animales.
+microorganismos genéticamente modificados
+podemos modificar virus, bacterias
+y otras estructuras para poder estudiarlas
+incluso incluirles genes que provienen de otras especies
+plantas que también se utilizan
+voluntarios humanos que se utilizan para aquellos estudios
+en los cuales no están en riesgo su vida
+sino son estudios clínicos en los cuales
+simplemente se probaran algo que se sabe que es seguro
+y solo se quiere conocer algunos datos más de información,
+como si tiene un mal sabor, si provoca irritación de la piel, si provoca resequedad,
+datos que no se pueden obtener en animales y que, por ser subproductos o productos utilizados en humanos directamente
+y no dañarlos, nos pueden dar información para continuar su mejora.
+También la síntesis de información y evidencias de estudio previamente publicados a través de una revisión sistemática
+es un buen elemento para sustituir investigaciones que no serán repetidas.
+Y el reemplazo de clases prácticas con sesiones teóricas
+es otra forma que también puede ser un medio
+para realizar reemplazo absoluto de los animales.
+Todavía existen también otros métodos que no utilizan animales
+que aún no han tenido amplia diseminación
+y que pueden reemplazar experimentación con animales,
+como por ejemplo es el uso de tejidos placentarios humanos, que son tejidos que se van a destruir o desechar después del parto
+y que pueden permitirnos trabajar y estudiar con ellos.
+¿Cómo podemos plantear que en esta teoría de las tres R's, o en este principio más que en la teoría de las tres R's,
+que ya está en práctica en todo el mundo, podemos establecer una política de ganar-ganar?
+Es importante recordar que muchas de las alternativas de reemplazo no son solo sustitutos de un modelo animal. En muchas veces son una mejor ciencia, pueden ser incluso más poderosas, más versátiles, rápidas, económicas y fáciles de estandarizar y aplicar que los modelos en animales.
+Por ejemplo, este sistema que vemos en la fotografía es un sistema automatizado de detección de alto rendimiento para productos farmacéuticos. Con este sistema se pueden realizar un sinnúmero de pruebas para determinar si los productos pueden ser tóxicos o tienen algún contenido que pueda ser peligroso para la salud humana.
+Y se pueden probar miles de muestras en poco tiempo, con una alta confiabilidad clara.
+En cuanto a la reducción, cuando hablamos de reducción, hablábamos de métodos que disminuyen el número de animales.
+Pero es importante que esta disminución sea sin comprometer el diseño experimental,
+sin afectar el análisis estadístico y que proporcione bienestar animal.
+Básicamente se refiere a la optimización de todo lo relacionado con el número de animales
+Utilizar pocos animales
+Obtener mayor información a partir del mismo número de animales
+Obtener mayor número de animales si la cantidad original hubiese sido demasiado reducida
+Para alcanzar resultados concluyentes
+Un número reducido de animales puede conducir a conclusiones falsas
+Y es un desperdicio de vidas animales y recursos animales
+Entonces, no se trata simplemente de reducir el número de animales, sino de encontrar la unidad o medida que permita obtener información confiable, estadísticamente válida y que avance la ciencia.
+Por lo tanto, los términos reducción y refinamiento vamos a ver que son términos indisolubles.
+El refinamiento. El refinamiento se refiere a los métodos que disminuirán el dolor, sufrimiento, alteraciones fisiológicas y el daño a largo plazo en los animales que son sujetos de experimentación. Se trata de aumentar el bienestar animal.
+Todos los procedimientos para procurar la muerte humanitaria de los animales u otras estrategias, como reutilizar y adopción, dan un amplio horizonte para que podamos pensar en mejorar el refinamiento.
+Esta es una R que siempre se puede mejorar. En cualquier experimento vamos a ver que refinamiento siempre es factible introducirlo y esto nos va a dar una mejor calidad de respuesta de los animales.
+Por ejemplo, un mejor alojamiento, el aplicar enriquecimiento ambiental, una mejor forma de sujeción con menos estrés, la administración de sustancias, tomas de muestras, el uso de anestesia y analgesia continua nos va a dar mejores resultados que hacer esto sin el control de estas variables en los animales.
+Entonces vemos que siempre debemos de buscar que se apliquen en toda investigación
+este principio de las tres R's, reemplazo, reducción, refinamiento, y es en este orden.
+Supongamos que para un protocolo en particular no podemos aplicar técnicas de reemplazo,
+es decir, hicimos un análisis y encontramos que forzosamente tenemos que utilizar animales.
+Supongamos que estamos de acuerdo en utilizar todos los posibles elementos teóricos y prácticos disponibles
+Para reducir al mínimo el número de animales a utilizar
+Es decir, una vez acordado que sí necesitamos utilizar animales
+Debemos entonces buscar la forma de utilizar el menor número de animales posible
+Siempre y cuando tengamos conciencia de que los resultados van a ser válidos
+Y es en este punto que el refinamiento empieza
+Y su objetivo es simplemente reducir a un mínimo absoluto la cantidad de estrés aplicado a los animales que serán utilizados.
+Es decir, desde el momento en que estamos haciendo estos análisis, estamos empezando a hacer refinamiento.
+También Ross y Bush distinguen entre maltrato directo e incidental.
+El maltrato directo es el dolor o molestia provocado por un procedimiento.
+Incluso cuando el procedimiento se realiza perfectamente, por ejemplo, aplicar una inyección o sujetar un animal, estamos provocando un estrés.
+Pero el maltrato incidental es el efecto secundario de un procedimiento que no necesariamente ocurre.
+Por ejemplo, deficiencias en el alojamiento.
+No se cambian frecuentemente las camas, se acumulan los olores de amoníaco en el cuarto y en la caja de los animales,
+sujetamos a los animales
+pero no los sujetamos igualmente a todos
+son tantos que los primeros
+5 o 10 los manejamos muy bien
+pero ya los demás estamos cansados
+y entonces ya no los sujetamos tan
+adecuadamente, o iniciamos
+una operación, una cirugía
+damos analgesia pero el animal
+se recupera de esta cirugía
+o de esta analgesia, perdón, durante la cirugía
+y tenemos que dar más, entonces el animal
+tuvo dolor incidental
+durante el proceso, estas son
+las cosas que debemos de evitar.
+¿Qué es lo que debemos hacer?
+¿Reemplazo o refinamiento?
+Pues, quienes trabajan bajo la
+directiva de la Unión Europea
+del 2010, deben estudiar las
+definiciones de reemplazo, reducción
+y refinamiento en un sitio
+específico de la Comisión Europea.
+Es decir, no debe de haber
+duda acerca de qué es el refinamiento,
+qué es el reemplazo,
+qué es la reducción. Todo investigador
+que se encuentra
+en los países miembros de la Unión Europea, tiene que conocer perfectamente
+esos elementos. Y hay cursos como este que está en esta página,
+al cual tienen que acceder para poderlo comprender.
+Y es exigible en su institución para poder trabajar con animales.
+También debemos de considerar, cuando sobre todo trabajamos con modelos,
+de los términos de discriminación y fidelidad.
+Russell y Borg advierten de la falacia de alta fidelidad.
+La falsa asunción de que la alta fidelidad dicta cuál es el mejor modelo es importante considerarlo.
+Cuando hablamos de alta fidelidad, se habla de que se ignoran todas las ventajas de la correlación,
+donde la respuesta de dos sistemas diferentes puede correlacionar con perfecta regularidad.
+Es decir, no es necesario tener un sistema de alta fidelidad para poder determinar que estamos haciendo buena investigación.
+Las alternativas de reemplazo no tienen por qué forzosamente parecer un animal.
+Por ejemplo, los cultivos de células y tejidos, sistemas bacterianos y enseños químicos no son animales,
+pero nos permiten a nivel de estas células, de estas estructuras, poder hacer reproducciones de procesos fisiológicos
+y por lo tanto poder tener resultados válidos de investigación.
+Aquí podemos ver, por ejemplo, dos elementos de discriminación y fidelidad en apoyos educativos con fines de capacitación.
+El de la izquierda es un peluche que nos muestra los contenidos intestinales y los órganos de una manera cruda.
+tiene una alta discriminación
+en el sentido de que nos permitiría
+poder identificar ciertas estructuras
+y el de la derecha tiene
+una alta fidelidad, es decir
+es un maniquí
+que tiene una
+apariencia y estructuras
+mucho más similares a los de los seres humanos
+pero depende de qué tipo
+de estudio, qué fase
+de entrenamiento o qué
+tipo de investigación estoy haciendo
+es que me pueden aportar ambos modelos
+uno no descarta al otro, ambos son igualmente válidos
+todo depende de qué es lo que estoy manejando
+y hasta dónde pretendo llegar en cada modelo
+el interés por las tres CRs no siempre ha sido tan abrumador
+como lo es hoy
+el concepto estuvo ignorado los primeros 20 años
+en 1969 se estableció en el Reino Unido la organización FRAME
+que es la fundación para el reemplazo de la experimentación médica
+y trabajó también sobre alternativas
+independientemente de la Unión de Federación de Universidades por el Bienestar Animal.
+En 1991, la HSUS, por sus siglas en inglés, Human Society of the United States,
+estableció el premio Rosalie Borg.
+Y fue cuando realmente se le empieza a dar un auge muy fuerte a este concepto.
+En 1995, ECBAN, CAT y FRAME, que son organizaciones que promueven el uso de alternativas al uso de los animales de laboratorio, ECBAN es en Europa, CAT es en Estados Unidos y FRAME es en Inglaterra.
+y este taller conjunto que organizaron estas organizaciones
+invitaron a que asistieran Rosalie Burks,
+lo que dio un nuevo empuje a este principio de las tres R's que yo había planteado.
+En el año 2000, la Fundación Europea de las Ciencias
+apoyó firmemente el principio de las tres R's
+y prácticamente desde entonces, en todo documento internacional
+referente al bienestar animal
+aparece el principio de las tres R's
+todas las legislaciones
+que existen en los países
+más avanzados en desarrollo científico
+está presente
+el principio de las tres R's
+incluso en documentos de
+normas como la normativa mexicana
+también aparece el principio de las tres R's
+el libro original
+publicado por Rosalie Burt
+ya ha sido reeditado
+y hay una reimpresión
+también publicada por la
+la Federación de Universidades por el Bienestar Animal en 1992
+y el libro está disponible en línea en la página de Norecopa
+aquí tienen la dirección electrónica
+y ustedes lo pueden bajar y conocer directamente
+está aquí, perdón, no es la dirección de Norecopa
+es la dirección de la Universidad de Johns Hopkins
+en este centro que dijimos CAT
+que es el Centro por Alternativas a los Animales
+¿Por qué son importantes las tres R's?
+En muchos países son parte de la legislación que te protege a los animales y promueve la ciencia de calidad.
+En México también lo es, dado que están presentes en la norma 062.
+Favorecen la discusión durante la planeación de los protocolos de investigación que consideran el uso de animales.
+Promueven la implementación de técnicas de reemplazo e incrementan la comprensión del público sobre la necesidad de hacer pruebas e investigaciones en animales.
+Otros aspectos que es conveniente considerar
+El rehusar animales en experimentos nuevos podría permitirse
+Pero su bienestar depende tanto de su experiencia de memoria
+Del primer estudio y de las molestias del segundo
+El sufrimiento acumulado pudiera ser excesivo
+Y de esto se puede plantear una pequeña fórmula
+Un experimento que es ligero podría llevar a otro ligero a otro ligero
+Pero esto podría estarnos haciéndolo sumativo
+y puede estarnos llevando a un problema de moderado o severo.
+Es decir, ¿qué tipo de procedimiento experimental se hizo la primera vez?
+Si fue, por ejemplo, un estudio en el cual simplemente los animales
+se les dio una dieta y esa dieta no tiene realmente ninguna repercusión en ellos
+más que valorar el metabolismo, pues es factible que estos animales
+pudieran ser utilizados en otro experimento que tuviera igual impacto
+de modificación en ellos, es decir, que no
+fuera drástico
+o que no alterara su fisiología.
+Y así podríamos
+seguir hasta encontrar un modelo
+en el cual el animal ya está empezando a tener
+molestias, ahí no deberíamos de utilizarlo
+nuevamente a los animales.
+Hay lineamientos para
+clasificar la severidad de los procedimientos
+y varía dependiendo
+de cómo los individuos pueden
+poner
+sus
+diferencias u opiniones.
+Y es importante analizarlas. Vamos a ver un poco más adelante en dónde se analizan estas situaciones o se ponen a discusión estas situaciones o quién determina que el procedimiento puede ser ligero o moderado.
+En resumen, los experimentos en animales solo podrán realizarse si los objetivos científicos son vigentes, importantes, alcanzables e incrementan el conocimiento científico y son de beneficio para la sociedad.
+No existe alternativa, no se intiente. Se han implementado estrategias de reducción y refinamiento. El diseño y conducción del experimento disminuye los costos del bienestar animal en términos de dolor, sufrimiento y alteración de la normalidad, más que reducir simplemente el número de animales.
+Algunas frases memorables
+El mejor bienestar es de verdad la mejor ciencia
+Buscar el bienestar del individuo
+Más que meramente la ausencia de la alteración de la normalidad
+Los más grandes experimentos
+Han sido siempre los más humanos
+Y más estéticamente atractivos
+Conducen a la sensación de belleza y elegancia
+Las cuales son esencias de la ciencia más exitosa
+Son frases de Rosalie Bort
+que nos recuerdan por qué debemos de tener cuidado en el manejo de nuestros animales.
+Estamos planteando que Rosalie Board son el parteaguas
+para el manejo adecuado de los animales de laboratorio
+y este principio de las tres R's.
+Sin embargo, no es tan novedoso este concepto
+puesto que hay conceptos que precedieron a Rosalie Board.
+Algunos tan importantes y tan antecesivos como 1831, en el cual Marshall Haltz estableció siete principios de la fisiología.
+El principio uno es, no tenemos que recurrir a los experimentos si la observación puede proveernos de la información que requerimos.
+El principio 2. No se deben desarrollar experimentos sin un objetivo claro y definido y sin la persuasión posterior a la consideración madurada de que el objetivo será logrado con el experimento de manera real y sin resultados complicados.
+3. No debemos repetir experimentos que hayan sido hechos por fisiólogos de reputación.
+4. Después de considerar que un experimento, dada en esencia, es adecuado para descubrir la verdad, este debe desarrollarse con la menor posibilidad de impingir sufrimiento.
+5. Cada experimento fisiológico debe desarrollarse bajo circunstancias que aseguren la observación y la testificación de los resultados, y obviar, tanto como sea posible, la necesidad de la repetición.
+Sexto, los hechos deben hacerse públicos de la más simple forma, en términos llanos.
+Si existe una diferencia de opinión, agregar los puntos de vista que puedan estar cerca de la verdad.
+Estos pueden no estar completamente de acuerdo con una u otra opinión,
+no exceder la variación en ambos, algo que se observa en la mayoría de las controversias
+cuando los hombres buscan la imparcialidad de la verdad.
+Directamente lo tradujo de las palabras en latín de Cersus.
+Si citamos la opinión de otros autores, esta siempre debe de hacerse en sus palabras originales.
+Es decir, si vemos estos conceptos de Hull, realmente nos está hablando ya de la preocupación que había en 1830,
+por así decirlo, de los 30 a los 40, por el uso de los animales en investigación.
+Y, por lo tanto, plantea de qué manera se puede reducir el uso de los animales en investigación.
+Nos está hablando de esto de que si podemos hacerlos a través de observación
+sin tener que utilizar o infligir daño a los animales,
+si tenemos que revisar perfectamente cómo vamos a diseñar ese experimento antes de realizarlo,
+evitar el repetir experimentos
+que no puedan darnos más
+información
+publicar estos
+experimentos de tal manera
+que puedan tener amplia difusión
+y que puedan ser discutidos por
+diferentes autores y evitar
+confundir en los resultados
+con información que pudiera
+causar controversias que no
+pueden ser explicadas
+todo esto
+verdad siempre
+hablando con la verdad
+Entonces, no son los primeros asesores los edibles, pero son los que realmente llegan a conjuntarnos en este tiempo actual estos elementos que ya se venían creando desde hace muchos años.
+Otros conceptos precesores, por ejemplo, está esta editorial de la Gaceta Médica de Londres de 1839,
+en la que dice que no se deben de utilizar animales vivos, hasta que es suficientemente claro que los hechos que se quiere alcanzar
+no se pueden probar con otro tipo de evidencia u otra forma de búsqueda más gentil.
+Es decir, ya hay una preocupación a principios del siglo XIX por la forma en que son utilizados los animales
+y, por lo tanto, es solamente utilizable si no hay otra forma de poder alcanzar la información que se buscó.
+¿Qué ha venido sucediendo, sobre todo a principios de este siglo XXI?
+Bueno, han surgido organizaciones sombrilla para el consenso de plataformas nacionales sobre alternativas.
+Está esto que se conoce como ECOPPA, de la Unión Europea.
+hay varios centros nacionales
+para una o más de las 3R
+o para hacer desarrollo y trabajo de las 3R
+hay una red europea
+de centros de las 3R
+que se conoce como
+EU3RNET
+tienen un website
+de la Unión Europea con todos los recursos
+acerca del uso de los animales
+con propósitos científicos
+para buscar información acerca de mi proyecto
+experimental o del proyecto experimental
+de alguien en el sentido de poder ver
+si ya fue elaborado, si existe algún experimento similar,
+si puede rescatarse información sin tener que repetir el experimento.
+Ecopa reconoce una plataforma nacional consensuada por país
+y tiene representantes de cuatro sectores en su junta de gobierno.
+Es decir, cada centro tiene representantes de la ciencia,
+del gobierno, de la industria y de bienestar animal.
+Y en los sombreados aparecen los países en los cuales
+se tienen reconocidos organismos ya para esto.
+Aquí está que actualmente en Europa existen más de 30 centros sobre el principio de las tres áreas. En América, por ejemplo, se encuentran Canadá y Estados Unidos y en Latinoamérica el único país que tiene un centro reconocido sobre alternativas al uso de las zonas de investigación es en Río de Janeiro, un centro específico de validación de alternativas para esto.
+También escucharán y escucharemos muchas veces que el principio de las tres R no es suficiente y que deben irse añadiendo R.
+Sin embargo, muchos de estos conceptos ya habían sido discutidos con lo anterior por Russell y Bort, tanto de manera explícita como implícita.
+Por ejemplo, el término de, o alguien dice agregar la R de reproducibilidad y replicabilidad en los experimentos.
+Agregar la R de responsabilidad en la planeación.
+Pues están implícitos si nosotros estamos haciendo un análisis adecuado de la información para poder determinar si es válido hacer el experimento con animales o no.
+Es decir, cuando estamos trabajando en el reemplazo, este análisis nos habla de la responsibilidad en la planeación de estos casos.
+Cuando hablamos de la reducción y el refinamiento, estamos abocándonos a que tengamos resultados reproducibles y replicables en nuestros experimentos.
+Estamos fomentando que se usen mejor los animales y que también, comentemos, entre en la comunidad la cultura del cuidado de los animales.
+Hay una red internacional de la cultura del cuidado de los animales.
+hay quien habla
+de que el concepto de las tres R
+ahora es de las seis R
+donde se habla de robustez, de registro
+y de publicación
+o reporte
+también hay documentos que hablan de las responsabilidades
+de realizar investigación con animales
+aquí tenemos la publicación
+es decir, ¿podrían agregarse más R?
+sí, pero si realmente
+comprendemos como lo plantea
+la Unión Europea en sus centros
+de información y capacitación
+acerca del uso de los animales
+Si realmente comprendemos lo que conlleva el principio de las tres R's, estamos realmente trabajando con responsabilidad, estamos haciendo registro y reportes de nuestras publicaciones y robustezo de nuestros datos siguiendo estos principios.
+Y esto vamos a ver que se ve reforzando cada vez más en otros documentos. También se habla de las S y las V. Las tres V, validez de constructo, validez interna y validez externa.
+con el propósito de que se mejore la variedad científica de los modelos animales.
+También habla alguien de las heces,
+que ya no son tan fáciles de traslapar al español como el caso de las cerras y las ves,
+porque hablan de buena ciencia, de buen sentido, de buena sensibilidad.
+Recuerden que ciencia en inglés lleva una S al principio y por eso hablan de las tres S.
+Esto es asegurando que en el sentido común y el anatomorgismo crítico
+que se aplica a la investigación científica. También es conveniente revisar algunos documentos
+como el de Petco, quien propone una declaración de Helsinki similar a la que se usa para humanos
+pero para la investigación con animales.
+The principles of the 3Rs were originally developed as a framework for humane animal research.
+Replacement refers to methods that avoid or replace the use of animals.
+Where animals continue to be required, reduction refers to methods that minimize the number of animals used per study while maintaining robust experimental design.
+y el refinamiento se refiere a métodos que minimizan el dolor, el sufrimiento y el estrés y mejoran el bienestar animal.
+Los 3R son importantes por varias razones.
+Promocionan la ciencia de alta calidad al encargar a los científicos de escrutinar de manera cuidadosa su elección de modelo y usar las nuevas ciencias y tecnologías.
+También ayudan a aumentar la eficiencia y los estándares en el uso y cuidado de los animales de investigación.
+Many funding bodies, learning societies and research institutions include the 3Rs in their policies and practices.
+Using animals in research raises ethical concerns because of the pain and suffering that can be caused,
+and the 3Rs provide a framework for addressing this.
+The 3Rs are also embedded in national and international legislation and regulations,
+Por ejemplo, en los que gobiernan el uso de animales en procedimientos científicos
+y en las guías internacionales para el testeo de farmacéuticos y químicos.
+Esto es porque los pollos de opinión públicos
+constantemente muestran que el apoyo para la investigación animal
+depende de la implementación de los tres R.
+Ahora exploraremos cada uno de los R en más detalle.
+El reemplazo refiere a métodos que directamente reemplazan
+o evitar el uso de animales vertebrales en experimentos en los que se hubieran utilizado de otra manera.
+Los modelos animales pueden ser costosos y consumidores de tiempo,
+y dependiendo de la pregunta de investigación, pueden tener limitaciones científicas,
+por ejemplo, pobre relevancia a la biología humana.
+Los NCRs dividen la reemplazamiento en dos categorías,
+reemplazamiento completo y reemplazamiento parcial.
+El reemplazo completo evita el uso de ningún animal.
+It includes the use of human tissues and cells, established cell lines, mathematical and in silico models, and human volunteers.
+Partial replacement includes the use of animals which, based on current scientific thinking, are not considered capable of experiencing suffering.
+This includes invertebrates and other lower organisms, and early life forms of vertebrate species.
+Partial replacement also includes the use of primary cells and tissues taken from animals killed solely for this purpose
+In the following case study, Professor Paul Kay describes how the development of an in silico model
+is replacing mouse infection studies in his research on leishmaniasis
+as well as helping to identify new scientific opportunities and accelerate the testing of potential therapeutics
+So we work on the neglected tropical disease leishmaniasis, and this is a protozoan infection that affects about 2 million people every year
+and can cause either long-lasting scars to the skin where lesions have appeared
+or can affect the internal organs causing the fatal disease, visceral leishmaniasis or cholera.
+To study leishmaniasis and to understand the mechanisms of disease and how we can develop new vaccines and drugs,
+we've used a combination of human experimental approaches but also working animal models, particularly in mice.
+What we've been doing over the last few years is to collect huge amounts of data from these animal models
+and really probably haven't mined it as successfully as we could.
+And so we started a collaboration about six years ago with John Timmis at York
+to develop computational tools which would allow us to build simulations,
+if you like computer games, that allow us to see how the immune response behaves under different conditions
+and how when we introduce different drugs or vaccines we might change that behavior
+for the benefit of protecting those animals from disease.
+Para poner esto en contexto, para hacer un estudio preclinical normal de un animal, de un droga o de un modificador inmune en este modelo,
+necesitaríamos alrededor de 50 a 100 huesos, todos de severidad moderada en una licencia de oficina de hogar.
+Lo que podemos hacer con nuestras simulaciones ahora es ejecutar miles de cientos o miles de combinaciones,
+manipulando células individuales, manipulando los brazos de la respuesta inmune,
+o manipulando a aquellos que usan drogas o vacunas.
+And this gives us a prediction which allows us to at least down select those experiments that need to go forward into final animal testing.
+The replacement aspects of this is therefore quite significant, and we estimated when we started this project that possibly up to 40,000 animals a year were being used worldwide in leishmaniasis research for preclinical testing of this nature.
+And we think we can make a significant reduction in the number of animals that would be needed for these types of studies through the simulations that we've built.
+Así que, en adición a crear estos modelos, hemos decidido ponerlos todos en el Internet,
+así que están disponibles como fuentes abiertas, y cualquiera en la comunidad de investigación
+podrá usar estos modelos para realizar sus propios experimentos en silico en un ambiente laboratorio virtual.
+Creemos que esto tendrá un impacto mayor en reducir y reemplazar el número de animales
+para estos tipos de estudios a través de toda la comunidad mundial.
+Importante, las plataformas que desarrollamos también pueden ser usadas para otras enfermedades,
+En realidad, ahora estamos haciendo un modelo similar para la sarcoidosis, una enfermedad muy importante en los humanos, donde hay muy pocos datos animales disponibles, porque los modelos no existen.
+Antes de empezar un proyecto de investigación, y mientras el trabajo progresa, es importante revisar si se puede reemplazar algunos o todos los usos animales propuestos.
+use. A thorough review of the literature is essential. In the past, there were relatively
+limited opportunities for replacement, but recent advances in fields such as stem cell biology and
+the use of microphysiological systems and in silico modeling, as we've just heard, mean that
+replacement is now much more achievable. If a living whole organism is vital to your research,
+then you should consider using lower organisms such as Drosophila,
+nematode worms or the social amoebae Dictyostelium.
+Such organisms possess biological pathways and systems analogous to vertebrates
+and can have scientific advantages over other commonly used animal models.
+They have been used widely in biological research
+to study diseases from cancer to neurodegeneration
+y para asesorar la seguridad de los farmacéuticos y otros químicos.
+Por las mismas razones, también deberías considerar si podrías usar una forma embriónica o fetal de un animal en lugar de su uso en un estado de vida protegido.
+Finalmente, si solo requieres tibio animal, deberías explorar si ya está disponible en una banca de tibio o de colegas.
+Reducción es definida como métodos que minimizan el número de animales usados por experimento o estudio
+de manera que sea consistente con los objetivos científicos.
+Se enfoca en asegurarse de que los experimentos ofrecen datos que sean confiables y reproducibles
+por el uso de diseño experimental robusto y análisis estadístico apropiado.
+La reducción también incluye tecnologías que permiten el uso de menos animales o para obtener más información del mismo número de animales.
+Es importante asegurarse de que esta reducción en números no tenga un impacto detrimente en el bienestar de los animales usados.
+En el siguiente estudio de caso, la doctora Claire Gibson describió cómo ha reducido su uso de los animales en la investigación de los estrofes.
+Los modelos de estrope actuales se basan en la bloqueación y restauración del flujo de sangre
+a través de un grupo de vasos de sangre que difieren mucho en forma y tamaño entre los animales.
+Estas diferencias generan variaciones en la severidad de la estrope inducida y en los datos obtenidos por cada mouse.
+Dr. Gibson ha minimizado esta variabilidad experimental
+By modifying the procedure to restore a more consistent blood flow via the carotid artery.
+Used alongside imaging techniques that allow longitudinal data to be gathered from each animal,
+she has reduced the number of mice used in a typical experiment from 58 to 35
+without compromising the reliability of the results.
+En el Reino Unido, el estrés es la causa principal de la muerte y la discapacidad, y realmente hay opciones de tratamiento limitadas disponibles para los pacientes con estrés.
+Así que realmente hay un necesito crítico para desarrollar nuevas estrategias de tratamiento para los pacientes, y mucha de esta investigación se basa en modelos animales.
+modelos. Sin embargo, los modelos animales tienen ciertas limitaciones, así que en particular
+están asociados con una gran variabilidad en varias medidas de alcance y también tienen
+un impacto en el bienestar del animal también. Encontramos que había una reducción en la
+variabilidad asociada con el volumen de lesión siguiendo nuestro nuevo enfoque y en realidad
+cuando hicimos una análisis de la piel, mostramos que había una reducción de dos formas requerida
+en el número de animales que se necesitarían, por ejemplo, si se hacía un estudio de drogas
+para poder testar un efecto terapéutico posible de un nuevo droga candidato.
+Tradicionalmente, mediríamos el volumen de lesión usando tibio postmortem y análisis
+histológico. Sin embargo, recientemente empezamos a incorporar preclinica y MRI
+en nuestros estudios de drogas. Esto nos permite medir el volumen de lesión en los animales de droga,
+animals, but also enables those same animals to be included, for example, in behavioural
+studies. So, what this means, in effect, is that you can gain a lot more of experimental
+data from the same animals.
+Thinking about reduction is an essential component of planning any animal study. While
+there are a range of technologies available to use, as highlighted by Dr. Gibson, ensuring
+that animal studies are properly designed is critical to providing meaningful data.
+Aunque puede sonar bastante obvio para asegurarse de que los experimentos animales son diseñados y analizados de manera adecuada,
+la evidencia sugiere que esto no es siempre el caso.
+Cuando planeas tus propios experimentos, es importante preguntarte
+¿Es el diseño experimental robusto?
+¿Es adecuadamente encabezado para detectar un efecto de importancia?
+¿Y es la variabilidad desexplinada mantenida a un mínimo?
+Be aware that using too small a sample size can lead to inconclusive results, wasting the animals involved.
+You should consult a statistician or use the online experimental design assistant, which was developed by the NC3Rs.
+This gives tailored advice on experimental plans and on selecting the appropriate analysis method.
+Es importante evaluar regularmente si hay nuevas tecnologías que permitan el uso más eficiente de animales sin impactar indudablemente en su bienestar.
+Exemplos recientes de esto incluyen tomar micro-samples de sangre, en vez de los más grandes volúmenes de sangre que son comúnmente tomados.
+Más ampliamente, el manejo de colonias cuidadosas de líneas genéticamente alteradas puede asegurarse de que los animales surplus no sean producidos.
+Recuerda que también hay mucho que puede ser hecho, incluso después de que un estudio haya sido completado, para evitar el uso de animales innecesarios.
+Esto incluye publicar todos los resultados, incluyendo resultados negativos o nulos, y asegurarse de que las muestras, datos y animales sean disponibles a otros científicos.
+Refinamiento son métodos que minimizan el dolor, la sufrimiento, el estrés o el daño duradero que pueden ser experimentados por los animales y que mejoran su bienestar.
+Refinamiento se aplica a todos los aspectos del uso animal, desde la habitación y la esposa, hasta los procedimientos científicos realizados.
+El refinamiento también puede tener un impacto en la dependencia y la repetibilidad de los resultados científicos porque causar un estrés o dolor animal no solo compromete su bienestar, sino que también puede alterar su comportamiento, fisiología e inmunología.
+Estos cambios pueden aumentar la variabilidad entre los animales y necesitar la utilización de grandes tamaños de grupo.
+En el siguiente estudio de caso, el Dr. Mike Emerson describió la refinación de un modelo de mouse de función de plátano que evita el uso de procedimientos dolorosos.
+El enfoque tradicional involucra sufrimiento severo para los animales y el Dr. Emerson lo ha refinado usando anestesias en vez de animales conscientes.
+By tracking labeled platelets, rather than the formation of emboli, the new approach allows real-time analysis of platelet function and has the added benefit of allowing more data collection from each animal, reducing the total number of mice per experiment from 200 to 30.
+Mi investigación se centra en la función del plateleto, y la razón por la que me interesa el plateleto es porque es central para condiciones como el ataque al corazón y el estrés.
+Ahora, mucha de la vez cuando trabajamos con plateletos, podemos trabajar con plateletos humanos, que son realmente fáciles de obtener de un donador de sangre.
+Sin embargo, para entender completamente el proceso de la enfermedad, necesitamos pensar en todo el organismo, y eso involucra trabajar con animales.
+One of the major techniques that's been used in the field involves injection of platelet agonists into conscious animals and the induction of death, which is used as an endpoint.
+Now, that causes considerable pain and suffering and also involves the use of large numbers of animals.
+With NC3R's funding, we've been able to refine this technique to one that is conducted in anesthetized animals,
+no inducen dolor o sufrimiento porque usan técnicas de monitoreo real en vez de muerte
+y ha llevado a una reducción en uso de mouse de alrededor de 85% en un sistema experimentado real.
+Además, esta técnica tiene ventajas científicas que nos han permitido investigar, por ejemplo,
+los links entre la salud cardiovascular y la exposición a la contaminación.
+Ahora mismo, estamos trabajando para publicar nuestro trabajo y desarrollar abordajes más simplificados que permitan que el modelo sea más ampliamente utilizado, así que también estamos trabajando para disminuir nuestros resultados y monitorear a la comunidad de investigación.
+Pensar sobre la refinación es un componente esencial de tanto la planeación como la conducta de los experimentos animales.
+regular discussion with your veterinarians and animal care staff helps to ensure that every
+opportunity is taken to minimize pain suffering or distress and improve animal welfare establishing
+and reviewing humane endpoints can make a big difference it is important to ask whether it's
+possible to intervene earlier to minimize animal suffering without compromising the scientific
+objetivos. Improbar la alimentación y la alimentación de los animales bajo tu cuidado, por ejemplo,
+a través de un enriquecimiento ambiental efectivo, es a menudo la forma más fácil de mejorar la
+alimentación. Los refinamientos, como los describidos por el Dr. Emerson, son modelos
+específicos de animales. Otros pueden aplicarse a una rama de modelos, protocolos y procedimientos.
+Por ejemplo, la investigación ha mostrado que la recogida de los animales por la cabina
+inducirá aversión a la vendedora y causará niveles de ansiedad altos en los animales.
+Esto puede ser minimizado a través de un túnel o de la mano cubierta.
+La investigación también muestra que la recogida por la espalda puede tener un impacto en los resultados científicos,
+incluyendo los parámetros fisiológicos y el comportamiento.
+Ayuda en cómo poner las 3Rs en práctica es disponible desde la NC3Rs.
+The NC3Rs is a scientific organization established by the UK government to work with scientists and others to discover and implement new 3Rs approaches.
+The NC3Rs collaborates with organizations from across the life sciences sector, nationally and internationally, including universities, the pharmaceutical, chemical and consumer product industries, and regulatory authorities.
+Resources available from the NC3Rs include guidance on the latest 3Rs advances
+through publications, its website and newsletter, regular symposia and workshops, and training materials.
+It has a range of funding schemes, from project grants to fellowships,
+to support the development of 3Rs approaches and early career training.
+It also funds collaborations between academia and industry and the commercialization of 3Rs technologies through its Crackit Open Innovation Program.
+For further information on the NC3Rs and the ways it can support you and your research, visit the website and sign up to the newsletter.
+Otras referencias que podemos encontrar aparecen aquí en la pantalla. Hay mucha información disponible.
+con calma ustedes pueden
+si les interesa más en el tema
+ver las más referencias
+algunas otras lecturas
+complementarias son las siguientes
+y las cuales nos hablan de algunos aspectos
+más profundos
+todavía de las tres sedes
+un aspecto que mencionaron
+en el video y que es muy
+importante y que lo veremos a lo largo
+de nuestro diplomado
+sobre todo en los aspectos de animales
+de laboratorio, es el aspecto de bienestar relacionado con los puntos terminales humanitarios.
+Este es un punto muy crítico en el cual se debe determinar durante la planeación del experimento
+en qué momento va a ser necesario detener el experimento si los animales tienen sufrimiento.
+¿Y cómo detectar este sufrimiento? Bueno, hay escalas de dolor que ya están perfectamente
+estandarizadas que podemos ir aplicando en nuestro proceso. Y es un aspecto que vamos
+a ver con más detalle en otra sesión de este diplomato. También Norecopa, que es la fuente
+donde obtuve esta información, es una fuente de Noruega que se refiere a este centro de apoyo
+para el proceso de las tres R's, y como otros de los que mencionamos, es una entidad que está
+formada con representación del área de investigación del gobierno, de la industria y de bienestar
+animal. Es un sitio abierto en el cual se puede obtener información. Tiene diferentes documentos,
+uno que podemos encontrar es este que se llama PREPARE para la investigación con animales.
+PREPARE es una guía que nos permite cómo diseñar mejores experimentos que utilizan animales para
+laboratorio. Es una lista de cotejo que está ya traducida a más de 30 idiomas en el sitio web,
+en donde se puede tener información sobre cada aspecto que está siendo considerado para planear un experimento.
+Aquí están los idiomas en los que está traducido y prepara entonces a convertirlo en una guía de referencia para elaborar un buen protocolo de investigación.
+También aparecen más ligas para poder tener información sobre algunos artículos relacionados con toma de muestras,
+con tomas muestras sanguíneas, con volúmenes de inyección, con alojamiento y crianza de los animales,
+analgesia, puntos terminales humanitarios, diseño de experimentos.
+Un camino para la mejor ciencia es este que nos plantea Norecopa,
+en el cual es una ruta en la cual dice que primero debemos de hacer un análisis con la guía PREPARE
+para preparar toda nuestra investigación.
+Tenemos que informarnos adecuadamente, hacer un buen diseño, un buen plan, registrar la información en la base de datos de Norecopa, establecer cuáles son las palabras clave para la conexión, intercambiar información a través de la plataforma, compartirla, publicar conforme a las guías ARRIBE, que también es una guía que vamos a ver más adelante,
+que nos permite cómo publicar adecuadamente nuestros trabajos con animales de laboratorio
+y buscar lugares donde se difunda ampliamente esta investigación,
+incluso hacer artículos de difusión sobre nuestra propia investigación científica
+a fin de que sea conocida.
+Aquí está este panorama que les mencionaba de los centros 3R que hay en el mundo.
+Podemos ver aquí que hay centros en Europa, de los cuales ya hemos hablado,
+pero también están los de Estados Unidos.
+Los de Brasil en el río de Janeiro, en la India, en el Japón y en Australia.
+Bueno, pues esta es básicamente de la información que Norecopa nos ofrece y la cual en este caso le da agradecimiento a quienes patrocinaron el desarrollo de este documento.

@@ -1,0 +1,259 @@
+We've already looked at the factors that you need to take into account when you're designing a study.
+And providing you take care in following these general guidelines, you will find that most of the problems that might arise can be easily dealt with.
+However, things don't always go according to plan.
+and the talk that I'm about to give you is going to relate to ways in which you may be able to
+respond when things don't seem to be going quite right. If things don't go right you do need to
+remember that good experimental work with animals is extremely difficult. The problem of course is
+that animals are metabolically highly active in trying to maintain a homeostatic environment
+within the body and therefore it's difficult for you to cause a perturbation of some sort
+in metabolism without the animal responding automatically to try to minimize that
+for example if you were interested in working at and with animals at lower temperatures
+say for example at 15 degrees instead of 21 or 22 which you might be maintaining them otherwise
+then you need to be aware that when you reduce the temperature to 15 within the containers that
+the animals are housed that some of them will huddle together to maintain warmth they will
+tend to pylo erect they will switch on brown brown fat metabolism so that they will generate
+extra heat for the body and this combination of factors together with others such as increased
+activity will cause difficulties for you in trying to get a clear-cut result.
+You can deal with these but you obviously need to adopt a particular scientific approach to
+enable that to be done. In addition, animals have inherent biological rhythms. They grow,
+they lactate produce young and there are circadian rhythms estrous cycles seasonal effects
+and all of these things mean that you need to be a little bit careful in the way you carry out
+studies to ensure that your results are not superimposed on factors of this type. Unfortunately
+within the biological sciences there's been quite a lot of controversy recently about the
+reproducibility of animal experiments if you read nature or science or other top level journals
+you will find publications which point out that the reproducibility of work which is being done
+can be lower than 50 percent and that is obviously pretty appalling in terms of general public
+perceptions of scientific activity, but also it means that if you are using studies to predict
+the value of some particular therapy in preclinical research, for example, then the pharmaceutical
+companies who may be developing this compound will be very hesitant to just go ahead on the
+basis of one study, and so there would need to be additional replication. Some of the problems
+that have arisen are a consequence of poor science. But there are other issues as well
+which hinder scientific progress and as I've indicated already that causes public disquiet
+and because at the end of the day if the public is not happy about animal experimentation
+then of course they will let their feelings be known partly through legislation, through
+anti-vivisection movements and through a general distrust of scientific activity.
+Now, part of the reason for the highly variable nature of living organisms is inherent in the animals.
+And we've touched already on the fact that the different ages, sexes, body weights are all variables which are peculiar to the individual animal, depending partly on its genotype, of course.
+And if the animals are not completely genetically uniform, you will get variation within the population.
+And we've seen that one of the objectives of selecting groups for carrying out studies is that there is minimal variation.
+Not likely that you would be in a position to actually avoid many of these problems.
+For example, with genotype, you may say, well, we're going to use an inbred strain such as bulb seed mice.
+But as soon as you get down this pathway, you will find that bulb C mice from one supplier are different from those from another supplier,
+maybe in the rate of growth, maybe in their metabolic turnover.
+And so it's necessary to take account of these things by randomization, perhaps, rather than necessarily just by a scientific approach.
+differences in husbandry can also affect a study as indeed can inherent factors such as
+basal metabolic rate blood pressure and so forth all of these things add together to make it
+extremely difficult when you're selecting your scientific groups or your study groups
+to be sure that you've got a good starting position for example let's take a look at
+husbandry practices and I've selected here diet as a possibility and the diet that I've chosen to
+present to you is it's a good diet there's no problem with it it's on a par with other major
+manufacturers and you will note that we've got here a guaranteed analysis sometimes you get
+approximate analysis which is an expected analysis rather than guaranteed which will be slightly
+above what the proximate analysis would give you. The difficulty with using figures of this sort
+is that this is a typical diet and it may be good for animals at a certain metabolic level
+but not necessarily for others. For example a diet like this with 23% crude protein
+is probably going to be a very effective diet for breeding animals, for growing animals,
+to far too much protein for adult males whose only job is to make sure that the females continue
+breeding and so we need to be aware that we're overfeeding animals and to a large extent
+a rat at the age of weaning is going to be obese on a human standard that's not to say that humans
+are not obese at this stage but you need to be aware that the biological model you're working
+with is one which is already under metabolic stress. Similarly, a diet which is satisfactory
+for animals which are heavily pregnant will not be appropriate precisely for an animal which is
+lactating heavily after she's produced the young. Not the same for animals which are growing rapidly
+and laying down protein, body protein. And so we need to take a little bit of care when we're
+selecting a diet and many diet manufacturers will offer different diets for different stages of
+growth and different stages of their reproductive cycle the problem with that approach of course
+is that the diets tend to be relatively small quantities and when they're used they are likely
+to be if you like mixed with other diet in order not to waste too much and you will finish up with
+quite a mixture of materials going in. The other thing you need to be aware of when you're looking
+at a diet of this sort is that it's based on the mixture of cereal products, additives of one sort
+or another, legume materials, and these are compounded to produce this diet that's here
+before it's pelleted. The problem with pelleting of course is that it in itself affects the
+consistency of the food and the availability of some of these materials that are here
+but also it ensures that the animals are all eating a mixture of everything rather than being
+able to select from a diet which has not been pelleted and therefore they can pick out individual
+items which are of interest to them. Pellets may be sterilized by autoclaving or by irradiation
+and both of those methods will actually change the chemistry of the diet to a small extent
+although irradiation probably considerably less than the use of the autoclave. And in autoclave
+diets there is often an addition of materials to try to stop the breakdown of food,
+the physical breakdown of food and that too will add to the diet itself
+the other thing to be aware of here is the difference between fixed formulation versus
+least cost and the fixed formulation is the one which i've just been describing that you put in
+the constituents which are going to produce the balance that you need and if you find for example
+that the maize crop that you're incorporating into the food is a little bit low on protein
+this time because the growing conditions or the location from which it came you will perhaps add
+a little bit more of something else to make up the protein level so you might add additional
+legume powder when you do that the consistency of the diet will change a little bit and that
+could have an impact on a study where the composition of the diet is critical one way
+around this is to use purified diets which are much less variable unfortunately much more expensive
+and they may not be necessary unless your study is likely to be impacted by the factors that i've
+just discussed the other issue is of course that diet deteriorates over time and the analysis that
+you've been given the guaranteed analysis you've been given is that which you could expect when
+the diet is dropped off at the animal facility however once it's been stored for a few weeks
+everything will have deteriorated to some extent there will have been oxidation of some of the
+fats and they will become rancid to a greater or lesser extent and storage conditions therefore
+are quite important within the food store. If you're carrying out a study which is long term
+over several months and it's very important that you have a consistent diet it is recommended that
+you should buy enough diet for the entire study and put it into the freezer and only take it out
+as you go along through the study, so that you're using the same batch of food and you'll be less
+likely to get the variations that I've talked about with storage at higher temperatures.
+So even a simple thing like diet can have a major impact on the metabolism of the animals themselves.
+Probably one of the greatest origins of variability, however, is the people who care
+for the animals and the people who use the animals. The animal caretakers may vary if you
+don't have the same caretaker looking after the same animals continually and often they have
+holidays of course and they may work in different routines in different places then you will find
+that even subtle differences in the personnel training up will have an impact on the
+behavior of the animals and undoubtedly also on the underlying physiology of the animals
+but the investigator is perhaps an even bigger problem because investigators are busy people
+they often have other interests than the particular study that they're engaged in at the
+moment and they will come into the animal facility deal with the animals that they're working with
+and then go away and deal with something else and come back perhaps the next day to do another thing
+Here you can see a picture of an investigator giving a mouse an injection intraperitoneally.
+Let's set aside the fact that an intraperitoneal injection does not
+almost certainly go intraperitoneally because of course the peritoneum is a notional space
+rather than a real one and the idea of injecting gas into the abdomen to try and create a peritoneal
+space that you could inject into is not at all recommended it's uncomfortable for the animals
+introduces infection and by no means guarantees that the gas is in the abdominal cavity rather
+than inside the gut for example but the thing i wanted to raise here is the fact that the
+injection is being given in a 0.5 mil syringe okay he's got a 25 gauge needle on it but he's
+presumably not going to give half a mil into this animal that would be quite a large IP injection
+so I imagine that he's going to give 0.1 of a mil and therefore he's going to push a small
+amount of the liquid into the abdomen, pull the needle out, call for another mouse and give the
+same injection into that. Not good practice because he's using the same needle from mouse to mouse
+but also there is a difficulty in knowing exactly how much he injected. If instead of giving 0.1 of
+mil he gave 0.11 that is a 10 difference in the volume that he was supposed to have given and
+therefore in the dosing for the animal and you can imagine the experimental error in this one
+getting 1.1 the next one getting 0.9 and you therefore got quite a difference in the dosing
+of the animals and this is going to impact severely on the consistency of the findings
+so if you really wanted to be sure how much you're injecting you would give an IP injection with only
+the correct amount in the syringe so that you couldn't overdose it or you could do it in this
+way that it's being shown here which would weigh the syringe before and after each injection
+so you would know which mouse had received exactly how much material and that can then be taken into
+account in the analysis on the right hand side we see a different issue and that's the issue of
+the location of the animals within the animal room. Often scientists will prefer to have
+the control group of animals in one batch of cages and the test group of animals in a separate group
+of cages. This is so that they don't mix things up when they're working. But of course you've now
+got two locations of cages and you could say therefore that the experimental animals are not
+being treated in the same way as the test animals because the cages are not in the same airflow
+maybe not getting the same light levels certainly not getting the same outward appearance from the
+cage and the animals in this case are going to show a bias depending on where they were now what
+you can do is to randomly move the cages around if you're going to do this sort of strategy then
+need to be sure that the cage cards are very distinct and it's obvious which animals are
+getting which material. But it is important that when you place the animals in the animal facility
+you try to keep the husbandry conditions as equal for them all as you possibly can.
+Because of course at the end of the day what we're trying to do is to achieve normal distribution
+curves with the data scattered in a bell-shaped curve like this so that the statistical methods
+that you're going to use which would be parametric statistics in most instances can be applied with
+safety. If you don't have a bell-shaped curve like this because of some experimental variables
+then the results are likely to be erroneous and similarly if the control group for example has
+not been treated identically to the experimental group you may get bias which is going to be very
+difficult to untangle at the end of the study. Careless collection of data is also a big problem
+because if the equipment that's being used for example you're weighing the animals on a regular
+basis if the balance is slightly out or if the person who's doing the weighing does not take
+great care then you will be getting false data. Similarly if you're using a freezer to store
+samples and the temperature of the freezer is not consistent then the samples being stored at
+different times for different periods of time will not be stored in the same way. So that's why
+laboratory freezers which are of a higher quality and are therefore much more expensive but that's
+why they are better in use and if you haven't got the resources to be able to afford something like
+this then of course you should be monitoring the temperature within the chamber to be sure that
+your samples are all being treated correctly. Now we've seen that there are many sources of
+variability we've looked at one or two of the things that you might do to try to to minimize
+that but the key aspect to experimental design really is dealing with the variability
+before the study starts so you start off knowing where your variables are likely to arise
+and this you should do when you are planning the study and that of course will be associated with
+a considerable amount of reading of background material and one of the things that is now being
+stressed increasingly is that when you come to publish you should include all the material that
+is necessary to enable somebody trying to replicate your study to be able to do so accurately
+so you need to decide describe in detail precisely what you did and it is always a plus point with
+reviewers and with editors if you can demonstrate that you took great care in isolating variability
+before the study started you do need to realize that once a variability has appeared in a study
+which is unexpected or you can identify a cause for example there might be an infection in the
+group of the animals once the study has started there's no way you can change the study you can
+finish it you can say right this study is invalid and stop but if you carry on your study is flawed
+and therefore there is no point in wasting time and resources in just ignoring the fact that
+that's happened so a dose for example of mouse hepatitis virus during the course of a study
+finishes that study completely or a major change of food a breakdown in lighting levels or heating
+levels within the facility all of these things are an issue it is sometimes advised that you
+might add one or two extra animals to a scientific group so that if for example a couple of mice start
+fighting and two of them are injured rather than destroy the whole study you can say well there
+are additional animals the group size is now going to be smaller but you make sure that that smaller
+group size is going to be sufficient for the statistical analysis that you'd be planning
+and that's quite a reasonable thing to do it wastes animals of course because you've got
+animals on a study which didn't need to be there but on the other hand it does ensure that all of
+the work from the other animals has not been wasted. Another thing which you really ought to
+be doing is looking at humane endpoints and we've touched on those previously but the purpose of a
+humane endpoint is to say well this animal has suffered enough we're not going to allow it to
+suffer more and that will take an animal off the study. It may be that you can mark the animal as
+having achieved the end point which the others are going on to achieve later so you can say well
+it achieved the end point earlier than it would have done otherwise but there is a similar
+approach there to ensuring that the study is not completely wasted. So where are we at? We need to
+eliminate the variables that you can and this means having very precise protocols and ensuring
+that these are followed. I've indicated there that one way of doing that is to use what's known as
+good laboratory practice. That's a technique which is used widely within the pharmaceutical industry
+and in fact most regulators will require that the applications for registration of new compounds
+are accompanied by GLP statements about the way the work was done and its method of making sure
+that there are fewer errors in the data that's collected in the way that it's processed.
+For example, if you were going to weigh a sample of tissue that you've taken from an animal after it's been killed,
+you wouldn't just pop the tissue onto a balance, make a note of the weight in a notebook, and then take it off, put another one on.
+What you do is to calibrate the balance first, and then you check the calibration is zero when you put the tissue before you put the tissue on.
+put on the tissue take the weight take the tissue off check the weight again and then record that
+and you need to record it in a precise way glp preference would be for this to be recorded
+automatically so the scale would automatically put the number down if it's handwritten you do
+need to be sure that the number that you have written down has not been mixed up because you've
+done 200 animals already you're getting tired and it's very easy to mix numbers up when you're doing
+that so the more you can automate the lab the better and there's a process known as the laboratory
+information management system which and there's a good number of these published and they hook
+into the various pieces of laboratory equipment and will take readings for you when when you're
+doing studies of this type. You would need to be aware, of course, this is expensive. The software
+itself is not terribly dear, but all the equipment that needs to be hooked up to it, for example,
+balances and spectrophotometers and movement detectors and whatever, they can be quite
+expensive. All the equipment should be calibrated before you use it. Even if you're not going to
+do precise measurements before and after each sample, you should at least do precise measurements
+at, or you should calibrate the equipment at intervals during a study. So maybe after 10
+measurements, you might just check that the instrument is calibrated by putting a test weight
+on, taking it off and carrying on again. Where it's relatively straightforward to identify a
+variable such as weight or sex, then a very good approach is to block this so that you've got a
+group of animals which are maybe heavier and a group that are lighter and you can take that
+into account by using a statistical method which will accommodate blocks such as an ANOVA
+analysis of variance and that will then provide you with information not only about the differences
+between the test and the control groups but also between lighter and heavier animals for example
+in each of the tester and the control groups and so you get additional information very easy to
+block sex very easy to block strain and when you're blocking the size of a block can be quite
+small because if you're expecting that there is no difference between different strains or
+different sexes or different weights then of course the data will still come up with the same
+the same values as you would have had otherwise so you can have good reliance on the statistics
+if on the other hand you find that there is a big difference between male and female
+when you're doing a blocked study like this then you know immediately that there is an
+interesting variable you need to look at and before you publish this you're going to find
+out a little bit more about that difference and where it arises from once you've blocked
+as many factors as you can you easily get hold of then you must randomize the rest of course when
+you come to do the work you do need to be blinded you shouldn't be aware of which animals are
+receiving the compound for example and which are receiving the adjuvant that's relatively easy to
+do when you're dealing with liquids like this you would get somebody to make up the solutions for
+you or the compounds for you and you would then say right this is a this is b and the person who
+made them up would know which was the control and which was the test substance but you wouldn't
+and so you're working with a b and they actually can unlock the door at the end and say well all
+of those things that you thought were a were actually test that stops you from an unconscious
+bias where you accidentally without meaning to start to put figures onto a particular reading
+because you say well I know this is the experimental group I know therefore this is
+going to work and therefore I will give it a score which is slightly favorable or not favorable
+very difficult to avoid that the other thing to bear in mind of course is that you need to
+ensure that all the reagents you're using are consistent and appropriate and good quality
+certainly out of date reagents bad news certainly if you are buying from different manufacturers
+you need to be very careful that the analysis of the materials you're getting is satisfactory
+so in summary there's no substitute for good planning before you start and in fact you should
+be spending a great deal of time reading before you begin and you should have a pretty clear idea
+of what can go wrong when you come to set up your null hypothesis. Think of everything that could
+mess up your study in terms of the increasing variability that you perhaps hadn't thought of.
+If I'm working with a team of people, not just myself, how do I know that everybody is doing
+things exactly right how can you check on that and if you can find ways of doing that you will
+have a lot more confidence in the results set up precise protocols where everybody understands
+there shouldn't be ambiguity there should be for example if an animal appears unwell there should
+be a trigger that says you immediately get in a veterinarian or somebody who's got skills and
+knowledge in this area to take a look at the animal and give you a clear picture of what the
+likely issues are and then ensure that everything is followed and I think there is nothing better
+than regular team meetings to make quite sure that the whole thing is moving along in a good
+steady direction. Long-term studies that can be more difficult but certainly for the majority
+of studies which are only going to last a few weeks I can see no reason why there shouldn't be
+frequent very frequent meetings of all those who are involved in the investigation including care
+staff and, where necessary, the veterinarian. Thank you very much.

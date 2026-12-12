@@ -1,0 +1,117 @@
+Muy buenas, bienvenidas y bienvenidos nuevamente.
+Vamos a continuar con nuestra segunda intervención
+de nuestro tema de tendencias en metanálisis como herramientas
+para desarrollar modelos de investigación. Al igual que en la primera sesión
+no existe conflicto de intereses, toda la información
+se encuentra citada respectivamente y las opiniones
+vertidas en esta presentación son responsabilidad del ponente
+y no de la institución. Cuando nosotros buscamos en los metabuscadores científicos, pueden
+ser en cualquier tipo de metabuscador, inclusive puede ser en Google, pero bueno, el ejemplo
+que vamos a revisar ahorita es en este metabuscador Wiley, es un metabuscador especializado en
+áreas científicas y donde ponemos la palabra metaanálisis vamos a obtener que nos arroja
+354.548 resultados que incluyen la palabra metanálisis. Esto no quiere decir que sea
+forzosamente metanálisis, pero dado que el metanálisis es una técnica, es una metodología,
+es una herramienta utilizada para hacer cierto tipo de análisis, pues podemos prácticamente
+saber de qué se trata. Pero existen filtros, filtros dependiendo que nos permiten mejorar
+nuestra búsqueda dependiendo pues cuál sea nuestra área disciplinar o cuál sea el tiempo
+que estamos utilizando. En fin, hay una serie de filtros que nos van a solucionar la vida
+en cuanto a nuestra búsqueda. A nosotros al aplicar, por ejemplo, en este ejercicio
+El filtro de artículos científicos, porque bueno, en las publicaciones podemos encontrar artículos científicos, artículos de revisión, capítulos de libros, libros.
+Pero bueno, al realizar esta filtración por artículos científicos, journals, pues obtenemos un nuevo resultado.
+Un nuevo resultado que equivale a 320.479 artículos científicos en donde la palabra metanálisis se encuentra presente.
+Si ustedes se fijan en el filtro del tiempo,
+dense cuenta cómo esta búsqueda fue realizada en la semana del 26 de septiembre del 2022.
+Fíjense cómo en esa semana, básicamente en la semana previa anterior,
+en la última semana tan solo se publicaron 635 artículos
+en donde la palabra metanálisis estaba incluida.
+Imagínense, imagínense el tamaño de la importancia que está tomando este análisis, esta metodología.
+Pero bueno, aquí podemos filtrar tanto por tiempo como podemos filtrar por área disciplinar.
+Una vez que hacemos un filtro por área disciplinar, pues vemos la cantidad de trabajos dependiendo su área disciplinar.
+en donde en este metabuscador el área que mayor número de trabajos tiene la palabra metanálisis incluida
+es el área de negocios y manejo de negocios, seguida de la agricultura, en menor cuantía la antropología
+y las ciencias de la ingeniería química y bioquímica.
+Vamos a tomar el ejemplo de la agricultura. Si nosotros le pedimos que nos desglose cuáles son las áreas de especialidad que tiene esta gran área de agricultura, pues vamos a encontrar las que tienen ahí. Agricultura económica y manejo de los recursos naturales, agricultura animal.
+recordar que en inglés agricultura engloba las dos áreas disciplinares tanto agrícolas como
+pecuarias el área abajo podemos ver el área de cultivos en donde bueno pues destaca de todos
+estos que tenemos aquí el área de especialidad que incluye agricultura introducción a la agricultura
+y agricultura de manera general, seguida del área de agricultura y ecología
+y en menor cuantía, bueno, pues en menor cuantía el resto de las áreas, ¿ok?
+Pero aún así podemos hacer más filtraciones.
+Bueno, hagamos el mismo ejercicio ahora, pero con otro metabuscador.
+Fíjense cómo en este metabuscador que se llama ScienceDirect.
+prácticamente obtenemos el doble de resultados
+761 contra 354 mil que tenía Wiley
+de igual manera podemos nosotros
+no podemos, debemos de filtrar
+y redefinir nuestra búsqueda
+podemos hacerla por tiempo
+y igualmente podemos hacerla por área disciplinar
+hagamos el mismo ejercicio
+hagámoslo por área disciplinar y obtenemos esas diferentes áreas disciplinares en las cuales la palabra metaanálisis está incluido.
+Nada más, a diferencia de Wiley, en el caso de Science Direct, ya no tenemos subáreas o áreas de especialidad más chiquitas,
+sino que de aquí directamente nos manda a los artículos científicos en donde se encuentran este tipo de trabajos.
+Entonces, escojamos una vez más el área de agricultura y podemos ver cuáles son las revistas, pero más que las revistas, cuál es el número total de artículos que incluyen la palabra metanálisis en cada una de esas revistas.
+Veámoslo ahora de manera más gráfica. Si lo hacemos de manera más gráfica podemos observar que en esta área, en este buscador de Science Direct, indiscutiblemente el que lleva toda la ventaja o el que lleva más trabajo, ventaja no porque no es una carrera,
+Pero el que lleva más trabajo realizado es la medicina y la odontología, seguido de las ciencias de la bioquímica, la genética, la biología y la biología molecular, con menor cuantía el área de las neurociencias y de la psicología.
+y así hasta que llegamos al área de la agricultura y las ciencias biológicas,
+en donde pues estamos muy por detrás de los trabajos que están realizando las demás áreas,
+por lo que bueno, pues es un área de oportunidad este tipo de trabajos,
+este tipo de incursión científico-metodológica.
+Vamos a revisar ahora un ejemplo de un trabajo publicado en este buscador de Science Direct.
+la revista es Advances in Medical Science, es un trabajo publicado en el 2021,
+en donde se evaluó el factor de coagulación de INR ante casos de COVID-19,
+casos tanto severos como casos no tan severos,
+y cuál era el efecto que tenía o cuál era la tendencia que tenía en la mortalidad de estos pacientes.
+este es el, no quiero decir típico
+pero permítanme decir, esta es una presentación típica
+de los resultados de un análisis de meta-análisis
+en donde por un lado podemos observar a los autores
+que realizaron el trabajo, así como el país de pertenencia
+el Forest Plot, que es uno de los instrumentos, herramientas
+básicos de los resultados de los meta-análisis
+Los datos numéricos matemáticos de la diferencia que hay entre cada uno de los dos tratamientos, llamemos tratamiento a la severidad por efecto de COVID y llamemos tratamiento también a aquellos casos de COVID que no fueron tan severos, donde podemos observar el número de observaciones, su media y su desviación estándar.
+Y finalmente una columna en donde nos arroja o nos da el peso que tiene cada uno de estos trabajos en el análisis total. ¿Qué concluyen estos autores después de realizar este trabajo?
+Pues concluyen que estos valores de INR, este indicador, fueron asociados significativamente con la gravedad, pero sobre todo también con la mortalidad de COVID-19.
+Imagínense tener una herramienta en donde nosotros podamos ver que nuestros indicadores de INR, por decir, no soy médico humano, ni bioquímico para explicar con certeza de qué se trata,
+Pero como nuestros indicadores empiezan a desplazarse, empiezan a incrementarse y nosotros tenemos esta evidencia que nos indica que estamos acercándonos peligrosamente a una zona de severidad y posiblemente de mortalidad, nos permite entonces buscar nuevas alternativas o nuevas intervenciones para salvar la vida de este paciente.
+Permítanme terminar la conclusión. Tanto la propagación del INR como las elevaciones de dímero C pueden ser útiles para diagnosticar la coagulopatía asociada a la COVID-19 y predecir los resultados clínicos.
+Pasemos a otro ejemplo. En este ejemplo vamos a, es un trabajo del 2022, vamos a revisar otro abordaje de meta-análisis. Este caso fue un trabajo realizado con meta-regresión en donde utilizaron no las comparaciones de un tratamiento con otro tratamiento,
+sino seleccionaron los indicadores financieros de interés que tenía el investigador
+y en vez de utilizar la comparación directa entre dos tratamientos, por decirlo de alguna manera,
+como en el caso anterior, la severidad, casos muy severos de COVID contra casos no tan severos,
+Aquí utilizan diferentes comparaciones, es decir, si ustedes se dan cuenta, tenemos resultados de trabajos hechos en cereales, en cereales y oleaginos, perdón, y aceites, en cereales y otro tipo de cultivos, etcétera, inclusive con vegetales, cultivos mixtos y cultivos y monocultivos.
+¿Ok? Vean cómo nos ofrece una riqueza en cuanto a términos del forest plot o del gráfico de árbol y nos da también, nos permite o nos presenta en la figura la significancia que tiene cada uno de estas intervenciones en comparación con el resto de los demás.
+Estamos hablando de cultivos mixtos o de monocultivos.
+Asimismo nos empieza a identificar, o bueno, nosotros podemos empezar a identificar diferentes tamaños, ¿no?
+Tanto tamaños que tocan la rayita media y se van hacia la derecha o se van hacia la izquierda.
+Lo analizaremos posteriormente.
+¿Qué es lo que concluyen estos autores después de realizar este trabajo?
+Bueno, pues ellos nos dicen que de manera general los sistemas agrícolas diversificados son tan rentables como aquellos simplificados.
+Ustedes tendrán en su cabeza información que les permita comparar esto que acabamos de ver con lo que tenían en su disco duro, por decirlo de alguna manera.
+Aunque la figura que les presenté no era el de los países en desarrollo, ellos también hicieron este trabajo, este meta-análisis comparando economías en desarrollo como economías consolidadas, ellos concluyen, no se los presento en el trabajo si está, ellos concluyen que en los países en desarrollo, esto es muy importante si me permiten puntualizar,
+La diversificación de estos cultivos dio como resultado rendimientos financieros brutos y netos, así como costos totales significativamente más altos en relación con los sistemas simplificados.
+Mientras que en los países en desarrollo, las ganancias, los ingresos brutos y los costos, pues fueron prácticamente comparables de los cultivos simples de los cultivos mixtos.
+También nos aportan una evidencia en la cual dicen que los sistemas agrícolas diversificados brindan más oportunidades de empleo sin que se reduzca las ganancias.
+Y esta última se las pongo en naranja porque si bien como tal no hicieron un trabajo que tuviera la información que están presentando aquí, ellos con su información, con los resultados que tienen, permiten presentar una implicación que es la última que les voy a leer.
+que este tipo de sistemas diversificados son una estrategia prometedora para proporcionar tanto
+medios de vida sostenible para los agricultores como dietas nutritivas para los hogares y de
+manera general para la sociedad, además de contribuir a la conservación de la biodiversidad
+y la mitigación del cambio climático. Les voy a pedir de favor que revisen, que entren a estas
+tres vínculos, a estos tres links, están abiertos, están en YouTube, por lo tanto son de acceso
+público y que tomen nota, que se tomen el tiempo necesario por los dos primeros, los tres, pero
+bueno, los dos primeros son muy importantes, que tomen nota de estos tres vídeos. Una vez que hayan
+tomado nota de estos tres vídeos, les voy a solicitar que busquen en la literatura científica,
+en un metabuscador o donde ustedes quieran, un artículo o un trabajo de metanálisis.
+Es preferible, es importante que tenga la mayor información disponible
+para que con lo que ustedes revisaron en los videos que les dije anteriormente que revisaran
+puedan analizar estos cuadros y estos gráficos.
+El ejercicio consiste en que ustedes, sin leer las conclusiones del artículo,
+puedan hacer y emitir sus propias conclusiones.
+Una vez que lo hayan hecho, les voy a solicitar que comparen sus conclusiones con las del artículo.
+El resultado que tengan ni es bueno ni es malo, es simplemente un ejercicio.
+Entonces necesito que comparen sus conclusiones con las conclusiones del artículo
+y una vez que lo hayan hecho, escriban sus diferencias, reflexionen que sí, que no.
+A lo mejor lo que ustedes pusieron era más importante y los del artículo no lo pusieron
+porque ellos estaban buscando o estaban enfocados en obtener otro tipo de información más específica,
+es un ejercicio inclusive de creatividad. La literatura es utilizada en esta presentación,
+está ahí presente. Y una vez más, muchísimas gracias. Nos vemos muy pronto.

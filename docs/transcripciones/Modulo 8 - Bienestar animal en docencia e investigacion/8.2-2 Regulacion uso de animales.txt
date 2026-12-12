@@ -1,0 +1,266 @@
+Bienvenidos a la segunda sesión de regulación del uso de animales de laboratorio.
+Bien, como parte del diplomado Bienestar, Bienestar Animal, Aplicado y Sostenibilidad,
+en este módulo 8 de Bienestar Animal, la docencia y la investigación,
+continuaremos hablando acerca de la regulación del uso de animales de laboratorio.
+En México existen reglamentos, leyes y normativas que dirigen el uso de los animales de experimentación.
+La Ley Federal de Salud Animal y su reglamento establecen las características que deben de tener los veterinarios
+y también establecen que los veterinarios que estén a cargo o responsables del cuidado de los animales del laboratorio
+tienen que ser autorizados, es decir, requieren de una autorización especial
+otorgada por SENACICA, que es la agencia federal que se encarga de la regulación
+de los trabajos veterinarios, para que puedan ser responsables de los bioterios.
+También en México existe desde 1999, aunque en realidad apareció ya como
+ejecución o orden de ejecución la norma
+062 SO 1999 que como les refería ya se
+ejerció a partir del 2001 es decir
+tiene prácticamente 21 años en
+operación esta norma 062 se conoce como
+especificaciones técnicas para la
+producción cuidado y uso de animales de
+laboratorio en ella se establecen todos
+los aspectos que deberán de ser
+manejados en un bioterio cuando se
+considere que va a existir el bienestar
+animal. Por otra parte, en la UNAM
+existe un acuerdo por el que se
+establecen los lineamientos para la
+integración con formación y registro de
+los comités de ética en la Universidad
+Nacional Autónoma de México. Esto fue
+publicado el 29 de agosto de 2019.
+También existe el Comité Institucional para el Cuidado y Uso de Animales de Laboratorio, en este caso la Facultad de Medicina
+y cada facultad, escuela, institución o área de la universidad que cuente con animales para investigación deberá contar con este comité
+Por otra parte, la UNAM también cuenta con un programa universitario de bioética que también establece lineamientos para el cuidado de los animales.
+Y finalmente, cada laboratorio en donde se trabaje con animales de laboratorio debe de constar con un reglamento de buenas prácticas.
+Todo esto está establecido en los acuerdos o lineamientos de la Universidad Nacional Autónoma de México.
+En lo que respecta a la norma 062, esta tiene varias disposiciones. Una de las áreas es disposiciones generales, en las cuales se establece las características de los criterios en general, así como también las características de las personas que trabajarán en esas áreas en donde se alojan los animales para investigación.
+establece el perfil de responsable
+y de los usuarios
+también establece las especies
+animales que son objeto de la
+norma, así como las instalaciones
+la movilización de los
+animales y
+establece también que debe haber un comité
+interno de vigilancia para el cumplimiento
+de la norma, este comité
+lo veremos más adelante en otras
+áreas, es lo que conocemos como el
+SICUAL o comité interno
+para el cuidado y uso de los animales
+del laboratorio. También establece cuáles son las técnicas experimentales más comúnmente utilizadas
+y cuáles no se recomienda utilizar. También las líneas de eutanasia y finalmente nos establece
+las medidas de bioseguridad y salud ocupacional que deben de prevalecer en los bioterios. Dentro
+de las leyes, reglamentos y normativas internacionales sobre animales de laboratorio, de los cuales ya
+nos habló la doctora de
+Caterina Rivera, es importante
+recordar que está ICLAS,
+que es el Consejo Internacional para la
+Ciencia de los Animales del Laboratorio,
+que establece pequeños
+lineamientos y armonizaciones con
+aquellos lineamientos o
+leyes que ya existen y han sido publicadas
+en cada país. Incluso
+también cuenta con programas para
+promover la capacitación
+y desarrollo de proyectos
+en favor de los animales del laboratorio.
+Este es un
+organización que tiene su sede en la comunidad europea, aunque es de carácter internacional y
+representa tanto o tiene miembros representativos tanto de Europa como de América del Norte, como
+de Asia y también de Latinoamérica. Otra organización muy importante en la regulación
+de los animales es la OIE, que es la Organización Mundial
+de Sanidad Animal. Esta cuenta con un código terrestre
+que establece cuáles son los lineamientos que se deben manejar
+cuando se trabaja con animales de laboratorio.
+Otras normativas de carácter nacional, pero que tienen
+una repercusión internacional, es este documento que genera
+el Consejo de Investigación de las Academias Nacionales
+de Estados Unidos. Este consejo de investigación publica una guía para el cuidado y uso de los
+animales de laboratorio que actualmente está en su octava edición, pero es de tal calidad el
+documento y tan importante que se publica en 23 idiomas incluyendo el español y es el documento
+de referencia cuando las leyes nacionales, por ejemplo en el caso de México la norma 062 no
+tiene información, pues el documento de
+referencia que sigue es la guía para el
+cuidado y uso de los animales de
+laboratorio. Y en muchos países ese es
+el documento de referencia. Por otro
+lado, la Unión Europea emite
+lineamientos específicos para los
+países miembros de la Unión Europea.
+Entre ellos está la Directiva Europea
+del 2010, que establece a su vez las
+guías específicas para Europa para
+relacionadas con el manejo y uso de los
+animales de laboratorio. Este es el código terrestre para la salud de los animales. En su
+capítulo 7.8 tiene un específico para el uso de animales en investigación y educación. Y lo que
+podemos resaltar de este documento es que rescata el principio de las tres R's y establece que
+sería el paradigma a seguir en cualquier documento que trate de regular el uso de los animales de
+laboratorio. Por otra parte, la guía para el cuidado y uso de los animales de laboratorio,
+que ya la había mencionado, del Consejo de Investigación Nacional de las Academias de
+Estados Unidos. Aquí lo vemos en su edición en español, que fue publicado en el 2017,
+pero que viene a ser la traducción de la publicación de la octava edición del 2011.
+Posiblemente en uno o dos años más, esta publicación se actualice y tengamos una nueva
+misión. Otros organismos que también
+realizan documentos de apoyo al manejo
+o regulación del uso de los animales
+de laboratorio está, por ejemplo, la
+Organización para la Cooperación y
+Desarrollo Económico, OCTE, que cuenta
+con 34 países, incluyendo México.
+Esta organización ha emitido documentos
+sobre el bienestar animal y sobre las
+pruebas que se realizan para sustancias
+químicas, considerando el bienestar de los animales. Uno de los más relevantes es que
+establece, ¿verdad?, que el procedimiento que sustituye a la prueba clásica de la dosis de
+tal 50. Esta prueba clásica la ha sido ya modificada varias veces, tanto en los códigos
+de la ODE del 420 como el 423. El nuevo procedimiento reduce el número de animales
+necesarios para estimar la toxicidad
+aguda oral de una sustancia química.
+Además de estimar
+la dosis letal 50 y proporcionar
+intervalos de confianza, permite observar
+los signos de toxicidad.
+Y este documento aquí lo podemos ver
+en su guía
+425,
+por lo que prácticamente
+todos los países miembros de la OCDE
+tienen que seguir este lineamiento.
+Y se descarta ya
+el uso de la dosis tradicional
+o la prueba tradicional dosis letal 50.
+No está más permitida en ninguno de los países miembros de la OCDE
+y estos países incluso le hacen comunicación al respecto
+a los países con los cuales tienen comercio.
+Por lo tanto, muchos países, aunque no son miembros de la OCDE,
+tienen que respetar esta normativa.
+De otra manera, no podrían vender a los países miembros de la OCDE.
+De tal es la importancia de esta normativa internacional.
+Otra normativa también internacional son las guías o la guía ARRIVE en su segunda edición
+Esta guía ARRIVE establece cuáles son los elementos básicos que debe de tener un documento
+Me refiero a un artículo científico que utiliza animales de laboratorio que va a ser publicado
+Es un referente para todas las revistas que publican documentos sobre animales de laboratorio
+O que trabajan con animales de laboratorio
+establece 10 esenciales
+que es difícil ver en estación positiva
+que lo podrán ver en un momento
+cuando ustedes la manejen por más calma
+pero básicamente un resumen
+establece estos 10 esenciales
+dice que
+estos conceptos recogen la información
+básica y mínima a incluir en un artículo
+sin esta información
+los lectores y revisores no pueden evaluar
+la fiabilidad de los hallazgos
+¿qué es lo que exige?
+que un trabajo
+de investigación con animales de laboratorio
+tiene que ser aleatorizado
+y
+aleatorizado es un término científico
+para describir
+que los animales son distribuidos
+en grupos y en los cuales
+no hay un sesgo en su distribución
+no se acepta el término aleatorio
+aleatorio no significa
+aleatorización
+o al azar
+más bien el término al azar
+no representa aleatorización
+cuando alguien dice que distribuye al azar
+No es un tratamiento sistemático. Para que sea sistemático tiene que ser aleatorizado. Y esto implica una tabla de números aleatorios o otro mecanismo que nos asegure que realmente se evita cualquier sesgo en la distribución de los animales.
+Debe de establecer claramente cómo realizó el tamaño de la muestra
+Es decir, cuál es el mecanismo o procedimiento matemático, estadístico
+Que utilizó para determinar el número de animales que va a utilizar en su experimento
+Debe describir claramente los criterios de inclusión y exclusión
+El diseño del estudio debe estar completamente destruido
+y este experimento debe de tratar que sea completamente ciego.
+Es decir, que si hubiera que leer los resultados de alguna prueba,
+de algún análisis, no puede ser la misma persona que lo realizó.
+Debe demostrarse claramente la medida en la que fueron expresados los resultados
+y claramente también los métodos estadísticos utilizados
+para determinar la confiabilidad de los datos.
+Una descripción clara de los animales que se están utilizando, incluyendo edad, cepa, sexo, peso, características propias de estos animales, incluyendo las condiciones de alojamiento.
+Describir claramente el procedimiento experimental y también los resultados.
+Estos son los 10 básicos.
+también habla de otra lista de recomendaciones
+en las cuales habla
+de otros elementos que deben
+de considerarse de más de los diez
+por ejemplo
+el resumen debe ser
+claro, preciso y con todos los elementos
+que son necesarios para comprender
+el artículo sin tener que leerlo
+todo
+los objetivos deben estar claramente
+descritos así como los
+antecedentes
+debe haber un informe ético en el cual establece
+si existe posibilidad de conflicto de intereses o de quién realizó una revisión ética de este documento,
+de su proyecto de investigación.
+El alojamiento y manejo de los animales debe estar detalladamente descrito,
+así como también los cuidados de los animales y la vigilancia que se les dio durante el experimento.
+Debe de haber una descripción de la interpretación y de las implicaciones científicas que conllevan a los resultados.
+también debe de establecer
+de qué manera se podría generalizar los resultados
+o se pueden trasladar a la práctica
+el registro del protocolo
+donde fue registrado, en qué comité lo aceptó
+cómo se puede acceder a los datos
+y en este caso se exige que deba de existir conexión
+o acceso a las bases de datos que permiten volver a calcular
+los resultados que obtuvo el investigador
+Y obviamente, como lo habíamos mencionado antes, una declaración de conflicto de intereses.
+Otros lineamientos que también existen son la guía prepare.
+La guía prepare consiste en una lista de cotejo que permita al investigador preparar su protocolo antes de empezar a trabajar.
+Habla de que deberá de revisar si la literatura fue lo suficientemente revisada para evitar repetición de proyectos, establecer cuáles son las consideraciones legales de su proyecto, cuáles son los aspectos éticos que se van a manejar.
+claramente el diseño experimental, establecer cuáles son sus características
+y establecer también los objetivos, tiempos y apoyos que tendrá
+para poder realizar su experimento.
+Cómo se realizará la evaluación de las instalaciones para asegurar
+que son las correctas para la investigación.
+Cuáles son las capacitaciones con las que cuenta el personal
+que va a trabajar en el proyecto de investigación, cuáles son los riesgos y el manejo de los desechos
+y contaminantes que pudieran resultar del proyecto o usarse durante el proyecto de investigación.
+Con respecto a la control de calidad de los componentes del estudio, bueno, debe de conocerse claramente
+cuáles son las sustancias que se van a dar y cuáles son los procedimientos,
+cuáles son las características de los animales en el proceso experimental,
+cuáles son las características de la cuarentena
+y de la salud de los animales
+cuáles son las condiciones de alojamiento de estos animales
+y en qué consisten los procedimientos experimentales
+que se realizarán en ellos
+finalmente describir el proceso de eutanasia
+y qué será con los tejidos
+y el cuerpo de los animales
+una vez que termine el estudio
+y si la necropsia que se realiza
+se realiza de un proceso sistemático
+y existe un plan para poder hacer
+el resultado. Como
+podemos ver, existen niveles
+de regulación
+nacionales,
+internacionales, locales,
+institucionales
+e incluso a nivel
+de cada laboratorio debe existir
+un seguimiento de los mismos.
+Y por otra parte, existen
+recomendaciones que si bien no son leyes
+como las de ARRIVE y
+las de PREPARE, son recomendaciones
+plenamente aceptadas en la
+comunidad científica
+que todo mundo sigue y que está
+dispuesto a que
+se cumplan dentro de ellas.
+El CICUAL generalmente
+es el organismo que establece
+el seguimiento de
+estas regulaciones. Bien,
+por su atención, muchas gracias.

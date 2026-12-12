@@ -1,0 +1,150 @@
+Bienvenidas, bienvenidos nuevamente.
+Vamos a seguir adelante con este tema de meta-análisis.
+Como siempre, declaramos que no existe ningún conflicto de interés.
+Toda la información está citada
+y se puede encontrar en los metabuscadores y bases de datos electrónicos
+y las opiniones aquí vertidas son responsabilidad del ponente
+y no necesariamente de la institución.
+Cuando hablamos de meta-análisis, pero sobre todo,
+cuando queremos ya realizar nuestro meta-análisis,
+pues hay muchísimas herramientas,
+hay muchísima paquetería, software,
+inclusive desde un Excel podemos hacer un ejercicio de meta-análisis,
+hasta complejos y potentes paquetes estadísticos
+como es el SAS, como puede ser R,
+el problema es que hay que codificarlos,
+el problema no, simplemente es que hay que codificarlos,
+O hay otra serie de paquetes como puede ser el NSSS, que es un software muy potente, que al igual que el SAS, que al igual que los paquetes potentes, pues son muy costosos.
+Hay una ventaja, es que el NSSS ofrece una, como pueden ustedes observar ahí, free trials, ofrece pruebas gratis, pero cuando se termina esta prueba, pues no podemos seguir adelante, sino que hay que comprar el software.
+Vamos a hacer un ejemplo con este software que me parece, su lenguaje es muy amigable y ayuda mucho a la visualización de lo que andamos buscando.
+Este trabajo ya lo conocen, este trabajo lo vimos en los videos anteriores, ¿sí?
+Y vamos a utilizar en este momento para el ejemplo, para el ejercicio,
+estos cinco primeros datos de toda la lista de datos que hay ahí, ¿de acuerdo?
+Tenemos las dos columnas y cada una de esas columnas tiene como datos la N,
+la media y la desviación estándar de cada uno de los tratamientos, ¿ok?
+Entonces, cuando empezamos a utilizar este programa LNCSS,
+esta es la pantalla que nos aparece por default,
+en el cual tenemos que empezar a capturar nuestra información.
+Tenemos diferentes columnas, tenemos diferentes líneas,
+y bueno, en cada una de ellas tenemos que ir llenando la información que nos compete.
+Para cuestiones de simplicidad, vamos a poner en la columna 1, 2 y 3 lo que sería severo 1, severo 2, severo 3, refiriéndose a el COVID severo.
+En la 4, 5 y 6, moderado 1, moderado 2 y moderado 3, que correspondería a aquellos casos de COVID moderado.
+¿Por qué lo ponemos así? Porque inmediatamente vamos a ponerle el nombre de la etiqueta
+y el nombre de la etiqueta como venía en nuestra tabla, en nuestra figura del artículo
+venía la N, la media y la desviación estándar.
+Entonces hacemos lo mismo, le ponemos su N, su media, su desviación estándar
+a todas las columnas de severo así como de moderado.
+El tipo de datos, bueno pues son datos generales, datos numéricos
+así es que ese no es necesario cambiarlo
+entonces ya que tenemos
+podemos seguirle poniendo
+el valor de la etiqueta
+la orden y otra serie de datos
+que nos pide ahí
+de momento esto es suficiente para el ejercicio
+y lo que hacemos ahora
+es capturar en la pantalla
+que está abajo de nuestra
+figura
+de nuestro software
+los datos
+que tenemos contenidos
+en nuestro experimento
+o en las diferentes fuentes bibliográficas de los diferentes experimentos que queremos capturar.
+Entonces capturamos los valores de n, los valores de la media de cada uno de ellos
+y los valores de la desviación estándar.
+Una vez que hemos hecho esto, nos vamos a la ventana de análisis
+y como pueden ustedes observar, se despliega una gran cantidad de procedimientos
+que se pueden hacer solamente para que vean la potencia de este software.
+Evidentemente no lo estoy vendiendo ni mucho menos, ¿ok?
+Y una de esas opciones que nos ofrece es precisamente el meta-análisis.
+Cuando nos colocamos encima de meta-análisis se nos abre una pestaña con cuatro diferentes opciones.
+Nosotros vamos a utilizar la tercera que es la que corresponde al meta-análisis
+utilizando estos, los valores de media y los valores de desviación estándar.
+Una vez que seleccionamos esto, nos aparece esa ventana superior
+en donde tenemos la pestaña de variables
+y lo que vamos a hacer en la pestaña de variables es ir seleccionando
+en cada una de nuestras pestañas, tratamiento, severo 1,
+el número de variables severo 1, número de observaciones, desviación estándar de severo 3 y así sucesivamente.
+Lo mismo con el control. Hay que entender que nosotros estamos utilizando severo 1 como tratamiento
+y control, que sería moderado, perdón, estamos utilizando moderado 1, 2 y 3 como control
+y severo 1, 2 y 3 como tratamiento.
+¿De qué? De nuestras tres columnas, que es la N, la media y la desviación estándar.
+Inmediatamente después nos pregunta cómo es que queremos nuestro reporte
+y pues seleccionamos el tipo de reporte que queremos observar
+y pueden ver que se puede determinar el nivel de significancia de alfa 0.05, 0. Ustedes escogen el que quieran.
+La siguiente pestaña es la de Plots, la de los gráficos. Seleccionamos los tipos de gráficos que queremos visualizar
+y seguimos adelante con la última pestaña que sería la de Storage, donde seleccionamos la mayor información posible que podamos obtener.
+obtener. Una vez que tenemos toda esta información capturada, pues nos vamos
+directamente al botón verde de Run y que inicie el cálculo del meta-análisis.
+Se nos despliega una pantalla donde nos indica cómo es que queremos que este
+Forest Plot se nos presente, las características, los colores, las líneas,
+la desviación estándar, la media, etcétera
+son características para el gráfico que nos ofrece
+le damos ok y seguimos adelante
+y se nos desplegan nuestros primeros cuadros de resultados
+lo primero que podemos observar es todo el descriptivo de nuestro análisis
+es decir, el número de tratamientos, la media, la desviación estándar
+los grupos, el número de grupos, el número de líneas procesadas.
+Ahorita vamos a entender lo que es el número de líneas procesadas, etc.
+Y estas son las líneas procesadas.
+Cada una de estas líneas, evidentemente nosotros no le pusimos el nombre
+que era cada una de ellas, pero cada una de estas es lo que equivale
+a las primeras cinco observaciones, es decir, los primeros cinco trabajos
+que estaban en el trabajo de metanálisis que estamos utilizando.
+para hacer este ejercicio.
+Inmediatamente después nos ofrece lo que son la N del tratamiento
+y la N del control.
+El número, ahí lo pueden ustedes observar,
+nos ofrece igualmente las medias tanto del tratamiento,
+que en nuestro caso viene siendo COVID severo,
+y de nuestro control, que en nuestro caso viene siendo el COVID moderado.
+Nos hace el cálculo de la diferencia entre la media de tratamiento menos la media del control
+y nos ofrece el primer dato combinado de la diferencia combinada de todos estos cinco experimentos,
+de todas estas cinco informaciones, nos ofrece ya el primer resultado del meta-análisis
+que es esta diferencia combinada.
+Nos ofrece también las desviaciones estándar, tanto del tratamiento como del control.
+Una segunda pantalla de resultados es la que corresponde al efecto de la prueba de hipótesis,
+de la prueba de hipótesis de nulidad, donde se establece como hipótesis de nulidad
+que no existe ninguna diferencia entre tratamientos.
+Ahí podemos observar que sí, que sí hay diferencia entre tratamientos.
+Y nos ofrece una tercera pantalla de resultado que corresponde a la prueba de heterogeneidad, donde la prueba de hipótesis en este caso para la heterogeneidad establece que son homogéneos, es decir, que no existe diferencia.
+Y aquí es donde empieza, pues no diría que el verdadero arte del metanálisis, pero aquí es donde empieza la fineza de la identificación de cada una de las características de lo que fue alimentado el metanálisis, de cada uno de los trabajos con que fue alimentado y entonces proceder al análisis de esta heterogeneidad.
+cuánto es permisible cuánto es correcto cuánto bueno pues si nos vamos a los
+libros clásicos podemos decir que un valor de I2 superior al 50% pues ya no
+es considerado como aceptable sin embargo en este caso pensemos por un
+momento estamos hablando de COVID estamos hablando de poder encontrar
+alguna señal prematuro que nos permita realizar protocolos de intervención.
+Es decir, solamente ustedes que son los expertos en cada una de esta área
+pueden determinar qué tan potente, qué tan rudo, qué tan significativo
+va a ser el uso de su porcentaje de heterogeneidad.
+Asimismo nos ofrece las diferencias de las medias, las diferencias de los errores estándar
+Nos ofrece los límites máximos y mínimos de nuestras observaciones con sus porcentajes
+Y un dato interesante que es cuánto de cada uno de estos estudios aporta al total de la explicación del fenómeno
+Este dato es muy importante y muy relevante, sobre todo cuando queremos observar esta o cuando queremos entender esta heterogeneidad.
+¿De acuerdo? Y finalmente pues tenemos nuestro forest plot en donde, bueno, se puede observar cómo existen trabajos, el 1, el 4 principalmente, donde la desviación estándar de cada uno de estos trabajos es muy amplia, es muy grande.
+y podemos observar por otro lado los estudios 2 y el estudio 3
+que se encuentran por arriba, por el lado derecho de nuestra línea de cero
+y que se encuentran muy cerca del valor promedio
+que es ese rombo que tienen ustedes ahí abajo.
+Si bien hablábamos de esta heterogeneidad
+una patrón que podemos observar
+en entender que solamente son cinco estudios aquí
+mientras más pequeño sea el estudio
+se corre el riesgo de tener este tipo de resultados
+pero lo que podemos observar
+o lo que podemos decir de este pequeño ejercicio
+que acabamos de hacer
+es como primero que hay una
+el promedio que se encuentra por arriba
+del valor de cero
+es decir, que hay un efecto en el tratamiento comparado contra el control.
+Es decir, en este caso recordar que estábamos evaluando los valores de INR en COVID severo
+y esto con la fatalidad y los valores de INR en COVID moderado con la fatalidad.
+Y lo que podemos observar aquí como los puntitos rojos empiezan a desplazar
+hacia el lado derecho del valor de cero, pues significa que los valores de INR del tratamiento,
+es decir, del COVID severo, se desplazan o tienen un efecto en la intervención de este tratamiento.
+¿De acuerdo? En el caso del artículo analizado, se refería a la severidad que pueden tener estos indicadores.
+Bien, les voy a solicitar como ejercicio final que descarguen el software. Les digo que el software ofrece un permiso para utilizarse durante 30 días y posteriormente hacer el ejercicio, pero utilizando todos los datos que aparecen en la figura número 2.
+¿De cuáles columnas? Pues de la columna de COVID severo y COVID moderado, donde recordarán que tiene la N, la media y la desviación estándar, lo cargan, es del artículo que tienen ahí, lo cargan, hacen la corrida y se comparan sus resultados, por favor, con los resultados del artículo.
+Esta es la literatura. Por mi parte ha sido un placer acompañarlos y espero verlos muy pronto. Hasta pronto.

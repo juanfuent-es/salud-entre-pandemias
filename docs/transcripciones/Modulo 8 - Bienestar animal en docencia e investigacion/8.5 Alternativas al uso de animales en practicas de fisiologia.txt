@@ -1,0 +1,289 @@
+Hola, ¿qué tal? Muy buenas tardes. Este es parte del diplomado Un Bienestar, Bienestar Animal Aplicado y Sostenibilidad.
+El día de hoy vamos a ver bienestar animal en la docencia de investigación y específicamente en este módulo 8
+vamos a revisar las alternativas del uso de los animales en las prácticas de fisiología veterinaria.
+como sabemos históricamente los animales se han utilizado para conocer el funcionamiento del
+organismo desde la disección anatómica hecha en animales disecados 350 años antes de cristo
+hasta la bisección sin ningún tipo de anestesia ésta se extendió por europa y se desarrolló
+sobre todo a partir del siglo 17 en ese tiempo entre los científicos que aplicaban esta técnica
+se puede mencionar a William Harvey, que vivió de 1578 a 1657 y fue el primero en describir y explicar cómo circulaba y se distribuía la sangre en el organismo.
+Para el siglo XIX, el fisiólogo Claudio Bernard, que vivió de 1813 a 1878, y al que también se le conoce como el padre de la vivisección, formó numerosos discípulos que adoptaron esta técnica como medio de estudio y enseñanza.
+como pueden ver en estas imágenes, donde se están utilizando los animales para practicar las vivisecciones
+para el conocimiento del organismo animal, en animales muertos o también incluso en animales vivos y sin anestesia.
+Durante mucho tiempo, el uso de animales para el conocimiento docente y científico
+ha facilitado el desarrollo de terapias en diferentes áreas, como en la medicina, como en cirugía, como en la investigación médica.
+En la actualidad, a pesar de que algunas estadísticas notan una reducción en el número de animales utilizados en investigación y docencia,
+la realidad es que todavía se continúa utilizando los animales de laboratorio, incluyendo aquellos que son genéticamente modificados.
+Aquí vemos en esta gráfica la evolución del número de animales utilizados con fines docentes en la Unión Europea. Obviamente son datos de hace algunos años, del 2002 hasta el 2011, pero se ve cómo el número de animales usados en docencia se ha reducido desde el 2002 al 2011.
+Entonces, cuando un docente o un investigador se plantea utilizar animales en una práctica o en un proyecto de investigación, debería buscar inicialmente alternativas que reemplacen el uso de animales.
+O bien, si no fuera posible, pues entonces preocuparse por reducir el número de animales utilizados,
+asimismo refinar esas técnicas para evitar el sufrimiento animal.
+En la práctica es necesaria una búsqueda a fondo sobre los métodos alternativos y técnicas de reemplazo de los animales de acuerdo con los fines requeridos.
+Aquí en esta gráfica de esta revista de revisiones de toxicología, pues vemos cómo los animales más utilizados en prácticas docentes o de laboratorio son el ratón en un 45% y la rata en un 26%.
+Ambos, pues, son más del 70%.
+Entre otros, hay animales de sangre fría, otros mamíferos, aves, monos, herbívoros, carnívoros, conejos y otros roedores.
+En fisiología, especialmente en fisiología veterinaria, se estudia y revisa el funcionamiento normal de diferentes aparatos y sistemas de los organismos vivos.
+Pueden utilizarse algunas técnicas, esquemas, videos y algunos simuladores e incluso se puede hacer la auto investigación.
+Aquí en este caso podemos ver para algunas prácticas de fisiología veterinaria realizadas en el Departamento de Fisiología de la Facultad de Medicina Veterinaria, los propios alumnos se les conectan los electrodos para poder así revisar la función cardíaca.
+Y estos detectan, estos aparatos, una vez conectados, pues van detectando la función cardíaca. En un momento dado, pues no es como tal un simulador, es un electrocardiógrafo que está registrando esta función.
+Pero con la salvedad de que estos datos se pueden guardar en el disco, se pueden analizar posteriormente, dando las ondas cardíacas para su estudio en las diferentes derivadas.
+También se pueden utilizar algunos simuladores que vienen ya en ciertos programas para poder entender, por ejemplo, algunos aspectos de biología celular y molecular con movimiento.
+Sin embargo, todavía se siguen utilizando animales, ¿no?
+Aquí tenemos, por ejemplo, para diferentes áreas, por ejemplo, para biología fundamental, el 46% de las prácticas se utilizan animales.
+para producción y control de medicamentos a nivel humano es el 11%,
+para investigación humana y veterinaria el 19%,
+para control y producción de medicamentos el 3%,
+para efectos de toxicología y evaluación de seguridad un 9%
+y diagnóstico de enfermedades un 2%.
+En docencia y entrenamiento, pues es el 1% de los animales que son utilizados se destinan a docencia.
+Así, en docencia para adquirir mejor el conocimiento de las funciones de diferentes partes del cuerpo,
+pues se va a recurrir a algunas prácticas de fisiología que en consideración de los docentes sean muy necesarias.
+En este caso, a decir de los expertos, estas prácticas pueden ayudar a afianzar el conocimiento hasta en un 75%.
+Una de las prácticas que en este departamento no se ha dejado de hacer, se sigue utilizando, es la de utilizar el intestino de un roedor.
+Este roedor evidentemente se le hace la eutanasia, de ahí se obtiene el intestino, se le quita la materia fecal, después se le pone en un medio tyros o rínger lactato para poder mantenerlo viable a temperatura corporal a 37 grados
+y posteriormente cada segmento, un pequeño segmento puede utilizarse para montarlo en una cámara de órganos aislados
+donde está controlada la temperatura, el ambiente, la cantidad de oxígeno y se une a un transductor de tensión.
+Posteriormente, esto nos puede ser registrado en la computadora, dando idea de cómo son las contracciones del intestino de una manera autónoma,
+abarcando lo que es el sistema o apoyando el estudio del sistema nervioso entérico.
+posteriormente podemos agregar algunas sustancias que modifican
+la función del intestino, ya sea lo estimulan como la cetricolina
+o lo inhiben como la noradrenalina, obviamente con sus lavados
+en cada momento y podemos hacer o tener una idea bastante clara
+de todos los efectos que puede tener el sistema autónomo sobre el intestino
+Con esa pequeña práctica, con la salvedad de que un intestino puede servir para varios grupos. Entonces estamos aplicando el método de reducción del número de animales, pero sin que es dejar que estos alumnos vean esta práctica.
+Antiguamente o en tiempos pasados pues se recurría a la utilización de anfibios
+Por ejemplo para estudiar las funciones cardíaca o muscular
+Se tenían los anfibios, se les mataba con una función para desensibilizar a estos animales
+Se les abría, se retiraba el corazón y también se ponía en una cámara de órganos aislados
+y luego con los sensores, con los electrodos para sensar precisamente la actividad.
+Y esta actividad puede ser también aplicando, además de ver la autonomía cardíaca,
+ver cómo funciona el sistema nervioso autónomo modulando la actividad del corazón.
+En la actualidad está prohibido utilizar anfibios porque se encuentran en peligro de extinción,
+por lo que se recurre a alternativas que suplan esta práctica
+y se recurre a ver videos o a utilizar prácticas donde se pueda ver la función cardíaca
+pero sin utilizar animales.
+En nuestros tiempos algunas prácticas de investigación básica
+se utilizan roedores para estudiar las funciones de músculo liso,
+También la actividad hormonal, metabólica, renal e incluso la función neuronal. En este laboratorio, como les digo, hemos reducido el número de prácticas hechas con animales. Persiste en la de intestino, la de cicloestral, donde se toman frotis vaginales para ver la etapa de cicloestral en la que está esa hembrita.
+Es una situación en la cual resulta no ser tan invasiva y antiguamente se utilizaban cámaras metabólicas en las cuales se medía la cantidad de oxígeno que era utilizado por un animal que tenía hipotiroidismo o hipertiroidismo.
+en su lugar hemos utilizado o recurrido a simuladores por computador, que esa es la idea.
+Cuando no es posible recurrir a algunas alternativas como videos o como simuladores virtuales
+y creemos que es absolutamente necesario la utilización de animales,
+tendremos que apegarnos a los lineamientos del uso y cuidado de los animales
+que están basados en los postulados del principio de los métodos alternativos
+a la experimentación animal de Russell y Burch de 1959.
+Y aquí se considera que en las prácticas en las que se utilizan animales
+se tienen que apegar al principio de las tres R's.
+Estas van a ser éticamente aceptables.
+La primera R implicaría el reemplazo, la segunda la reducción
+Y la tercera, el refinamiento. El reemplazo implica la sustitución de los animales por otros sistemas como el uso de cultivos celulares, chips con células o alternativas en el uso de maniquíes o simuladores que tengan un software que emita alguna actividad fisiológica.
+Aquí podemos ver algunos diferentes tipos de maniquíes donde se considera el conocimiento de la anatomía, que es bastante útil. También tenemos simuladores que pueden tener alguna función. En caso de medicina, pues también utilizan algunos simuladores que están imitando las funciones.
+en caso de medicina veterinaria pues ya se cuenta con algunos simuladores
+ahí la pequeña desventaja es que pues tienen un alto costo
+cuando hablamos de reducción podemos hablar de reducir la cantidad del número de animales
+y esta debe ser basada en el cálculo estadístico del número apropiado de animales
+de acuerdo a lo que se considera estadísticamente
+o también basados en una referencia bibliográfica apropiada en la cual se establezca la significancia estadística.
+Aquí tenemos la fórmula para calcular el tamaño de muestra de una población finita,
+donde la N implica el número, el tamaño de muestra buscado, la N mayúscula, el tamaño de la población universo,
+la Z, el parámetro estadístico que depende del nivel de confianza,
+la E, el error de estimación máximo aceptado,
+la P es la probabilidad de que ocurra ese evento
+y la Q es la probabilidad de que no ocurra ese evento, es decir, 1 menos P.
+Entonces siempre debe estar justificado el número de animales a utilizar.
+La tercera R es el refinamiento que se refiere a que en los procedimientos se debe considerar la reducción del dolor inflíngido a los animales y además mejorar las condiciones y técnicas de realización del experimento que también considera el uso de analgésicos y anestésicos en un momento dado.
+Estos animales para reducir su sufrimiento pues se les tiene que insensibilizar, se tienen que anestesiar o tranquilizar
+Cuando las técnicas no son invasivas pues si el animal es tranquilo, está pasible darle un ambiente apropiado o en un momento dado definitivamente anestesiar
+En cuanto a las alternativas y el uso de simuladores en fisiología pues vamos a ver primero pues qué son los simuladores en fisiología y medicina
+finalmente son programas o máquinas que tienen la capacidad de reproducir el funcionamiento de un sistema
+en un entorno basado en maniquíes más un sistema virtual o bien nada más un sistema virtual
+y esto permite reproducir la realidad y favorecer el entendimiento de los sistemas de funcionamiento del organismo
+además de favorecer el desarrollo de habilidades y destrezas médicas en algunos casos.
+Aquí como pueden ver este es prácticamente un paciente que se utiliza en medicina
+el cual se pueden ver sus constantes fisiológicas, se puede medir su presión arterial,
+se le puede dar resistencia a oxígeno y tenemos un monitor que está reproduciendo
+todo, pues estas variables, ¿no? Tanto el electrocardiograma, su frecuencia respiratoria,
+cómo van variando su pulso, su temperatura, en fin. Y pueden sometérsele a diferentes condiciones
+para ver cómo van cambiando y hacer algunas correcciones de emergencia. En cuanto al uso
+de simuladores de fisiología veterinaria
+pues ya hay disponibles
+algunos modelos, algunos maniquíes
+podemos utilizar
+películas, videos, simulaciones
+en ordenador o sistemas de
+realidad virtual
+y también la experimentación con el propio
+individuo o la mascota como estábamos
+viendo con la electrocardiografía
+en biología
+se utilizan experimentos con
+plantas
+también podemos utilizar
+material procedente
+de mataderos dependiendo
+de lo que queramos medir, hacer
+pero pues aprovechar
+el material que está disponible
+ya cuando el animal
+está muerto
+hacer estudios
+in vitro con líneas celulares
+que es otra de las opciones
+aprovechar animales muertos
+de forma natural
+o utilizado después de un procedimiento
+científico también
+Y también propiamente la práctica clínica. Aquí tenemos algunos maniquíes que permiten estudiar la posición de las vísceras en un cadáver para poder ayudar con prácticas de cirugía o aquí también tenemos algunos maniquíes que permiten enseñar cómo es el parto de un bovino.
+Estos animales son hechos con un material flexible que está imitando, incluso como se va dilatando el cerviz de la vaca y va saliendo por la vulva este animal.
+De acuerdo con el doctor Joshua Martínez en 2019, él nos dice que el uso de simuladores en las prácticas de fisiología son una alternativa que llamaremos aprendizaje basado en simulación.
+hasta el momento se sabe que facilita el entendimiento de la asignatura
+y que simula las prácticas en entornos reales
+en el artículo del doctor Joshua
+comenta las ventajas que puede llegar a tener un simulador
+dice que es fácilmente entendido por los estudiantes
+evidentemente estas ventajas las sacan a partir
+o las obtienen a partir de una encuesta que se hace a los estudiantes.
+Explica de forma pertinente la fisiología y permiten integrar la información.
+Entienden cómo desarrollar un procedimiento y ofrecen una guía apropiada
+durante el desarrollo de la actividad.
+Muchas veces sin necesidad de entrenamiento previo del uso del equipo
+porque ser una computadora puede llegar a ser relativamente fácil.
+El alumno puede realizar repeticiones a su gusto sin aumentar los costos
+y sin usar animales, avanzando a su propio ritmo de aprendizaje.
+Dentro de las desventajas, además del costo,
+es que los simuladores finalmente no aportan una experiencia completa
+si se compara con una práctica propiamente con animal de laboratorio.
+En un momento dado, si el alumno no es el que está manejando ese equipo, pues no desarrolla las habilidades de operación del equipo para el estudio de la fisiología, ni las técnicas de medición de variables.
+Muchas veces los simuladores ya traen las variables implícitas y entonces el individuo no aprende cómo se recolectan estos datos de calidad, puesto que el propio simulador aporta los resultados.
+Y aquí tenemos este boletín de la BUAP, donde en la Universidad de Puebla desarrollan tecnología para que sirvan como simuladores de la actividad fisiológica.
+En el caso de la asignatura de Fisiología Veterinaria de la UNAM, los docentes recurren a prácticas con la finalidad de que el alumno tenga una visión y un entendimiento general del funcionamiento del organismo.
+Dentro de estas prácticas, a la fecha se han tenido avances. Uno, ya habíamos dicho, ya no utilizamos anfibios, está prohibido.
+Si utilizamos animales, esto está justificado y además el número de animales se ha reducido, puesto que un animal puede servir para varios grupos, ya que el intestino puede durar varias horas.
+En algunos casos se ha incorporado el uso de simuladores para comprender las funciones del organismo y aquí tenemos, por ejemplo, ya propiamente en clase como uno de los simuladores que es muy atractivo para entendimiento, pues es utilizado para explicar la fase previa a la práctica.
+Vygotsky señala que las herramientas que usamos modelan nuestra experiencia y, consecuentemente, nuestro pensamiento.
+De modo recíproco, nuestro uso de las herramientas es moldeado por nuestro conocimiento cotidiano.
+Es decir, aunque usemos una herramienta, sea un simulador, esto nos ayuda o le ayuda al estudiante a mejorar su experiencia
+y ayuda a moldear también su pensamiento.
+La simulación opera en un entorno restringido,
+pero aún así permite revisar los supuestos de las premisas correctas o incorrectas
+que ponen en juego los alumnos.
+También permiten elaborar deducciones de acciones complejas
+y poner en juego un gran número de variables
+que arrancan en condiciones iniciales complicadas.
+Entonces, sí, aunque sea con los simuladores, siempre vamos a tener una ventaja, ¿no? En este sentido.
+Uno de los simuladores de la función cardiovascular más utilizado en este departamento pues es este, el que ofrece de manera gratuita la Universidad de Utah para ver la función del corazón.
+Aquí vemos cómo se está contrayendo, cómo del lado derecho se está recibiendo la sangre desde las venas cada superior e inferior, entran al atrio derecho, cómo se abaten las válvulas y cuando se cierran se evita el reflujo de esto cuando pasan al ventrículo.
+cuando está recibiendo la sangre tanto del lado derecho como del lado izquierdo
+vemos cómo se establece la diástole
+y vemos posteriormente cuando se llenan los ventrículos
+cómo van a abatirse las válvulas semilunares
+de la arteria pulmonar del lado derecho y de la aorta del lado izquierdo.
+Finalmente se va a oxigenar y luego esa sangre regresa hacia la aurícula izquierda, luego el ventrículo izquierdo.
+Vemos también cómo se da la función de la válvula una vez que se llena durante la diástole.
+Una vez que se llena se da la sístole, se abate la válvula semilunar aórtica y posteriormente sale por la aorta.
+Durante este trayecto se puede ir viendo el momento en que ocurre todo esto.
+Por ejemplo, aquí cuando se da la cístora atrial, cuando está la contracción isovolumétrica en que todas las válvulas están cerradas, cuando hay una eyección rápida y una eyección reducida, el volumen isovolumétrico una vez que está relajado o en diástole este ventrículo, un llenado ventricular y la diástasis, que es cuando se está llenando.
+Y esto, esta función se puede también revisar aquí del lado de las gráficas cómo va variando, por ejemplo, la presión de la aorta, ¿no? Cuando se está en la fase de diástole, pues está en 80 milímetros de mercurio, cuando está en la fase sistólica, incrementa a 120 y después viene la recuperación.
+También podemos ver cómo varía la presión del ventrículo una vez que se ha llenado y se contrae para poder eyectar esta sangre hacia la aorta.
+También tenemos el volumen ventricular, cómo aquí se ha llenado a lo máximo y una vez que se contrae, cómo se vacía.
+Así mismo como va variando el volumen atrial y la presión atrial, básicamente. Y luego aparte, todos estos eventos durante este momento pues podemos verificar a partir de las ondas del electrocardiograma en qué momento se van a presentar estas, ¿no?
+estos movimientos, todas estas gráficas
+con la presencia de los sonidos del corazón.
+Los sonidos que tienen que ver con el cierre
+de las válvulas atrioventriculares,
+el cierre de las válvulas semilunares.
+Pues bien, también tenemos el uso de videos
+que los docentes utilizan, ya sea en el que
+Los docentes utilizan los simuladores o realizan la práctica, la ideograman para apoyar el aprendizaje sin recurrir a la experiencia directa.
+Esto sirve como reforzamiento y además ayuda a economizar recursos y también el alumno puede utilizarlo cuantas veces quiera.
+Hay sistemas de realidad virtual que permiten estudiar el funcionamiento del cuerpo a nivel celular, inclusive en ciencias médicas y biomédicas.
+Son muy útiles los estudios inocuos sobre el propio estudiante también, o por ejemplo, medir el potencial superficial muscular aplicando unos pequeños electrodos a nivel muscular, pero siempre son superficiales, o medir la presión arterial con un baumanómetro, o ver las variaciones electrocardiográficas en diferentes condiciones, en reposo, en ejercicio o con enfermedad.
+También es posible estudiar casos clínicos reales, es decir, con animales que tienen un padecimiento en forma natural y para lo cual hay diferentes ligas que en este momento se propone revisar.
+Tenemos también algunos simuladores en los cuales podemos revisar, por ejemplo, el estatus de potencial de acción.
+En este caso, la Universidad de Colorado también lo tiene a disposición. Este es gratuito, esa es la gran ventaja. Vemos cómo está un axón, un axón, su membrana axonal que está llena de algunos canales, canales iónicos.
+Por ejemplo, el canal de color rojito es el canal de sodio cerrado. El canal verde, que es el canal de potasio cerrado. El canal naranja es el de fuga de sodio, que normalmente está jugando sodio al interior, como pueden ver aquí.
+y el canal de color azul que es el de fuga de potasio, es decir, cuando en una célula excitable está en reposo,
+pues están ocurriendo estos fenómenos por su carga electroquímica y la concentración más alta de sodio al exterior,
+pues hay una tendencia que este entre y la concentración de potasio al interior, miren, vean cómo están aquí las cargas,
+Aquí tenemos también las concentraciones y veamos cómo en el interior está más concentrado el potasio que el sodio y en el exterior está más concentrado el sodio que el potasio.
+Entonces hay una tendencia electroquímica a fluir hacia afuera por parte del potasio y hacia adentro por parte del sodio.
+La idea es que durante reposo se mantiene un potencial electroquímico negativo, se estimulan a la neurona, aquí va el potencial de acción, una estimulación, y cuando hay un potencial de acción, pues lo que ocurre es que se presenta esta gráfica.
+Y esta gráfica lo que nos está indicando pues es que va a cambiar ese carga negativa por una carga positiva
+y esto se da porque entran, se abren canales para sodio que estaban originalmente cerrados
+pero el voltaje que imprimimos pues ayuda a abrir los canales de sodio
+que me cambian la polaridad del interior de la célula y esto es registrado en un potencial de acción.
+Podemos ver esta situación en un avance rápido, podemos verlo también en cámara lenta,
+vamos a estimular lentamente y vamos a ver cómo va a cambiar esto.
+Vemos también cómo cambian las concentraciones mínimas de electrolitos que entran y salen.
+Y podemos ver las fases de despolarización y repolarización de este potencial de acción.
+Y esta es una herramienta que realmente ayuda bastante al entendimiento del potencial de acción.
+Se puede jugar bastante bien para poder entender lo que es el potencial de acción.
+Pues algunas de las alternativas tienen algún defecto.
+Por ejemplo, hay algunos sistemas que tenemos actualmente
+que pueden llegar a ser obsoletos porque fueron comprados hace algunos años
+y requerimos de un material, por ejemplo, un equipo de cómputo
+que es capaz de leer ese software que es viejito
+y tenemos que cuidar muchísimo nuestras computadoras.
+En este caso, el simulador Biopack que ha funcionado desde el 2005 nos sigue dando servicio. Sigue siendo una herramienta para el laboratorio en fisiología veterinaria.
+También tenemos, pues ya en la actualidad hay acceso a simuladores y laboratorios virtuales que cuentan con funciones en tres dimensiones donde el estudiante tiene la posibilidad de aprender practicando y resolviendo casos reales.
+en este caso es los laboratorios de labster.com
+y cuentan con material de apoyo adicional como quiz o cuestionarios
+para evaluar los conocimientos y permiten que el estudiante
+profundice, ¿no?, basando en la indagación de la información
+porque, pues, él puede revisar cómo estaba viendo esto.
+Hay laboratorios virtuales que desarrollan competencias, ¿no?,
+y que pueden aplicar en un laboratorio en tiempo real
+aparentemente, aunque
+se pueden cometer algunos errores
+y aprender a su propio
+ritmo, que esa es la idea
+bueno, pues ya vimos como
+es el
+caso de esta nueva tecnología
+los costos son elevados
+dependiendo de la calidad del simulador
+finalmente de la licencia
+los costos de las licencias
+porque ya todo es virtual
+los resultados dependen de la capacidad
+de los instructores para aterrizarlos
+en la realidad
+A veces podemos encontrar reticencia, es algo que suena bastante en los artículos que hablan sobre esto, porque hay una reticencia de algunos profesores a utilizarlos, sobre todo en profesores que ya tienen una edad, ¿verdad?
+y algo que sí es muy real es que el simulador nunca podrá ajustarse
+totalmente a la realidad ni suplirá como tal las funciones del organismo vivo
+ni tampoco, pues no sé, ahora mismo estábamos viendo cómo se manejan tubos
+y todo eso, finalmente esa es una habilidad que se tiene que adquirir
+de manera real, de manera presencial.
+Conclusiones que podemos tener es que en toda práctica docente
+en que se utilicen animales será necesario
+conocer la legislación
+sobre el uso de los animales
+y la promoción del uso
+de las 3Rs en caso
+de que se tengan que usar estos animales
+ya que no solo se aportan
+beneficios éticos
+por la reducción del número de animales
+también se mejora
+su bienestar y se minimiza el sufrimiento
+y el dolor infringidos
+sino que también aporta
+beneficios docentes y científicos
+Los métodos de reemplazo tienen una buena consistencia y exactitud que los métodos animales, ya que utilizan avances científicos en diferentes metodologías hidrométricas y algoritmos que permiten una adecuada simulación.
+En cierto sentido puede ser más cara la compra de una licencia o un software que simule las condiciones de funcionamiento del organismo, además de tener un equipo adecuado a ese software, pero a la larga estas técnicas de reemplazo son más económicas y los resultados son más rápidos y además duran varios años.
+Como vieron, desde el 2005 tenemos estos equipos y están funcionando bastante bien. Y evita el gasto de animales y también se evita la revisión de las prácticas por los comités de ética.
+El alumno puede avanzar a su propio ritmo, puede repetir cuantas veces crea necesario y en cualquier caso se tiene que capacitar a los usuarios para el conocimiento de las tres R's y o para el uso del software y enfrentarse a nuevos cuestionamientos ante la innovación.
+Asimismo, tenemos aquí unas páginas de Johns Hopkins, de Bloomberg School of Public Health, que nos ofrecen el conocimiento de estos métodos para reducción y refinamiento de la cantidad de animales y refinamiento en los estudios,
+Así como el reemplazo de esto, ¿no? Entonces vamos a revisar en este momento estas páginas. Aquí ven como incluso hay premios, ¿no? Que se dan para aquellos que hagan propuestas para el reemplazo.
+Sobre todo también vemos cómo hay para investigación, para refinamiento,
+cómo tenemos algunas ligas que nos ofrecen, publicaciones que nos ofrecen para poder investigar al respecto.
+esta página donde nos ayudan
+es el centro para alternativas
+de
+uso de los animales
+y también ofrecen premios
+sobre reducción y refinamiento
+de las técnicas para el uso de los animales
+como comentábamos es necesario conocer esto
+y siempre que usemos animales
+nos tenemos que apegar a estas normas
+Muchísimas gracias, estas son las referencias utilizadas y hemos terminado.

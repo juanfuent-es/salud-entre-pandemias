@@ -1,0 +1,97 @@
+Buenas tardes, días. Continuamos con los temas incluidos en un diplomado, un
+bienestar, bienestar animal aplicado y sostenibilidad. En esta ocasión vamos a
+trabajar el tema tendencias en meta-análisis como herramienta para
+desarrollar modelos de investigación. Antes de continuar quisiera mencionar
+que no existe conflicto de interés alguno, la información utilizada está
+citada y se encuentra en los metabuscadores y en las bases de datos electrónicos y las
+opiniones vertidas en esta presentación son responsabilidad del ponente y no de la institución.
+Cuando hablamos de metanálisis hay algunas cosas que tenemos que tener en mente que podemos
+explorar al futuro, como es las tendencias, los modelos o los tipos de modelos que se
+hable y en sí el metanálisis en su conjunto. Cuando hablamos de tendencias nos referimos
+al espacio, nos referimos a unos datos que se recorren a través del tiempo y en medio
+de esos datos o a través de esos datos hay una línea que explica la relación que tienen
+estos datos con el tiempo y con su variable respuesta. En este caso estamos viendo dos
+gráficas distintas, dos figuras distintas, en ella la línea de la producción, son datos
+mensuales de carne de cerdo, así como el precio mensual de datos de carne de cerdo desde el año
+de 1987 hasta el año 2015 aproximadamente. Vemos cómo a través de la mitad de estos datos atraviesa
+una línea suavizada que es la línea de tendencia que nos explica cómo es este comportamiento y cómo
+es esta relación que tienen estos datos. Así cuando hablamos de modelos tenemos que
+considerar pues qué tipo de modelo es al que nos estamos refiriendo. Pueden ser modelos
+que se trabajan a nivel laboratorio, pueden ser modelos que se trabajan en escalas mucho
+más grandes como puede ser en campo, pueden ser modelos económicos y cuando hablamos
+de modelos económicos pueden ser desde el hogar hasta variables que consideran el país
+o incluso variables internacionales.
+En fin, hay una serie de escenarios en los cuales podemos desarrollar estos modelos.
+Y bueno, hablemos un poquito de la escala de estos modelos.
+Podemos realizar nuestro trabajo, nuestros modelos se pueden concretar a nivel micro,
+como puede ser un microscopio, inclusive a nivel sintético, con puros programas de simulación,
+con tamaños más grandes como pudiera ser una maceta o una hectárea,
+o bien se pueden trabajar a niveles regionales, estatales, nacionales e inclusive a niveles internacionales.
+Cuando hablamos de metanálisis, pues lo primero que tenemos que considerar es la palabra datos.
+Son muchos, muchos, muchos datos. Yo no sé, pensemos por un momento en helados de diferentes sabores,
+de chocolate, de fresa, de vainilla. Y cuando hablamos de helado, pues un helado está desarrollado
+con leche y esa leche puede estar desarrollada con vacas en pastoreo o con vacas suplementadas
+con ciertas vitaminas o alimentados con cierto tipo de dieta. Inclusive hoy en día en el
+mercado encontramos, encontramos productos como leches deslactosadas, leches bajas en
+grasa, leches, bueno, inclusive tenemos leches o productos no lácteos que son utilizados como
+leche, leches de alfalfa, de alpiste, perdón, leches de soya. Y cuando hablamos de vainillas
+o cuando hablamos de sabores de fresa, en el caso de la vainilla, pues nos podemos referir a si es
+un producto 100% original o es un producto sustituto como puede ser la vainillina. La
+vainillina es un producto que molecularmente, que no es vainilla, pero que molecularmente se
+parece en estructuras similares y sabe exactamente, exactamente igual. Entonces en este universo de
+datos pues tenemos que empezar a tomar decisiones y tenemos que empezar a ver cuál es la tendencia
+que tienen nuestros datos o hacia dónde está dirigiendo el efecto que tenemos de nuestras
+intervenciones sobre el resultado que queremos. Bien, es indiscutible el avance y la importancia
+que tienen hoy los meta-análisis en la generación de evidencias, en la generación de evidencias
+de calidad, en la generación de evidencias de calidad que nos permiten, como dice nuestro
+tema ver cuál puede ser la tendencia en nuestra investigación cuál puede ser la tendencia en los
+modelos futuros pero hoy en hoy en breve y en corto la manera más óptima de poder utilizar estos datos
+el análisis de este conjunto de datos para tener una visión más clara de hacia dónde se está
+dirigiendo nuestras intervenciones o el efecto de nuestros tratamientos si es incuestionable que
+Hoy en día existe una producción súper grande, súper extensiva de datos que no necesariamente tienen o gozan de una gran calidad, pueden ser defectuosos e inclusive pueden ser no confiables.
+Si bien en el ambiente científico nos referimos a revistas que tienen doble arbitraje, pares ciegos y cierto rigor científico,
+científico. La verdad es que no toda la información está contenida en este tipo de fuentes y no
+necesariamente toda la que está contenido en este tipo de fuentes tiene que ser necesariamente o
+tiene que ser 100% confiable. En este sentido, nosotros como usuarios del metanálisis, no como
+teóricos del metanálisis, nos tenemos que detener un poco y tratar de entender todo lo que existe
+alrededor del meta-análisis como cuál es su tendencia o qué tipo de estructuras matemáticas
+pueden ser utilizadas e incorporadas para el futuro o para realizar futuros meta-análisis
+dependiendo del alcance que se busque, dependiendo de la profundidad que se busque, dependiendo
+el rigor que se esté buscando. Es muy interesante ver hacia dónde podemos dirigir nuestros
+meta análisis y una vez que estamos realizando un meta análisis pues esto esto es como una máquina
+esto es común bueno yo nunca he tenido un ferrari pero pensemos en un ferrari o pensemos en una
+motocicleta pues son máquinas súper potentes son máquinas desarrolladas para no sé ni para qué
+en desarrolladas, pero son máquinas que si no utilizamos los insumos suficientes, pensemos en
+un avión, en un avión no le podemos poner cualquier tipo de combustible. Es decir, nosotros tenemos
+que tener bien en claro qué es lo que estamos buscando, pero sobre todo tenemos que ser muy
+transparentes en y durante el momento de realizar nuestro análisis, pero también en y durante el
+momento de presentar nuestro informe, de presentar nuestros resultados hacia la comunidad. Pensemos
+por un momento que realizamos un experimento. Permítanme jugar un poco con la experiencia y
+hablemos del comportamiento que tienen algunas aves por efecto de utilizar una percha. Entonces
+hacemos nuestro experimento, utilizamos nuestra percha, obtenemos nuestros resultados y queremos
+llevarlos a campo, queremos duplicarlos, queremos repetirlos o bien queremos aplicarlos. Resultado
+final. Los resultados son muy cercanos a lo que pasó en el experimento, pero no quedamos del
+todo convencidos. ¿Qué pasó? Bueno, pues posiblemente pasó esto, posiblemente pasó aquello, en fin. Y
+corremos un segundo experimento, obviamente no igual, sino con las hipótesis que nos generó
+los resultados del primer experimento, hacemos algunos cambios y hacemos algunas modificaciones,
+siempre buscando la variable respuesta que sea el bienestar de las aves. Tratamos de duplicarlo
+nuevamente seguimos hacia adelante y encontramos que hoy es mucho más parecido nuestros resultados
+al segundo experimento, pero aún así no quedamos satisfechos. Bueno, pues cambiemos entonces no
+solamente las alturas, sino cambiemos los materiales de los cuales están hechos estas
+perchas y así nos podemos seguir hasta que tenemos n experimentos y n resultados. Llega un momento
+en el cual tenemos un cúmulo de información toda, toda muy valiosa, toda, toda de cuantía,
+pero entonces empezamos, posiblemente, empezamos a perder esta claridad en pues cuál fue mejor,
+cuál me dio mejor efecto, hacia dónde estoy la intervención, cuál es el resultado final que
+estoy buscando, en fin. En este momento es cuando nos detenemos de manera muy abrupta y pensamos
+en nuestra herramienta, que es el metanálisis, en nuestras técnicas de metanálisis.
+Y como dice la definición de Andrel y colaboradores, pues no es otra cosa más que
+de un gran cúmulo de datos, de un gran cúmulo de información, de diferentes autores,
+de diferentes fuentes, y por fuentes me refiero no únicamente a revistas científicas,
+pero vamos a dejarlo en este momento, analizarlas, ver cómo se comportan entre ellas y a partir de ellas y separarlas,
+pero al mismo tiempo juntarlas con la única intención de volverlos, los datos que estamos analizando,
+volverlos más fuertes, volverlos más robustos y que nos den a nosotros una imagen más clara de lo
+que estamos buscando desde un principio, que es cuál es el efecto de mi intervención, cuál es el
+efecto de mis tratamientos sobre los resultados que estoy buscando. Antes de continuar les voy
+pedir de favor que lean este artículo, que tomen notas y una vez terminado esto les pido por favor
+que pasen al siguiente vídeo. Las fuentes bibliográficas están ahí para consultarlas.
+De momento y hasta pronto. Muchísimas gracias.
